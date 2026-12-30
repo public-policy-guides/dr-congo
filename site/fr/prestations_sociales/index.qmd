@@ -1,0 +1,5 @@
+# Présentation {#sec-prestations-sociales-presentation}
+
+Les prestations en espèces : allocations familiales, aides sociales et transferts monétaires.
+
+<!-- TODO (documentaliste) : périmètre du volume « Les prestations sociales » pour République démocratique du Congo ; chapô générique du socle à réécrire ; n'y porter que des chiffres sourcés. -->

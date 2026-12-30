@@ -1,0 +1,5 @@
+# Présentation {#sec-fiscalite-presentation}
+
+Les impôts sur le revenu, sur les sociétés et sur la consommation : leurs barèmes, leur lignée législative et leur rendement.
+
+<!-- TODO (documentaliste) : périmètre du volume « La fiscalité » pour République démocratique du Congo ; chapô générique du socle à réécrire ; n'y porter que des chiffres sourcés. -->

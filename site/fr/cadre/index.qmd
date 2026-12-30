@@ -1,0 +1,5 @@
+# Présentation {#sec-cadre-presentation}
+
+La population, les comptes de la nation et leurs bases successives, les prix et les finances publiques : les grandeurs contre lesquelles se lisent les autres volumes.
+
+<!-- TODO (documentaliste) : périmètre du volume « Le cadre » pour République démocratique du Congo ; chapô générique du socle à réécrire ; n'y porter que des chiffres sourcés. -->

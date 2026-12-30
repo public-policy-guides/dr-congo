@@ -1,0 +1,32 @@
+# Déclaration des socles suivis par ce dépôt (lue par `ppg-agents --configure`).
+# Convention : core/docs/conventions/core-et-surcharges.md.
+[agents]
+socles = ["../core"]
+ecartes = ["modeliste", "analyste-openfisca"]   # pas de modèle OpenFisca du pays
+
+# Démarrage de session (lu par `ppg-session start`).
+[session]
+voisins = ["../core"]
+relais = "docs/notes/backlog*.md"
+nb_relais = 2
+nb_fichiers = 10
+
+# Langue de l'édition principale (lue par `ppg-render`).
+[rendu]
+langue = "fr"
+
+# Dépôt GitHub du repère (lu par `ppg-deploy publish`).
+[publication]
+depot = "public-policy-guides/dr-congo"
+manifestes = ["structure-fr.yml"]
+optimiser = true
+quarto_version = "1.6.39"
+
+# Contrôles éditoriaux bloquants (lus par `ppg-verify-all`) : un guide neuf n'a pas d'écart à résorber.
+[verifier]
+editorial_bloquant = true
+working_notes_blocking = true
+
+# Liste transitoire : volumes encore sans citation (guide neuf). Retirer chaque volume dès sa première page citée.
+[recette]
+uncited_volumes_allowed = ["site/fr/cadre", "site/fr/consommation", "site/fr/cotisations_sociales", "site/fr/fiscalite", "site/fr/marche_travail", "site/fr/prestations_sociales"]

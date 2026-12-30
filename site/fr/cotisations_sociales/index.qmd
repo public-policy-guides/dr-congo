@@ -1,0 +1,5 @@
+# Présentation {#sec-cotisations-sociales-presentation}
+
+Les taux, les assiettes et le produit des cotisations des régimes de sécurité sociale.
+
+<!-- TODO (documentaliste) : périmètre du volume « Les cotisations sociales » pour République démocratique du Congo ; chapô générique du socle à réécrire ; n'y porter que des chiffres sourcés. -->

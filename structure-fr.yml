@@ -1,0 +1,92 @@
+# Manifeste de l'édition « fr » (engendré par ppg-init, à relire).
+# Volumes : catalogue du socle (assets/plans/volumes-types.yml), rangés par compte
+# (gabarit sequence-comptes) ; titres et chapôs génériques, à réécrire pour le pays.
+site:
+  titre: Guide des politiques publiques — République démocratique du Congo
+  sous_titre: Histoire, textes, données et analyse des politiques publiques
+  auteur: ''
+  langue: fr
+  langues:
+  - fr
+  langue_defaut: fr
+  glossaire: ../glossaire.yml
+  glossaire_annexe: par_volume
+  couleur_principale: '#1b6b4f'
+  repo_url: https://github.com/public-policy-guides/dr-congo
+  include_after_body:
+  - _glossaire.infobulles.html
+  bibliography:
+  - references.json
+  - ../references.json
+  objet: ''
+  gabarit_parties: sequence-comptes
+  comptes_vides: masquer
+  pages_generales:
+  - index
+  - id: verification
+    menu: true
+  verification: true
+parties:
+- titre: I. Le cadre
+  compte: cadre
+  resume: 'Les grandeurs contre lesquelles se lisent tous les volumes : la population, les comptes de
+    la nation, les finances publiques.'
+  volumes:
+  - slug: cadre
+    titre: Le cadre
+    resume: 'La population, les comptes de la nation et leurs bases successives, les prix et les finances
+      publiques : les grandeurs contre lesquelles se lisent les autres volumes.'
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+- titre: III. Les revenus du travail et de l'activité
+  compte: revenus_primaires
+  resume: Les salaires et les rémunérations publiques, le revenu des entreprises individuelles, les subventions
+    sur les produits et les revenus de la propriété.
+  volumes:
+  - slug: marche_travail
+    titre: Le marché du travail
+    resume: 'L''emploi, le chômage et les salaires : les enquêtes, le salaire minimum et leur histoire.'
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+- titre: IV. Impôts, cotisations et prestations
+  compte: distribution_secondaire
+  resume: 'Ce que l''État, les collectivités et les caisses prélèvent sur les revenus et servent aux ménages
+    en espèces : impôts, cotisations, retraites et prestations sociales.'
+  volumes:
+  - slug: fiscalite
+    titre: La fiscalité
+    resume: 'Les impôts sur le revenu, sur les sociétés et sur la consommation : leurs barèmes, leur lignée
+      législative et leur rendement.'
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: cotisations_sociales
+    titre: Les cotisations sociales
+    resume: Les taux, les assiettes et le produit des cotisations des régimes de sécurité sociale.
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+  - slug: prestations_sociales
+    titre: Les prestations sociales
+    resume: 'Les prestations en espèces : allocations familiales, aides sociales et transferts monétaires.'
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
+- titre: VI. Consommer et épargner
+  compte: utilisation_revenu
+  resume: Ce que les ménages consomment et épargnent.
+  volumes:
+  - slug: consommation
+    titre: La consommation et le niveau de vie
+    resume: Les enquêtes sur la consommation et les niveaux de vie des ménages, la pauvreté et les inégalités.
+    chapitres:
+    - index.qmd
+    annexes:
+    - _glossaire.qmd
