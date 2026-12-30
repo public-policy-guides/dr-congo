@@ -1,0 +1,248 @@
+{
+ "format": 2,
+ "n_pages": 19,
+ "pages": {
+  "fr/cadre/_glossaire.html": {
+   "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "8bf66fc952609c2864f3a87c1bb3045296f0f1b8",
+   "figures": 0,
+   "mots_prose": 16,
+   "n_cellules": 0,
+   "titres": [
+    "Glossaire"
+   ]
+  },
+  "fr/cadre/index.html": {
+   "empreinte": "f39552cc3e20f191b666b56db31e866d49fe5401",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "a6aafe3ea4893228e0dbafe72fcc8536d4e1ea27",
+   "figures": 0,
+   "mots_prose": 66,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Le cadre",
+    "1 Présentation"
+   ]
+  },
+  "fr/consommation/_glossaire.html": {
+   "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "8bf66fc952609c2864f3a87c1bb3045296f0f1b8",
+   "figures": 0,
+   "mots_prose": 22,
+   "n_cellules": 0,
+   "titres": [
+    "Glossaire"
+   ]
+  },
+  "fr/consommation/index.html": {
+   "empreinte": "b5370d1fa341faa9354bf059a97819f0bab07130",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "c16f10913c2fb23a094fd873d414d449cb73d4ec",
+   "figures": 0,
+   "mots_prose": 62,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "La consommation et le niveau de vie",
+    "1 Présentation"
+   ]
+  },
+  "fr/cotisations_sociales/_cnss.html": {
+   "empreinte": "66aacdfd098c9e2a7a98c6c795a5abf73c75bca4",
+   "empreinte_cellules": "608b37b0b0db3c16497ddbed2b1a06d5ef86e162",
+   "empreinte_titres": "b1047b5dd0b9a7bcb1ec5ce5b008e8705cb7292f",
+   "figures": 0,
+   "mots_prose": 818,
+   "n_cellules": 20,
+   "titres": [
+    "Table des matières",
+    "2 Les cotisations du régime général",
+    "2.1 Avant 1992",
+    "2.2 1992 : des taux relevés, une assiette déplafonnée",
+    "2.3 2016-2019 : la loi de sécurité sociale et la CNSS"
+   ]
+  },
+  "fr/cotisations_sociales/_glossaire.html": {
+   "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "8bf66fc952609c2864f3a87c1bb3045296f0f1b8",
+   "figures": 0,
+   "mots_prose": 19,
+   "n_cellules": 0,
+   "titres": [
+    "Glossaire"
+   ]
+  },
+  "fr/cotisations_sociales/index.html": {
+   "empreinte": "626ff1665e27c47cb1f5af329c7e7125d67d4383",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "c9b859c00039bc0e5fbdb2c0f8bbe84d4fce098d",
+   "figures": 0,
+   "mots_prose": 31,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Les cotisations sociales",
+    "1 Présentation"
+   ]
+  },
+  "fr/fiscalite/_glossaire.html": {
+   "empreinte": "cbbfa8fdf2e6e4855fc073e0171959e28e22e933",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "b857a9305cd6955705d4dc830632859078ee87f2",
+   "figures": 0,
+   "mots_prose": 138,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Glossaire",
+    "Impôt sur le chiffre d'affaires (ICA)",
+    "Taxe sur la valeur ajoutée (TVA)"
+   ]
+  },
+  "fr/fiscalite/_ibp.html": {
+   "empreinte": "7ea8e7ae9f410d541e4d1245f1ecf6655aa0f0c3",
+   "empreinte_cellules": "1e8d39a24aab14ece0c32859c9a1e8f8dc6c0583",
+   "empreinte_titres": "b898738c649608613416a36c3140dbf4e5bd4243",
+   "figures": 0,
+   "mots_prose": 414,
+   "n_cellules": 12,
+   "titres": [
+    "3 L'impôt sur les bénéfices"
+   ]
+  },
+  "fr/fiscalite/_ipr.html": {
+   "empreinte": "5ed3c0491d3398e90976a5d484da205efa2dce22",
+   "empreinte_cellules": "148ac2c50ba2107484fc31c55f518ee2523c569a",
+   "empreinte_titres": "8b6d620f75e3c0abda94de03b07784148ce93a31",
+   "figures": 0,
+   "mots_prose": 814,
+   "n_cellules": 16,
+   "titres": [
+    "Table des matières",
+    "2 L'impôt sur les rémunérations",
+    "2.1 2013 : un barème à dix tranches",
+    "2.2 Le barème à quatre tranches",
+    "2.3 2026 : l'impôt sur le revenu des personnes physiques"
+   ]
+  },
+  "fr/fiscalite/_tva.html": {
+   "empreinte": "10f69145c4dd25d5cc88842d8457b37b054502a4",
+   "empreinte_cellules": "56632a3f9beaca99602272c026b5fde2ecc71d49",
+   "empreinte_titres": "838430602c140b6419edae17d9a84863fbfc00f8",
+   "figures": 0,
+   "mots_prose": 883,
+   "n_cellules": 24,
+   "titres": [
+    "Table des matières",
+    "4 La taxe sur la valeur ajoutée",
+    "4.1 Vue d'ensemble",
+    "4.2 Les taux",
+    "4.2.1 2012-2021 : un taux de 16 %",
+    "4.2.2 Depuis 2022 : trois taux",
+    "4.3 Les suspensions de perception"
+   ]
+  },
+  "fr/fiscalite/index.html": {
+   "empreinte": "adb338e40543d4e6525cb8d9e20a589e673b7edb",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "608116d620cb5ca6317ec149ea5cc6077304dc22",
+   "figures": 0,
+   "mots_prose": 37,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "La fiscalité",
+    "1 Présentation"
+   ]
+  },
+  "fr/index.html": {
+   "empreinte": "46596901de3074bcfd33ef43493b903ca1604f04",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "7026e51abeed826a4c7a329a7f860faf44d54b42",
+   "figures": 0,
+   "mots_prose": 229,
+   "n_cellules": 0,
+   "titres": [
+    "Guide des politiques publiques — République démocratique du Congo",
+    "Les parties",
+    "I. Le cadre",
+    "III. Les revenus du travail et de l'activité",
+    "IV. Impôts, cotisations et prestations",
+    "VI. Consommer et épargner",
+    "Autres pages"
+   ]
+  },
+  "fr/marche_travail/_glossaire.html": {
+   "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "8bf66fc952609c2864f3a87c1bb3045296f0f1b8",
+   "figures": 0,
+   "mots_prose": 23,
+   "n_cellules": 0,
+   "titres": [
+    "Glossaire"
+   ]
+  },
+  "fr/marche_travail/index.html": {
+   "empreinte": "591a6ef5769e588a1fe45a4b9a3c6636d2bada88",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "812c78c99d2607d8a16990b09e9397a935ef458d",
+   "figures": 0,
+   "mots_prose": 61,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Le marché du travail",
+    "1 Présentation"
+   ]
+  },
+  "fr/prestations_sociales/_glossaire.html": {
+   "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "8bf66fc952609c2864f3a87c1bb3045296f0f1b8",
+   "figures": 0,
+   "mots_prose": 19,
+   "n_cellules": 0,
+   "titres": [
+    "Glossaire"
+   ]
+  },
+  "fr/prestations_sociales/index.html": {
+   "empreinte": "ba56b4d60a9ebd974e2370330500f8205bf6c1f6",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "832da7d17e5f411d9db69c3abb7c3872c9764a71",
+   "figures": 0,
+   "mots_prose": 54,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Les prestations sociales",
+    "1 Présentation"
+   ]
+  },
+  "fr/verification.html": {
+   "empreinte": "dc134844dc3b36ecdf4b8ecd271ee35c4cc988fe",
+   "empreinte_cellules": "8fa20de24ba318408501321f3791fc0bcc754ad4",
+   "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
+   "figures": 0,
+   "mots_prose": 0,
+   "n_cellules": 27,
+   "titres": [
+    "Comment ce guide est vérifié"
+   ]
+  },
+  "index.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
+  }
+ }
+}
