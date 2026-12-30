@@ -1,1 +1,172 @@
-[]
+[
+ {
+  "id": "cd-cdi-2023",
+  "type": "legislation",
+  "title": "Code des impôts, mis à jour au 10 juillet 2023",
+  "publisher": "Ministère des Finances, Direction générale des impôts",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     7,
+     10
+    ]
+   ]
+  },
+  "URL": "https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf",
+  "note": "Édition consolidée publiée par la DGI. Troisième partie : ordonnance-loi n° 10/001 du 20 août 2010 portant institution de la TVA, telle que modifiée jusqu'à la loi de finances n° 22/071 du 28 décembre 2022 (art. 1er, 35, 77, 78) ; mesures d'exécution (modalités de traitement de l'ICA grevant les stocks au 31 décembre 2011)."
+ },
+ {
+  "id": "cd-ol-10-001",
+  "type": "legislation",
+  "title": "Ordonnance-loi n° 10/001 du 20 août 2010 portant institution de la taxe sur la valeur ajoutée",
+  "container-title": "Journal officiel de la République démocratique du Congo",
+  "number": "n° spécial du 20 janvier 2012, col. 3",
+  "issued": {
+   "date-parts": [
+    [
+     2010,
+     8,
+     20
+    ]
+   ]
+  },
+  "URL": "https://journalofficiel.cd/publication/019ee244-c4ab-71a1-bee7-2dc2f83df63a/apercu",
+  "note": "Référence au catalogue officiel du Journal officiel ; également publiée au n° 1 du 1er janvier 2011. Texte lu dans le Code des impôts de la DGI (2023)."
+ },
+ {
+  "id": "cd-ol-001-2012",
+  "type": "legislation",
+  "title": "Ordonnance-loi n° 001/2012 du 21 septembre 2012 modifiant et complétant certaines dispositions de l'ordonnance-loi n° 10/001 du 20 août 2010 portant institution de la taxe sur la valeur ajoutée",
+  "container-title": "Journal officiel de la République démocratique du Congo",
+  "number": "n° spécial du 24 septembre 2012",
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     9,
+     21
+    ]
+   ]
+  },
+  "URL": "https://dgi.gouv.cd/wp-content/uploads/2025/10/ord-loi-001.pdf",
+  "note": "Copie publiée par la DGI."
+ },
+ {
+  "id": "cd-ol-13-007",
+  "type": "legislation",
+  "title": "Ordonnance-loi n° 13/007 du 23 février 2013 modifiant et complétant certaines dispositions de l'ordonnance-loi n° 10/001 du 20 août 2010 portant institution de la taxe sur la valeur ajoutée",
+  "container-title": "Journal officiel de la République démocratique du Congo",
+  "number": "n° spécial du 27 février 2013",
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     2,
+     23
+    ]
+   ]
+  },
+  "URL": "https://journalofficiel.cd/publication/019ee244-239a-710d-a0ca-30272412c4da/apercu",
+  "note": "Référence au catalogue officiel du Journal officiel ; texte non lu."
+ },
+ {
+  "id": "cd-plf-2022-doc1",
+  "type": "report",
+  "title": "Projet de loi de finances pour l'exercice 2022, document n° 1 : exposé des motifs et texte du projet de loi",
+  "publisher": "Ministère du Budget",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "URL": "https://www.budget.gouv.cd/wp-content/uploads/budget2022/projet/document_1_expose_des_motifs_et_annexes_loi_plf_2022_vs_final.pdf",
+  "note": "Art. 16 du projet : nouvelle rédaction de l'art. 35 de l'ordonnance-loi n° 10/001 (taux normal, taux réduit, taux zéro)."
+ },
+ {
+  "id": "cd-lf-21-029",
+  "type": "legislation",
+  "title": "Loi de finances n° 21/029 du 31 décembre 2021 pour l'exercice 2022",
+  "container-title": "Journal officiel de la République démocratique du Congo",
+  "number": "n° spécial du 13 janvier 2022",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     12,
+     31
+    ]
+   ]
+  },
+  "URL": "https://journalofficiel.cd/publication/019ee243-6154-7333-b764-08fd18abf7d5/apercu",
+  "note": "Référence au catalogue officiel du Journal officiel ; texte voté non lu."
+ },
+ {
+  "id": "cd-depenses-fiscales-2022",
+  "type": "report",
+  "title": "Rapport sur les dépenses fiscales de l'exercice 2022",
+  "publisher": "Ministère du Budget",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "URL": "https://www.budget.gouv.cd/wp-content/uploads/budget2024/projet/document_11_depenses_fiscales_2022_impr.pdf",
+  "note": "Document n° 11 du projet de loi de finances 2024 ; liste des textes de l'année 2022, dont la loi de finances n° 21/029 modifiant l'art. 35 de l'ordonnance-loi TVA et les décrets n° 22/30 et 22/31."
+ },
+ {
+  "id": "cd-lf-22-071",
+  "type": "legislation",
+  "title": "Loi de finances n° 22/071 du 28 décembre 2022 pour l'exercice 2023",
+  "container-title": "Journal officiel de la République démocratique du Congo",
+  "number": "n° spécial du 6 janvier 2023",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     12,
+     28
+    ]
+   ]
+  },
+  "URL": "https://journalofficiel.cd/publication/019ee246-18d4-7234-81ee-32b45a3f38c7/apercu",
+  "note": "Référence au catalogue officiel du Journal officiel ; rédaction de l'art. 35 lue dans le Code des impôts de la DGI (2023)."
+ },
+ {
+  "id": "cd-plf-2021-doc4",
+  "type": "report",
+  "title": "Projet de loi de finances pour l'exercice 2021, document n° 4 : annexe explicative des recettes",
+  "publisher": "Ministère du Budget",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "URL": "https://budget.gouv.cd/wp-content/uploads/budget2021/plf2021/doc4_recettes_annexe_explicative_canevas_plf_2021.pdf",
+  "note": "Calcul des prévisions de TVA au taux de 16 %."
+ },
+ {
+  "id": "cd-jo-decrets-tva-2022",
+  "type": "legislation",
+  "title": "Décrets n° 22/30 et n° 22/31 du 15 octobre 2022 portant suspension de la perception de la taxe sur la valeur ajoutée (produits de première nécessité ; cimenterie et immobilier)",
+  "container-title": "Journal officiel de la République démocratique du Congo",
+  "number": "n° 22 du 15 novembre 2022",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     10,
+     15
+    ]
+   ]
+  },
+  "URL": "https://journalofficiel.cd/publication/019ee244-cf79-7158-a7fe-4952adc5a9c8/apercu",
+  "note": "Référence au catalogue officiel du Journal officiel ; textes non lus."
+ }
+]

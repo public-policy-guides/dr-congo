@@ -29,4 +29,4 @@ working_notes_blocking = true
 
 # Liste transitoire : volumes encore sans citation (guide neuf). Retirer chaque volume dès sa première page citée.
 [recette]
-uncited_volumes_allowed = ["site/fr/cadre", "site/fr/consommation", "site/fr/cotisations_sociales", "site/fr/fiscalite", "site/fr/marche_travail", "site/fr/prestations_sociales"]
+uncited_volumes_allowed = ["site/fr/cadre", "site/fr/consommation", "site/fr/cotisations_sociales", "site/fr/marche_travail", "site/fr/prestations_sociales"]
