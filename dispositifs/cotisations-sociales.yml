@@ -1,0 +1,152 @@
+# Dispositif « cotisations sociales du régime général » de la RDC (INSS, puis CNSS) : taux par branche (pensions,
+# risques professionnels, allocations familiales / prestations aux familles), part salariale et patronale, assiette.
+# Chapitre cotisations_sociales/_cnss.qmd. Règle de lecture (Q398 a) : référence JO = catalogue officiel journalofficiel.cd,
+# dont le champ « description » porte le texte de nombreux actes (lu là, c'est le texte publié par l'éditeur du JO) ;
+# sinon copie de l'administration émettrice (CNSS : recueil du JO n° spécial du 5/12/2018).
+# statut : verifie | annonce | a_reconstituer.
+
+id: cotisations-sociales
+titre: Cotisations sociales du régime général (INSS, puis CNSS)
+etapes:
+  - periode: 1961 - 19 août 1992
+    nature: >
+      Le décret-loi du 29 juin 1961 organique de la sécurité sociale crée l'Institut national de sécurité
+      sociale (INSS) et fixe les cotisations en pourcentage des rémunérations, avec un plafond. Avant le
+      20 août 1992, les taux sont de 6,5 % pour les pensions (3 % à la charge du travailleur, 3,5 % à la charge
+      de l'employeur), 1 % pour les risques professionnels et 16,7 % du plafond pour les allocations familiales,
+      à la charge des seuls employeurs soumis au régime de compensation ; plafond mensuel de 150 000 zaïres
+      (pensions, risques professionnels) et de 1 869 zaïres (allocations familiales). La date d'origine de ces
+      taux n'est pas établie.
+    statut: verifie
+    textes:
+      - titre: Arrêté ministériel n° 049 du 23 août 1992 relatif à l'application de l'ordonnance n° 92-088 du 20 août 1992
+        article: art. 2 (taux de l'art. 19 de l'arrêté départemental n° 0021 du 10 avril 1978), art. 3 (taux antérieurs au 20 août 1992)
+        jo: Journal officiel de la République du Zaïre, n° 17 du 31 août 1992
+        url: https://journalofficiel.cd/publication/019ee247-8809-70cf-8ab6-749631dc320a/apercu
+        lecture: texte au champ description du catalogue officiel
+      - titre: Arrêté ministériel n° 048 du 23 août 1992 relatif à l'application de l'ordonnance-loi n° 92-089 du 20 août 1992
+        article: art. 2 (16,7 % du plafond avant le 20 août 1992)
+        jo: Journal officiel de la République du Zaïre, n° 17 du 31 août 1992
+        url: https://journalofficiel.cd/publication/019ee247-8878-71b0-b608-4a9c97d6cc30/apercu
+      - titre: Arrêté ministériel n° 050 du 23 août 1992 relatif à l'application de l'ordonnance n° 92-087 du 20 août 1992
+        article: art. 1er et 3 (plafonds antérieurs)
+        jo: Journal officiel de la République du Zaïre, n° 17 du 31 août 1992
+        url: https://journalofficiel.cd/publication/019ee247-884c-7387-890e-c075f4845b5e/apercu
+    # TODO : décret-loi du 29/06/1961 (Moniteur congolais) et arrêté départemental n° 0021 du 10/04/1978 sur copie officielle ;
+    # taux 1961-1977 ; plafonds successifs (art. 13 §3). Piste : Codes Larcier t. IV hébergés par la CNSS (éditeur privé).
+
+  - periode: à partir du 20 août 1992
+    nature: >
+      Trois textes du 20 août 1992 portent les pensions à 7 % (3,5 % salarié, 3,5 % employeur) et les risques
+      professionnels à 1,5 %, ramènent les allocations familiales de 16,7 % à 4 %, à la charge exclusive de
+      l'employeur, et déplafonnent intégralement l'assiette des trois branches. Effet à la date de signature.
+    date_effet: "1992-08-20"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Ordonnance n° 92-088 du 20 août 1992 portant modification des articles 14 et 15 du décret-loi du 29 juin 1961 organique de la sécurité sociale
+        article: art. 1er (7 % et 1,5 %), art. 2 (3,5 % et 3,5 %), art. 3
+        jo: Journal officiel de la République du Zaïre, n° 17 du 31 août 1992
+        url: https://journalofficiel.cd/publication/019ee247-87e0-723d-b7e3-e1bb4e3b21ad/apercu
+        lecture: "texte au champ description du catalogue ; date de signature saisie 1991 au catalogue (erreur)"
+      - titre: Ordonnance-loi n° 92-089 du 20 août 1992 portant modification du taux de cotisation de la branche des allocations familiales
+        article: art. 1er
+        jo: Journal officiel de la République du Zaïre, n° 17 du 31 août 1992
+        url: https://journalofficiel.cd/publication/019ee247-87f5-725d-b6f0-768f28d2ab44/apercu
+      - titre: Ordonnance n° 92-087 du 20 août 1992 portant déplafonnement total de l'assiette des cotisations
+        article: art. 1er
+        jo: Journal officiel de la République du Zaïre, n° 17 du 31 août 1992
+        url: https://journalofficiel.cd/publication/019ee247-87c8-71b2-be9c-067cdb6bd332/apercu
+
+  - periode: à partir du 1er janvier 2013
+    nature: >
+      L'arrêté ministériel n° 049 du 10 décembre 2012 remplace l'arrêté départemental de 1978 et reprend les
+      taux de 1992 « pour toute l'étendue de la République démocratique du Congo » : pensions 7 % (3,5 % et 3,5 %),
+      risques professionnels 1,5 %, allocations familiales 4 % à la charge exclusive de l'employeur. Le décret de
+      2018 limite au contraire le taux transitoire de 4 % à l'ex-province du Katanga : l'application hors Katanga
+      entre 2013 et 2018 n'est pas établie.
+    date_effet: "2013-01-01"
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Arrêté ministériel n° 049/CAB/MIN/ETPS/MBL/2012 du 10 décembre 2012 (affiliation, immatriculation et versement des cotisations)
+        article: art. 18
+        jo: Journal officiel, n° spécial du 20 décembre 2012
+        url: https://journalofficiel.cd/publication/019ee244-b479-7236-9a7d-6a3a8309d68a/apercu
+        lecture: "art. 18 lu au champ description du catalogue ; date d'effet (art. 46, premier jour du mois civil suivant la signature) relevée par le documentaliste, à relire sur le catalogue collecté"
+
+  - periode: à partir du 15 juillet 2016
+    nature: >
+      La loi n° 16/009 du 15 juillet 2016 fixe les règles du régime général : les cotisations sont assises sur
+      l'ensemble de la rémunération, sans plafond, et au moins sur le salaire minimum ; les taux sont fixés par
+      décret du Premier ministre ; la part du travailleur ne peut dépasser la moitié de la cotisation des
+      pensions ; les risques professionnels et les prestations aux familles sont à la charge de l'employeur.
+      La caisse devient la Caisse nationale de sécurité sociale (CNSS, décret n° 18/027 du 14 juillet 2018).
+    date_effet: "2016-07-15"
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: Loi n° 16/009 du 15 juillet 2016 fixant les règles relatives au régime général de la sécurité sociale
+        article: art. 13, 15, 16, 18
+        jo: Journal officiel, n° spécial du 28 juillet 2016
+        url: https://cnss.cd/wp-content/uploads/2024/04/Recueil-de-textes-legal-reglementaires-et-mesures-dexecution-de-la-loi-16-009-du-15-juillet-2016.pdf
+        lecture: "recueil du JO n° spécial du 5/12/2018 hébergé par la CNSS, p. 11-12 ; catalogue : publication datée du 27/07/2016"
+
+  - periode: 24 novembre - 31 décembre 2018
+    nature: >
+      Le décret n° 18/041 du 24 novembre 2018 fixe les nouveaux taux mais en diffère l'application au
+      1er janvier 2019, sauf pour les risques professionnels (1,5 %). À titre transitoire : pensions 7 % (3,5 %
+      employeur, 3,5 % travailleur), prestations aux familles 4 % dans l'ex-province du Katanga.
+    date_effet: "2018-11-24"
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Décret n° 18/041 du 24 novembre 2018 fixant les taux de cotisations dues à la Caisse nationale de sécurité sociale
+        article: art. 4, 10, 11
+        jo: Journal officiel, n° spécial du 5 décembre 2018, p. 59-61
+        url: https://cnss.cd/wp-content/uploads/2024/04/Recueil-de-textes-legal-reglementaires-et-mesures-dexecution-de-la-loi-16-009-du-15-juillet-2016.pdf
+
+  - periode: à partir du 1er janvier 2019
+    nature: >
+      Prestations aux familles 6,5 % à la charge exclusive de l'employeur, dans tout le pays ; pensions 10 %
+      (5 % employeur, 5 % travailleur) ; risques professionnels 1,5 %, majorable jusqu'au double pour
+      l'employeur qui ne se conforme pas à la loi. Les taux valent aussi pour les assurés volontaires et
+      assimilés ; l'assiette ne peut être inférieure au salaire minimum interprofessionnel garanti. Aucun texte
+      ultérieur sur les taux n'apparaît au catalogue du Journal officiel.
+    date_effet: "2019-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Décret n° 18/041 du 24 novembre 2018 fixant les taux de cotisations dues à la Caisse nationale de sécurité sociale
+        article: art. 2, 3, 4, 5, 8, 10
+        jo: Journal officiel, n° spécial du 5 décembre 2018, p. 59-61
+        url: https://cnss.cd/wp-content/uploads/2024/04/Recueil-de-textes-legal-reglementaires-et-mesures-dexecution-de-la-loi-16-009-du-15-juillet-2016.pdf
+
+parametres:
+  - id: pensions_salarie
+    libelle: Pensions, part du travailleur
+    unite: "%"
+    champ: rémunération soumise à cotisation
+    valeurs:
+      "1992-08-20": 0.035
+      "2019-01-01": 0.05
+  - id: pensions_employeur
+    libelle: Pensions, part de l'employeur
+    unite: "%"
+    champ: rémunération soumise à cotisation
+    valeurs:
+      "1992-08-20": 0.035
+      "2019-01-01": 0.05
+  - id: risques_professionnels
+    libelle: Risques professionnels (employeur)
+    unite: "%"
+    champ: rémunération soumise à cotisation
+    valeurs:
+      "1992-08-20": 0.015
+  - id: famille
+    libelle: Allocations familiales, puis prestations aux familles (employeur)
+    unite: "%"
+    champ: rémunération soumise à cotisation
+    valeurs:
+      "1992-08-20": 0.04
+      "2019-01-01": 0.065
