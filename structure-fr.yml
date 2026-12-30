@@ -73,6 +73,7 @@ parties:
     resume: Les taux, les assiettes et le produit des cotisations des régimes de sécurité sociale.
     chapitres:
     - index.qmd
+    - _cnss.qmd
     annexes:
     - _glossaire.qmd
   - slug: prestations_sociales

@@ -1,0 +1,53 @@
+# Les cotisations du régime général {#sec-cnss}
+
+<!-- Un dispositif : cotisations du régime général (INSS, puis CNSS). Voir dispositifs/cotisations-sociales.yml.
+Agents publics (CNSSAP) : à traiter à part (backlog). -->
+
+Les salariés du secteur privé cotisent depuis 1961 au régime général de sécurité sociale, géré par l'Institut
+national de sécurité sociale (INSS), devenu la Caisse nationale de sécurité sociale (CNSS) en 2018. La cotisation
+finance trois branches : les pensions, partagées entre l'employeur et le travailleur, les risques professionnels et
+les allocations familiales (prestations aux familles depuis 2016), à la charge de l'employeur. Ce chapitre date les
+taux de 1992 à aujourd'hui.
+
+| Période | Pensions (travailleur + employeur) | Risques professionnels | Allocations familiales | Assiette |
+|---|---|---|---|---|
+| avant le 20 août 1992 | 6,5 % (3 % + 3,5 %) | 1 % | 16,7 % du plafond, employeurs du régime de compensation | plafonnée |
+| [20 août 1992]{.insecable} - 2018 | 7 % (3,5 % + 3,5 %) | 1,5 % | 4 %, champ variable selon les textes (@sec-cnss-1992) | déplafonnée |
+| depuis le [1er janvier 2019]{.insecable} | 10 % (5 % + 5 %) | 1,5 % | 6,5 % | rémunération entière, au moins le salaire minimum |
+
+: Taux des cotisations du régime général, en pourcentage de la rémunération soumise à cotisation. {#tbl-cnss-taux}
+
+## Avant 1992 {#sec-cnss-avant-1992}
+
+Les taux en vigueur avant le 20 août 1992 sont rappelés par les arrêtés d'application de la réforme de 1992 :
+6,5 % pour les pensions, dont 3 % à la charge du travailleur et 3,5 % à celle de l'employeur, 1 % pour les risques
+professionnels et 16,7 % pour les allocations familiales [@cd-am-049-1992, art. 2 et 3]. Les allocations familiales
+ne sont dues que par les employeurs soumis au régime de compensation, et leur taux s'applique au plafond des
+rémunérations : 1 869 zaïres par mois, contre 150 000 zaïres pour les pensions et les risques professionnels
+[@cd-am-050-1992, art. 1er et 3].
+<!-- TODO (documentaliste) : décret-loi du 29 juin 1961 et arrêté départemental n° 0021 du 10 avril 1978 sur copie officielle ; taux de 1961 à 1977. -->
+
+## 1992 : des taux relevés, une assiette déplafonnée {#sec-cnss-1992}
+
+Trois textes du 20 août 1992 réforment les cotisations. Le taux des pensions passe à 7 % et celui des risques
+professionnels à 1,5 % [@cd-ord-92-088, art. 1er] ; la part du travailleur et celle de l'employeur sont chacune de
+3,5 % [@cd-ord-92-088, art. 2]. Le taux des allocations familiales est « ramené de 16,7 % à 4 % à charge
+exclusivement de l'employeur » [@cd-ol-92-089, art. 1er], et l'assiette des trois branches est « déplafonnée
+intégralement » [@cd-ord-92-087, art. 1er]. Les textes s'appliquent dès leur signature. Le taux de 4 % reste dû par
+les seuls employeurs soumis au régime de compensation [@cd-am-049-1992, art. 2]. L'arrêté du 10 décembre
+2012 sur l'affiliation et le versement des cotisations reprend ces taux, « pour toute l'étendue de la République
+démocratique du Congo » [@cd-am-049-2012, art. 18].
+
+## 2016-2019 : la loi de sécurité sociale et la CNSS {#sec-cnss-2016}
+
+La loi n° 16/009 du 15 juillet 2016 assoit les cotisations sur l'ensemble de la rémunération, renvoie la fixation
+des taux à un décret du Premier ministre et limite la part du travailleur à la moitié de la cotisation des pensions
+[@cd-jo-2018-recueil-secu, loi n° 16/009, art. 13 à 18]. Le décret n° 18/041 du 24 novembre 2018 porte les pensions
+à 10 %, à raison de 5 % pour l'employeur et 5 % pour le travailleur, et les prestations aux familles à 6,5 %, à la
+charge exclusive de l'employeur ; le taux des risques professionnels reste de 1,5 %, majorable jusqu'au double pour
+l'employeur qui ne se conforme pas à la loi [@cd-jo-2018-recueil-secu, décret n° 18/041, art. 2 à 5]. Les nouveaux
+taux s'appliquent au 1er janvier 2019 ; d'ici là, le décret maintient 7 % pour les pensions et 4 % pour les
+prestations aux familles « dans l'ex-province du Katanga » [@cd-jo-2018-recueil-secu, décret n° 18/041, art. 10].
+L'assiette ne peut être inférieure au salaire minimum interprofessionnel garanti [@cd-jo-2018-recueil-secu,
+décret n° 18/041, art. 8].
+<!-- TODO (juriste) : allocations familiales 2013-2018 hors Katanga (arrêté de 2012 : tout le pays ; décret de 2018 : ex-Katanga). -->
