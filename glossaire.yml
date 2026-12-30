@@ -1,2 +1,28 @@
 # Glossaire du recueil (socle.glossaire) : source des annexes `_glossaire.qmd` et des infobulles.
-entries: []
+# Une entrée par notion, bloc `fr:`. `source_definition` : une clé d'un site/fr/*/references.json, avec localisation.
+entries:
+  - id: tva
+    acronyme: TVA
+    statut: valide
+    source_definition: {ref: cd-cdi-2023, locator: "ord.-loi n° 10/001, art. 1er"}
+    references: []
+    voir_aussi: [ica]
+    fr:
+      terme: Taxe sur la valeur ajoutée
+      definition: >-
+        Impôt général sur la consommation institué par l'ordonnance-loi n° 10/001 du 20 août 2010, appliqué
+        depuis le 1er janvier 2012 ; l'assujetti déduit la taxe payée sur ses achats de celle qu'il facture.
+      synonymes: [TVA]
+
+  - id: ica
+    acronyme: ICA
+    statut: valide
+    source_definition: {ref: cd-cdi-2023, locator: "ord.-loi n° 10/001, art. 77"}
+    references: []
+    voir_aussi: [tva]
+    fr:
+      terme: Impôt sur le chiffre d'affaires
+      definition: >-
+        Impôt sur les ventes régi par l'ordonnance-loi n° 69/058 du 5 décembre 1969, abrogé et remplacé par
+        la taxe sur la valeur ajoutée au 1er janvier 2012.
+      synonymes: [ICA]

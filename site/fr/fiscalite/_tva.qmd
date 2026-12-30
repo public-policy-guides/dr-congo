@@ -1,0 +1,69 @@
+# La taxe sur la valeur ajoutée {#sec-tva}
+
+<!-- Un dispositif : la taxe sur la valeur ajoutée. Chaque valeur est reliée à un texte et à un statut : voir
+dispositifs/tva.yml. Références JO : catalogue officiel journalofficiel.cd ; textes lus sur les copies de la DGI et du
+Ministère du Budget (Q398 a). -->
+
+La République démocratique du Congo taxe la valeur ajoutée depuis le 1er janvier 2012. Ce chapitre date chaque
+changement de la taxe, de l'ordonnance-loi de 2010 qui l'institue à la loi de finances pour 2023, et signale les
+valeurs qui ne sont pas établies sur un texte officiel.
+
+## Vue d'ensemble {#sec-tva-ensemble}
+
+L'ordonnance-loi n° 10/001 du 20 août 2010 institue « un impôt général sur la consommation dénommé taxe sur la
+valeur ajoutée » [@cd-cdi-2023, ord.-loi n° 10/001, art. 1er]. Elle remplace l'[impôt sur le chiffre
+d'affaires](#g-ica) de 1969, qu'elle abroge [@cd-cdi-2023, art. 77], et entre en vigueur « endéans dix-huit mois
+à dater de sa signature » [@cd-cdi-2023, art. 78]. La [TVA](#g-tva) s'applique à partir du 1er janvier 2012 : les
+entreprises assujetties qui détiennent des stocks à cette date reçoivent un crédit égal à l'impôt sur le chiffre
+d'affaires qui les grève au 31 décembre 2011 [@cd-cdi-2023, mesures d'exécution, stocks au 31 décembre 2011].
+L'ordonnance-loi figure au *Journal officiel* du 1er janvier 2011 (n° 1) et au numéro spécial du 20 janvier 2012,
+avec la loi qui la ratifie, le décret d'exécution et les premiers arrêtés d'application [@cd-ol-10-001].
+
+| Texte | En vigueur à partir du | Ce qu'il change | Taux |
+|---|---|---|---|
+| Ordonnance-loi n° 10/001 du 20 août 2010 | [1er janvier 2012]{.insecable} | institue la TVA, abroge l'impôt sur le chiffre d'affaires | 16 % (rédaction d'origine non établie) |
+| Ordonnance-loi n° 001/2012 du 21 septembre 2012 | [24 septembre 2012]{.insecable} | champ et exonérations | inchangé |
+| Ordonnance-loi n° 13/007 du 23 février 2013 | [27 février 2013]{.insecable} | contenu non établi | non établi |
+| Loi de finances n° 21/029 du 31 décembre 2021 | [1er janvier 2022]{.insecable} | réécrit l'article 35 : taux réduit | 16 % ; 8 % ; 0 % |
+| Loi de finances n° 22/071 du 28 décembre 2022 | [1er janvier 2023]{.insecable} | élargit la liste du taux réduit | 16 % ; 8 % ; 0 % |
+
+: Textes successifs de la taxe sur la valeur ajoutée et taux. {#tbl-tva-textes}
+
+## Les taux {#sec-tva-taux}
+
+### 2012-2021 : un taux de 16 % {#sec-tva-2012}
+
+Le taux de la TVA est fixé par l'article 35 de l'ordonnance-loi. Sa rédaction d'origine n'est pas établie ici :
+le Code des impôts ne donne que la rédaction en vigueur en 2023.
+<!-- TODO (documentaliste) : rédaction d'origine de l'art. 35 sur copie officielle, ou achat du texte au JO (Q398 a, accord de l'auteur). --> Les prévisions de recettes du projet de loi de finances pour 2021 calculent la taxe au taux de
+16 % [@cd-plf-2021-doc4], et la réforme de 2022 présente le taux réduit comme une exception au taux normal de
+16 % [@cd-plf-2022-doc1, art. 16]. L'ordonnance-loi n° 001/2012 du 21 septembre 2012 modifie le champ et les
+exonérations sans toucher au taux ; elle entre en vigueur dès sa publication [@cd-ol-001-2012]. Une deuxième
+ordonnance-loi, n° 13/007 du 23 février 2013, modifie à nouveau l'ordonnance de 2010 ; son contenu n'est pas
+établi ici [@cd-ol-13-007].
+<!-- TODO (documentaliste) : copie officielle de l'ord.-loi n° 13/007. -->
+
+### Depuis 2022 : trois taux {#sec-tva-2022}
+
+La loi de finances pour 2022 réécrit l'article 35 [@cd-lf-21-029; @cd-depenses-fiscales-2022]. Le projet de loi
+prévoit trois taux : un taux normal de 16 % « applicable à toutes les opérations imposables à l'exclusion des
+opérations soumises au taux réduit ou au taux zéro », un taux réduit de 8 % sur dix-sept produits (poissons
+congelés et salés, viandes, riz, sucre, lait en poudre, eau de table, sel iodé, savon de ménage, allumettes) et
+un taux de 0 % « applicable aux exportations et opérations assimilées » [@cd-plf-2022-doc1, art. 16]. La liste
+votée n'est pas établie ici : c'est celle du projet.
+<!-- TODO (documentaliste) : texte voté de la loi de finances n° 21/029 (copie officielle). -->
+
+La loi de finances pour 2023 réécrit encore l'article 35 [@cd-lf-22-071]. Le taux réduit de 8 % couvre alors
+vingt-quatre positions tarifaires (viandes et abats, poissons congelés, séchés et salés, riz, sucres,
+préparations lactées pour nourrissons, eau de table, sel iodé, savons de ménage, allumettes) et « la vente des
+billets d'avion sur le trafic aérien national » ; le taux normal reste de 16 % et le taux zéro vise les
+exportations [@cd-cdi-2023, ord.-loi n° 10/001, art. 35]. C'est la rédaction du Code des impôts mis à jour au
+10 juillet 2023.
+
+## Les suspensions de perception {#sec-tva-suspensions}
+
+À côté des taux, le gouvernement suspend par décret la perception de la taxe sur des biens désignés : produits
+de première nécessité et biens de la cimenterie et de l'immobilier depuis les décrets du 15 octobre 2022,
+publiés au *Journal officiel* du 15 novembre 2022 [@cd-jo-decrets-tva-2022]. Ces décrets ne modifient pas
+l'article 35 ; leurs listes de biens ne sont pas reprises ici.
+<!-- TODO (documentaliste) : copies officielles des décrets n° 22/30, 22/31, 24/07 et de leurs modifications. -->

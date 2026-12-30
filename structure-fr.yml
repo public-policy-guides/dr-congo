@@ -63,6 +63,7 @@ parties:
       législative et leur rendement.'
     chapitres:
     - index.qmd
+    - _tva.qmd
     annexes:
     - _glossaire.qmd
   - slug: cotisations_sociales

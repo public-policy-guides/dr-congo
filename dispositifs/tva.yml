@@ -1,0 +1,166 @@
+# Dispositif « taxe sur la valeur ajoutée » de la RDC — étapes datées et textes.
+# Validé par socle.dispositif ; alimente la chronologie et la base législative du chapitre TVA (volume fiscalite).
+# Règle de lecture (Q398 a, 30/12/2026) : la référence JO vient du catalogue officiel journalofficiel.cd (métadonnées
+# libres : n°, date) ; le texte est lu sur la copie de l'administration émettrice (DGI : Code des impôts mis à jour au
+# 10 juillet 2023 ; Ministère du Budget : projets de loi de finances, document des dépenses fiscales) : reproduction,
+# pas le JO lui-même. Rien n'est acheté sans accord de l'auteur, texte par texte.
+# Dates d'effet : clause d'effet du texte ; loi de finances pour l'année N : 1er janvier N.
+# statut : verifie | annonce | a_reconstituer.
+
+id: tva
+titre: Taxe sur la valeur ajoutée (TVA)
+etapes:
+  - periode: jusqu'au 31 décembre 2011
+    nature: >
+      Avant la TVA, la consommation est taxée par l'impôt sur le chiffre d'affaires (ICA), régi par
+      l'ordonnance-loi n° 69/058 du 5 décembre 1969, que l'ordonnance-loi instituant la TVA abroge (art. 77).
+      Les mesures de transition parlent de biens « ayant supporté l'impôt sur le chiffre d'affaires au taux
+      de 3 % » et « au taux de 15 % ».
+    statut: verifie
+    textes:
+      - titre: Ordonnance-loi n° 10/001 du 20 août 2010 portant institution de la taxe sur la valeur ajoutée
+        article: art. 77 (abrogation de l'ordonnance-loi n° 69/058 du 5 décembre 1969 relative à l'impôt sur le chiffre d'affaires)
+        jo: Journal officiel, première partie, n° spécial du 20 janvier 2012, col. 3
+        url: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
+        lecture: Code des impôts DGI mis à jour au 10/07/2023 (reproduction), p. 249 du document
+      - titre: Arrêté ministériel n° 066/CAB/MIN/FINANCES/2011 du 29 novembre 2011 fixant les modalités de traitement de l'impôt sur le chiffre d'affaires grevant les stocks et des crédits d'impôt sur le chiffre d'affaires existant au 31 décembre 2011, modifié par l'arrêté n° 074 du 13 janvier 2012
+        article: décote de 2,64 % (ICA à 3 %) et de 11,85 % (ICA à 15 %)
+        jo: Journal officiel, première partie, n° spécial du 20 janvier 2012
+        url: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
+        lecture: Code des impôts DGI 2023 (reproduction), partie TVA, sous-partie II
+    # TODO : taux et histoire de l'ICA (1969-2011) à reconstituer sur le catalogue du JO.
+
+  - periode: à partir du 1er janvier 2012
+    nature: >
+      L'ordonnance-loi n° 10/001 du 20 août 2010 institue « un impôt général sur la consommation dénommé
+      taxe sur la valeur ajoutée » (art. 1er) ; elle entre en vigueur « endéans dix-huit mois à dater de sa
+      signature » (art. 78). La TVA s'applique à compter du 1er janvier 2012 : les entreprises assujetties
+      qui détiennent des stocks « à la date du 1er janvier 2012 » reçoivent un crédit de l'ICA qui les grève
+      au 31 décembre 2011. Le décret n° 011/42 du 22 novembre 2011 en fixe les mesures d'exécution ; la loi
+      n° 11/005 du 25 juin 2011 ratifie l'ordonnance-loi. Un taux unique de 16 %, le taux zéro réservé aux
+      exportations et opérations assimilées.
+    date_effet: "2012-01-01"
+    rupture: true
+    statut: annonce
+    textes:
+      - titre: Ordonnance-loi n° 10/001 du 20 août 2010 portant institution de la taxe sur la valeur ajoutée
+        article: art. 1er (institution), art. 35 (taux), art. 78 (entrée en vigueur)
+        jo: Journal officiel, première partie, n° 1 du 1er janvier 2011 ; republiée au n° spécial du 20 janvier 2012, col. 3
+        url: https://journalofficiel.cd/publication/019ee244-c4ab-71a1-bee7-2dc2f83df63a/apercu
+        lecture: >
+          art. 1er et 78 lus sur le Code des impôts DGI 2023 (reproduction) ; rédaction d'origine de l'art. 35
+          (16 %) non lue sur une copie officielle (piste : copie Droitcongolais, non citable) ; texte du JO payant
+          (7 USD, Q398 a : achat sur accord). Le 16 % est appliqué dans les calculs de recettes du PLF 2021
+          (document 4, Ministère du Budget).
+      - titre: Loi n° 11/005 du 25 juin 2011 relative à la ratification de l'ordonnance-loi n° 10/001 du 20 août 2010
+        jo: Journal officiel, première partie, n° spécial du 20 janvier 2012, col. 32
+        url: https://journalofficiel.cd/publication/019ee244-c4e9-731e-b623-8975bdaaaaf6/apercu
+      - titre: Décret n° 011/42 du 22 novembre 2011 portant mesures d'exécution de l'ordonnance-loi n° 10/001 du 20 août 2010
+        jo: Journal officiel, n° spécial du 5 janvier 2012 ; republié au n° spécial du 20 janvier 2012, col. 33
+        url: https://journalofficiel.cd/publication/019ee244-c510-71b5-856e-e3d52a6c37fa/apercu
+    # TODO : rédaction d'origine de l'art. 35 (taux unique 16 %, taux zéro) sur copie officielle ou achat (Q398 a).
+
+  - periode: à partir du 24 septembre 2012
+    nature: >
+      L'ordonnance-loi n° 001/2012 du 21 septembre 2012 modifie et complète l'ordonnance-loi instituant la
+      TVA (champ, exonérations, régime des missions diplomatiques), sans toucher au taux. Elle entre en
+      vigueur dès sa publication au Journal officiel.
+    date_effet: "2012-09-24"
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Ordonnance-loi n° 001/2012 du 21 septembre 2012 modifiant et complétant certaines dispositions de l'ordonnance-loi n° 10/001 du 20 août 2010
+        article: article final (entrée en vigueur à la publication)
+        jo: Journal officiel, n° spécial du 24 septembre 2012
+        url: https://dgi.gouv.cd/wp-content/uploads/2025/10/ord-loi-001.pdf
+        lecture: copie DGI (scan, OCR page à page), reproduction
+
+  - periode: à partir du 27 février 2013
+    nature: >
+      L'ordonnance-loi n° 13/007 du 23 février 2013 modifie et complète à nouveau l'ordonnance-loi
+      n° 10/001 ; la loi n° 13/020 du 26 juin 2013 la ratifie. Contenu non établi.
+    date_effet: "2013-02-27"
+    portee: ajustement
+    statut: annonce
+    textes:
+      - titre: Ordonnance-loi n° 13/007 du 23 février 2013 modifiant et complétant certaines dispositions de l'ordonnance-loi n° 10/001 du 20 août 2010
+        jo: Journal officiel, n° spécial du 27 février 2013
+        url: https://journalofficiel.cd/publication/019ee244-239a-710d-a0ca-30272412c4da/apercu
+      - titre: Loi n° 13/020 du 26 juin 2013 portant ratification de l'ordonnance-loi n° 13/007
+        jo: Journal officiel, n° 14 du 15 juillet 2013
+        url: https://journalofficiel.cd/publication/019ee244-4753-7202-84ea-dc93dd257b72/apercu
+
+  - periode: à partir du 1er janvier 2022
+    nature: >
+      La loi de finances pour 2022 réécrit l'article 35 : trois taux, un taux normal de 16 % « applicable à
+      toutes les opérations imposables à l'exclusion des opérations soumises au taux réduit ou au taux zéro »,
+      un taux réduit de 8 % sur une liste de produits de première nécessité (poissons, viandes, riz, sucre,
+      lait, eau de table, sel iodé, savon de ménage, allumettes) et le taux zéro des exportations.
+    date_effet: "2022-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi de finances n° 21/029 du 31 décembre 2021 pour l'exercice 2022
+        article: art. 16 (art. 35 de l'ordonnance-loi n° 10/001)
+        jo: Journal officiel, n° spécial du 13 janvier 2022
+        url: https://www.budget.gouv.cd/wp-content/uploads/budget2024/projet/document_11_depenses_fiscales_2022_impr.pdf
+        lecture: >
+          modification de l'art. 35 attestée par le rapport des dépenses fiscales 2022 (Ministère du Budget) et
+          l'annotation du Code des impôts DGI 2023 ; rédaction lue sur le projet de loi (document 1 du PLF 2022,
+          art. 16, 17 produits) : la liste votée n'est pas lue.
+
+  - periode: depuis octobre 2022 (suspensions de perception)
+    nature: >
+      À côté des taux, l'État suspend par décret la perception de la TVA sur des biens désignés : produits
+      de première nécessité (décret n° 22/30 du 15 octobre 2022, modifié en 2023), ciment et immobilier
+      (décret n° 22/31, modifié en 2023, 2024 et 2025), produits alimentaires de première nécessité (décret
+      n° 24/07 du 19 septembre 2024). Ces suspensions ne modifient pas l'article 35 ; listes de biens non établies.
+    date_effet: "2022-11-15"
+    portee: ajustement
+    free_period: true
+    statut: annonce
+    textes:
+      - titre: Décret n° 22/30 du 15 octobre 2022 portant suspension de la perception de la TVA sur les produits de première nécessité
+        jo: Journal officiel, n° 22 du 15 novembre 2022
+        url: https://journalofficiel.cd/publication/019ee244-cf79-7158-a7fe-4952adc5a9c8/apercu
+      - titre: Décret n° 22/31 du 15 octobre 2022 portant suspension de la perception de la TVA à l'importation et à la vente de certains biens (cimenterie, immobilier)
+        jo: Journal officiel, n° 22 du 15 novembre 2022
+        url: https://journalofficiel.cd/publication/019ee244-cfa9-702c-a436-80ae17ecd86b/apercu
+      - titre: Décret n° 24/07 du 19 septembre 2024 portant suspension de la perception de la TVA et rabattement des taux sur les produits alimentaires de première nécessité
+        jo: Journal officiel, n° 22 du 15 novembre 2024
+        url: https://journalofficiel.cd/publication/019ee248-79a2-7117-a63c-a4e42e851f21/apercu
+
+  - periode: à partir du 1er janvier 2023
+    nature: >
+      La loi de finances pour 2023 réécrit encore l'article 35 : le taux réduit de 8 % couvre 24 positions
+      tarifaires (viandes et abats, poissons congelés, séchés et salés, riz, sucres, préparations lactées,
+      eau de table, sel iodé, savons de ménage, allumettes) et la vente des billets d'avion sur le trafic
+      aérien national ; taux normal de 16 % et taux zéro inchangés. C'est l'état en vigueur au Code des
+      impôts mis à jour au 10 juillet 2023.
+    date_effet: "2023-01-01"
+    statut: verifie
+    textes:
+      - titre: Loi de finances n° 22/071 du 28 décembre 2022 pour l'exercice 2023
+        article: art. 35 de l'ordonnance-loi n° 10/001
+        jo: Journal officiel, n° spécial du 6 janvier 2023
+        url: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
+        lecture: Code des impôts DGI 2023 (reproduction), art. 35 de la partie TVA, p. 225-227 ; identique au document 1 du PLF 2023
+
+
+parametres:
+  - id: taux_normal
+    libelle: Taux normal
+    unite: "%"
+    champ: toutes les opérations imposables hors taux réduit et taux zéro
+    glossaire: tva
+    valeurs:
+      "2012-01-01": 0.16
+      "2022-01-01": 0.16
+      "2023-01-01": 0.16
+  - id: taux_reduit
+    libelle: Taux réduit
+    unite: "%"
+    champ: produits de première nécessité listés à l'article 35 ; billets d'avion du trafic national (2023)
+    valeurs:
+      "2022-01-01": 0.08
+      "2023-01-01": 0.08

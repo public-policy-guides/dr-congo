@@ -1,0 +1,61 @@
+# Catalogue des séries macro de la RDC. Validé par socle.serie.charger_catalogue().
+# Amorce du 2026-12-30 (état des lieux) : aucune série n'est encore en cache (data/seriescache/) ; chaque entrée dit
+# la source visée et ce qui reste à faire. Registre des sources : ~/data/policy-guides-sources/dr-congo/sources/registre.yml.
+
+- id: cd.pib_nominal
+  titre: PIB nominal
+  unite: milliards de francs congolais
+  perimetre: République démocratique du Congo
+  frequence: A
+  famille: pib_nominal
+  sources:
+    - nom: Institut national de la statistique, comptes nationaux 2017-2023 (annoncés)
+      url: https://ins.gouv.cd/
+  caveats:
+    - 'À collecter : base des comptes et rétropolation à établir avant toute valeur.'
+
+- id: cd.ipc
+  titre: Indice des prix à la consommation (Kinshasa)
+  unite: indice
+  perimetre: Kinshasa
+  frequence: M
+  sources:
+    - nom: Banque centrale du Congo, bulletins mensuels d'informations statistiques
+      url: https://www.bcc.cd/statistiques
+  caveats:
+    - 'À collecter : base de l''indice et couverture à établir.'
+
+- id: cd.taux_change
+  titre: Taux de change du franc congolais (CDF pour 1 USD)
+  unite: CDF par USD
+  perimetre: République démocratique du Congo
+  frequence: M
+  sources:
+    - nom: Banque centrale du Congo, statistiques (taux de change)
+      url: https://www.bcc.cd/statistiques
+  caveats:
+    - 'À collecter. Les documents budgétaires chiffrent en francs congolais et en dollars : le taux retenu doit être daté.'
+
+- id: cd.recettes_tva
+  titre: Recettes de la taxe sur la valeur ajoutée (intérieure et à l'importation)
+  unite: milliards de francs congolais
+  perimetre: pouvoir central
+  frequence: A
+  sources:
+    - nom: Ministère du Budget, projets de loi de finances, document n° 4 (analyse explicative des recettes) et document n° 1 (exposé des motifs)
+      url: https://budget.gouv.cd/budget-2025/
+      consulte_le: 2026-12-30
+  caveats:
+    - 'À collecter : prévisions (projets de loi) et réalisations (rapports d''exécution) à distinguer ; TVA intérieure (DGI) et à l''importation (DGDA) séparées.'
+
+- id: cd.recettes_fiscales
+  titre: Recettes fiscales du pouvoir central
+  unite: milliards de francs congolais
+  perimetre: pouvoir central
+  frequence: A
+  sources:
+    - nom: FMI, rapports d'Article IV (TOFE), piste seulement
+    - nom: Ministère du Budget, rapports d'exécution budgétaire
+      url: https://budget.gouv.cd/
+  caveats:
+    - 'À collecter ; le TOFE du FMI sert de contrôle croisé, pas de source citée.'
