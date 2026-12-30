@@ -17,6 +17,7 @@ book:
       les pays](https://tax-benefit.org/)'
   chapters:
   - index.qmd
+  - _allocations_familiales.qmd
   appendices:
   - _glossaire.qmd
 bibliography:

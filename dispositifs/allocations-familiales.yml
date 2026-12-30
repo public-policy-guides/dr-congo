@@ -1,0 +1,136 @@
+# Dispositif « allocations familiales » de la RDC : deux mécanismes, distingués par `regime`.
+# - employeur : allocations familiales minima dues par l'employeur au travailleur (droit du travail), montant journalier
+#   par enfant indexé sur le SMIG du manœuvre ordinaire, fixé par le même acte que le SMIG ;
+# - securite_sociale : prestations aux familles de la CNSS depuis le 1er janvier 2019 (montant forfaitaire mensuel).
+# Chapitre prestations_sociales/_allocations_familiales.qmd. Règle de lecture (Q398 a) : référence JO = catalogue officiel ;
+# texte lu au champ description des notices officielles ou sur le JO n° spécial du 5/12/2018 hébergé par la CNSS.
+# Dépouillement : docs/notes/depouillement-allocations-familiales-2026-12-30.md (chiffré).
+# statut : verifie | annonce | a_reconstituer.
+
+id: allocations-familiales
+titre: Allocations familiales
+etapes:
+  - periode: 1961 - 2002
+    regime: employeur
+    nature: >
+      Le décret-loi du 29 juin 1961 organique de la sécurité sociale met les allocations familiales à la charge de
+      l'employeur, qui les verse en espèces au travailleur pour chaque enfant à charge ; des montants journaliers
+      minima sont ensuite fixés par ordonnance avec les salaires minima. Les montants antérieurs à 2002 ne sont pas
+      établis.
+    statut: annonce
+    textes:
+      - titre: Décret-loi du 29 juin 1961 organique de la sécurité sociale
+        article: art. 31 à 37
+        lecture: piste seulement (Codes Larcier t. IV, éditeur privé) ; texte du Moniteur congolais non lu
+    # TODO : ordonnances de salaires minima et d'allocations familiales minima 1967-2001 (avant 1984 hors catalogue du JO).
+
+  - periode: à partir du 3 juillet 2002
+    regime: employeur
+    nature: >
+      Le décret n° 079/2002 fixe la règle : le montant journalier de l'allocation familiale minimale pour tout enfant
+      à charge « équivaut à un dixième » du SMIG du manœuvre ordinaire. Le décret n° 080/2002 du même jour fixe le
+      SMIG à 335 FC par jour, soit une allocation de 33,50 FC par jour et par enfant ; il « sort ses effets à la
+      date de sa signature ».
+    date_effet: "2002-07-03"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Décret n° 079/2002 déterminant les modalités de fixation et d'ajustement du salaire minimum interprofessionnel garanti, des allocations familiales minima et de la contre-valeur du logement
+        article: art. 12
+        jo: Journal officiel, n° 14 du 15 juillet 2002
+        url: https://journalofficiel.cd/publication/019ee247-3e0c-736b-9121-4512a42bfc10/apercu
+        lecture: texte au champ description de la notice officielle
+      - titre: Décret n° 080/2002 portant fixation du salaire minimum interprofessionnel garanti, des allocations familiales minima et de la contre-valeur du logement
+        article: art. 1er (SMIG 335 FC), art. 3 (1/10), art. final (effet à la signature)
+        jo: Journal officiel, n° 14 du 15 juillet 2002
+        url: https://journalofficiel.cd/publication/019ee247-3e1e-71d5-aac4-c8bb58ec6cc4/apercu
+        lecture: texte au champ description de la notice officielle ; signature du 3/07/2002 (métadonnée du catalogue)
+
+  - periode: à partir du 1er juillet 2008
+    regime: employeur
+    nature: >
+      L'ordonnance n° 08/040 du 30 avril 2008 porte le SMIG à 1 680 FC par jour, payable en deux paliers : 1 120 FC à
+      partir du 1er juillet 2008, 1 680 FC à partir du 1er janvier 2009. L'allocation familiale reste égale au
+      dixième du SMIG : 112 FC, puis 168 FC par jour et par enfant.
+    date_effet: "2008-07-01"
+    statut: verifie
+    textes:
+      - titre: Ordonnance n° 08/040 du 30 avril 2008 portant fixation du salaire minimum interprofessionnel garanti, des allocations familiales minima et de la contre-valeur du logement
+        article: art. 2, 3, 5
+        jo: Journal officiel, n° spécial du 10 mai 2008
+        url: https://journalofficiel.cd/publication/019ee245-d0c8-72d1-9ad3-eb850dbe7349/apercu
+        lecture: texte au champ description de la notice officielle
+
+  - periode: à partir du 1er janvier 2018
+    regime: employeur
+    nature: >
+      Le décret n° 18/017 du 22 mai 2018 change la règle : l'allocation journalière par enfant est égale au
+      vingt-septième du SMIG du manœuvre ordinaire. Le SMIG, fixé à 7 075 FC par jour, est payé en trois paliers
+      (2 358,33 FC au 1er janvier 2018, 4 716,66 FC au 1er juillet 2018, 7 075 FC au 1er janvier 2019 ; quatre
+      paliers dans l'agro-industrie et l'élevage), soit une allocation de 262,04 FC par jour et par enfant au
+      dernier palier.
+    date_effet: "2018-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Décret n° 18/017 du 22 mai 2018 portant fixation du salaire minimum interprofessionnel garanti, des allocations familiales minima et de la contre-valeur du logement
+        article: art. 2, 3, 5
+        jo: Journal officiel, n° 11 du 31 mai 2018
+        url: https://journalofficiel.cd/publication/019ee243-2ae8-72bf-86b9-5ae606517c05/apercu
+        lecture: texte au champ description de la notice officielle (s'arrête à l'art. 5)
+    # TODO : décret n° 25/22 du 30 mai 2025 (SMIG 14 500 puis 21 500 FC, 1/27 maintenu selon des pistes tierces) : absent du catalogue.
+
+  - periode: à partir du 15 juillet 2016
+    regime: securite_sociale
+    nature: >
+      La loi n° 16/009 du 15 juillet 2016 crée la branche des prestations aux familles du régime général :
+      allocations prénatales, de maternité et familiales, servies directement par la caisse à l'assuré qui justifie
+      de trois mois consécutifs d'activité, pour chacun des enfants à charge, sans limite de nombre, jusqu'à 25 ans
+      au plus ; les montants sont fixés par arrêté. Avant la loi, la sécurité sociale ne connaissait qu'un régime de
+      compensation (employeurs de l'ex-Katanga).
+    date_effet: "2016-07-15"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi n° 16/009 du 15 juillet 2016 fixant les règles relatives au régime général de la sécurité sociale
+        article: art. 34, 35, 50, 53, 54, 56
+        jo: Journal officiel, n° spécial du 28 juillet 2016
+        url: https://cnss.cd/wp-content/uploads/2024/04/Recueil-de-textes-legal-reglementaires-et-mesures-dexecution-de-la-loi-16-009-du-15-juillet-2016.pdf
+        lecture: recueil du JO n° spécial du 5/12/2018 hébergé par la CNSS
+
+  - periode: à partir du 1er janvier 2019
+    regime: securite_sociale
+    nature: >
+      L'arrêté ministériel n° 137 du 8 novembre 2018 fixe l'allocation familiale de la CNSS à 8 100 FC par mois pour
+      chaque enfant bénéficiaire, payée à terme échu chaque trimestre ; il sort ses effets au 1er janvier 2019. Un
+      arrêté du même jour fixe les allocations prénatales à 48 600 FC au total, en trois tranches de 16 200 FC. Le
+      financement est la cotisation patronale de 6,5 % (décret n° 18/041). Aucune revalorisation n'apparaît au
+      catalogue du Journal officiel.
+    date_effet: "2019-01-01"
+    statut: verifie
+    textes:
+      - titre: Arrêté ministériel n° 137/CAB/MINETAT/MTEPS/01/2018 du 8 novembre 2018 déterminant le montant, les modalités de paiement des allocations familiales et les conditions de leur interruption
+        article: art. 3, 4, 10
+        jo: Journal officiel, n° spécial du 5 décembre 2018
+        url: https://cnss.cd/wp-content/uploads/2024/04/Recueil-de-textes-legal-reglementaires-et-mesures-dexecution-de-la-loi-16-009-du-15-juillet-2016.pdf
+        lecture: recueil du JO n° spécial du 5/12/2018 (p. 63-65) ; effet au 1/1/2019 lu à l'art. 10 de la notice officielle (019ee243-bbea)
+      - titre: Arrêté ministériel n° 144/CAB/MINETAT/MTEPS/01/2018 du 8 novembre 2018 (allocations prénatales)
+        article: art. 2, 5
+        jo: Journal officiel, n° spécial du 5 décembre 2018
+        url: https://journalofficiel.cd/publication/019ee243-bc4f-73d1-ba72-940f85e0c028/apercu
+        lecture: texte au champ description de la notice officielle ; recueil p. 103-105
+
+parametres:
+  - id: af_employeur_part_smig
+    libelle: Allocation familiale minimale par enfant et par jour (employeur), en part du SMIG journalier
+    unite: "%"
+    regime: employeur
+    valeurs:
+      "2002-07-03": 0.10
+      "2018-01-01": 0.037037
+  - id: af_cnss_mensuelle
+    libelle: Allocation familiale de la CNSS par enfant et par mois
+    unite: FC
+    regime: securite_sociale
+    valeurs:
+      "2019-01-01": 8100

@@ -1,0 +1,46 @@
+# Les allocations familiales {#sec-af}
+
+<!-- Un dispositif : allocations familiales, deux mécanismes (employeur ; CNSS). Voir dispositifs/allocations-familiales.yml. -->
+
+Deux allocations familiales coexistent en RDC. La première est due par l'employeur au travailleur, pour chaque
+enfant à charge, en vertu du droit du travail : son montant minimal est fixé chaque jour en proportion du salaire
+minimum interprofessionnel garanti (SMIG), par le texte qui fixe le SMIG. La seconde est servie par la Caisse
+nationale de sécurité sociale (CNSS) depuis le 1er janvier 2019, pour un montant forfaitaire par enfant et par mois,
+financée par une cotisation patronale de 6,5 %. Aucun texte consulté ne dit comment les deux s'articulent.
+<!-- TODO (juriste) : cumul ou substitution de l'allocation de l'employeur et de celle de la CNSS depuis 2019. -->
+
+| En vigueur à partir du | Mécanisme | Règle | Montant |
+|---|---|---|---|
+| [3 juillet 2002]{.insecable} | employeur | 1/10 du SMIG journalier par enfant | 33,50 FC par jour |
+| [1er juillet 2008]{.insecable} | employeur | 1/10 du SMIG | 112 FC par jour, 168 FC au 1er janvier 2009 |
+| [1er janvier 2018]{.insecable} | employeur | 1/27 du SMIG | 262,04 FC par jour au 1er janvier 2019 |
+| [1er janvier 2019]{.insecable} | CNSS | forfait | 8 100 FC par mois |
+
+: Montants des allocations familiales, par enfant. {#tbl-af-montants}
+
+## L'allocation de l'employeur {#sec-af-employeur}
+
+Le décret n° 079/2002 fixe la règle en 2002 : le montant journalier de l'allocation familiale minimale « pour tout
+enfant à charge équivaut à un dixième » du SMIG du manœuvre ordinaire [@cd-decret-079-2002, art. 12]. Le décret
+n° 080/2002, signé le même jour, fixe le SMIG à 335 FC par jour, soit 33,50 FC par jour et par enfant, et prend effet
+à sa signature [@cd-decret-080-2002]. L'ordonnance n° 08/040 du 30 avril 2008 porte le SMIG à 1 680 FC, payé
+1 120 FC à partir du 1er juillet 2008 puis en totalité à partir du 1er janvier 2009 ; l'allocation reste au
+dixième du SMIG, soit 112 FC puis 168 FC par jour [@cd-ord-08-040, art. 2, 3 et 5].
+
+Le décret n° 18/017 du 22 mai 2018 change la proportion : l'allocation journalière par enfant devient égale « à
+1/27ème » du SMIG [@cd-decret-18-017, art. 5]. Le SMIG, fixé à 7 075 FC par jour, est payé en trois paliers :
+2 358,33 FC au 1er janvier 2018, 4 716,66 FC au 1er juillet 2018 et 7 075 FC au 1er janvier 2019, quatre dans
+l'agro-industrie et l'élevage [@cd-decret-18-017, art. 2 et 3]. Au dernier palier, l'allocation est de 262,04 FC
+par jour et par enfant.
+<!-- TODO (documentaliste) : montants antérieurs à 2002 ; décret n° 25/22 du 30 mai 2025 (copie officielle). -->
+
+## L'allocation de la CNSS {#sec-af-cnss}
+
+La loi n° 16/009 du 15 juillet 2016 crée la branche des prestations aux familles du régime général : allocations
+prénatales, de maternité et familiales, servies directement par la caisse à l'assuré qui justifie de trois mois
+consécutifs d'activité, pour chacun de ses enfants à charge, sans limite de nombre [@cd-jo-2018-recueil-secu,
+loi n° 16/009, art. 34, 35 et 50]. L'arrêté ministériel n° 137 du 8 novembre 2018 fixe l'allocation familiale à
+8 100 FC par mois pour chaque enfant bénéficiaire, payée à terme échu à la fin de chaque trimestre civil
+[@cd-jo-2018-recueil-secu, arrêté n° 137, art. 3 et 4] ; il sort ses effets au 1er janvier 2019 [@cd-am-137-2018,
+art. 10]. Un arrêté du même jour fixe les allocations prénatales à 48 600 FC au total, en trois tranches
+[@cd-jo-2018-recueil-secu, arrêté n° 144, art. 2].
