@@ -1,0 +1,107 @@
+# Dispositif « impôt sur les revenus salariaux » de la RDC : impôt professionnel sur les rémunérations (IPR), puis
+# impôt sur le revenu des personnes physiques (IRPP). Validé par socle.dispositif ; chapitre fiscalite/_ipr.qmd.
+# Règle de lecture (Q398 a) : référence JO = catalogue officiel journalofficiel.cd ; texte lu sur la copie de la DGI
+# (reproduction). Datation : clause d'effet du texte ; barème annuel (datation « revenus »).
+# statut : verifie | annonce | a_reconstituer.
+
+id: impot-revenu
+titre: Impôt professionnel sur les rémunérations (IPR), puis impôt sur le revenu des personnes physiques (IRPP)
+etapes:
+  - periode: à partir de 1969
+    nature: >
+      L'ordonnance-loi n° 69/009 du 10 février 1969 relative aux impôts cédulaires sur les revenus organise
+      l'imposition par cédules : impôt mobilier, impôt professionnel (bénéfices et profits, rémunérations), impôt
+      sur les revenus locatifs. L'impôt professionnel sur les rémunérations (IPR) est retenu à la source par
+      l'employeur, selon un barème progressif réduit de 2 % par personne à charge. Le texte est modifié une
+      quarantaine de fois jusqu'en 2022 ; les barèmes antérieurs à 2013 ne sont pas établis ici.
+    date_effet: "1969-02-10"
+    rupture: true
+    statut: annonce
+    textes:
+      - titre: Ordonnance-loi n° 69/009 du 10 février 1969 relative aux impôts cédulaires sur les revenus
+        article: art. 84 (barème), 89 (réduction pour charges de famille), 90 (personnes à charge)
+        url: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
+        lecture: Code des impôts DGI 2023 (reproduction), deuxième partie, bases juridiques (liste des textes modificatifs)
+    # TODO : barèmes 1969-2012 (DL 015/2002, OL 84-022, etc.) sur le catalogue du JO ; date d'effet de 1969 non lue.
+
+  - periode: à partir de l'exercice fiscal 2013
+    nature: >
+      L'ordonnance-loi n° 004/2012 du 21 septembre 2012 réécrit le barème de l'article 84 : dix tranches de 0 % à
+      40 % (0 % jusqu'à 524 160 FC, 15 %, 20 %, 22,5 %, 25 %, 30 %, 32,5 %, 35 %, 37,5 %, 40 % au-delà de 22 956 000 FC
+      de revenu annuel), l'impôt total ne pouvant excéder 30 % du revenu imposable ; impôt minimal de 1 500 FC par
+      mois ; réduction de 2 % par personne à charge (neuf au plus), refusée sur la part du revenu au-delà de la
+      septième tranche. Ces dispositions s'appliquent à compter de l'exercice fiscal 2013 (art. 5). L'ordonnance-loi
+      n° 13/008 du 23 février 2013 modifie à nouveau l'article 84 ; son contenu n'est pas établi ici.
+    date_effet: "2013-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Ordonnance-loi n° 004/2012 du 21 septembre 2012 modifiant et complétant certaines dispositions de l'ordonnance-loi n° 69/009 du 10 février 1969 relative aux impôts cédulaires sur les revenus
+        article: art. 84 (barème), 89, art. 5 (effet à l'exercice fiscal 2013)
+        jo: Journal officiel, n° spécial du 24 septembre 2012
+        url: https://dgi.gouv.cd/wp-content/uploads/2025/10/ord-loi-004.pdf
+        lecture: copie DGI (scan) ; barème lu sur l'image des pages 6 et 7 (OCR à 400 dpi contrôlé à l'œil)
+      - titre: Ordonnance-loi n° 13/008 du 23 février 2013 modifiant et complétant certaines dispositions de l'ordonnance-loi n° 69/009 du 10 février 1969 relative aux impôts cédulaires sur les revenus
+        jo: Journal officiel, n° spécial du 27 février 2013
+        url: https://journalofficiel.cd/publication/019ee244-23ac-70e5-bd93-99acb3707ab3/apercu
+    # TODO : contenu de l'ord.-loi n° 13/008 (art. 84 et 89) ; copie officielle ou achat sur accord (Q398 a).
+
+  - periode: au plus tard en 2023
+    nature: >
+      Le barème de l'article 84 n'a plus que quatre tranches : 3 % jusqu'à 1 944 000 FC, 15 % jusqu'à 21 600 000 FC,
+      30 % jusqu'à 43 200 000 FC, 40 % au-delà ; l'impôt total reste plafonné à 30 % du revenu imposable, l'impôt
+      minimal passe à 2 000 FC par mois. Le Code des impôts attribue la rédaction aux lois de finances n° 18/025
+      du 13 décembre 2018 et n° 19/005 du 31 décembre 2019 ; laquelle des deux a fixé ce barème n'est pas établi.
+      La loi de finances pour 2023 ajoute un taux proportionnel de 3 % sur les primes et avantages des agents et
+      fonctionnaires de l'État (art. 84 bis).
+    date_effet: "2020-01-01"
+    free_period: true
+    statut: annonce
+    textes:
+      - titre: Ordonnance-loi n° 69/009 du 10 février 1969, art. 84, dans sa rédaction issue des lois de finances n° 18/025 et n° 19/005
+        article: art. 84 (barème, plafond, minimum), 84 bis, 89
+        url: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
+        lecture: Code des impôts DGI mis à jour au 10/07/2023 (reproduction), p. 121-124
+      - titre: Loi de finances n° 18/025 du 13 décembre 2018 de l'exercice 2019
+        jo: Journal officiel, n° spécial du 21 décembre 2018
+        url: https://journalofficiel.cd/publication/019ee243-bd6e-709c-b6d0-97e7868ec03d/apercu
+      - titre: Loi de finances n° 19/005 du 31 décembre 2019 pour l'exercice 2020
+        jo: Journal officiel, n° spécial du 3 janvier 2020
+        url: https://journalofficiel.cd/publication/019ee243-722b-728c-af6a-e3d7505d4206/apercu
+    # TODO : date d'effet du barème à quatre tranches (LF 2019 ou 2020) sur copie officielle des lois de finances.
+
+  - periode: à partir du 1er janvier 2026
+    nature: >
+      La loi n° 23/053 du 30 novembre 2023 remplace les impôts cédulaires des personnes physiques par un impôt
+      sur le revenu des personnes physiques (IRPP) assis sur le revenu net global, somme des revenus catégoriels.
+      Le barème reprend les quatre tranches de l'IPR (3 %, 15 %, 30 %, 40 %) et le plafond de 30 % du revenu
+      imposable (art. 118) ; l'impôt sur les revenus salariaux reste retenu chaque mois par l'employeur (art. 119).
+      La loi abroge notamment les titres II et IV de l'ordonnance-loi n° 69/009 et entre en vigueur « après
+      vingt-quatre mois à compter du 31 décembre de l'année de sa promulgation » (art. 153).
+    date_effet: "2026-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi n° 23/053 du 30 novembre 2023 relative à l'impôt sur les sociétés et à l'impôt sur le revenu des personnes physiques
+        article: art. 118 (barème), 119 (retenue), 152 (abrogations), 153 (entrée en vigueur)
+        jo: Journal officiel, première partie, n° spécial du 29 décembre 2023
+        url: https://dgi.gouv.cd/wp-content/uploads/2025/09/loi-is-et-Irpp.pdf
+        lecture: >
+          copie DGI du JO n° spécial du 29/12/2023 (scan, OCR page à page) ; date d'effet : 24 mois après le
+          31/12/2023, lu comme le 1er janvier 2026, cohérent avec la documentation DGI d'octobre 2025 et les
+          communiqués IRPP de 2026.
+
+parametres:
+  - id: plafond
+    libelle: Plafond de l'impôt
+    unite: "%"
+    champ: part du revenu imposable
+    valeurs:
+      "2013-01-01": 0.30
+      "2026-01-01": 0.30
+  - id: reduction_charges
+    libelle: Réduction par personne à charge (neuf au plus)
+    unite: "%"
+    champ: de l'impôt calculé au barème
+    valeurs:
+      "2013-01-01": 0.02

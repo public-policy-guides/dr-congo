@@ -1,0 +1,86 @@
+# Dispositif « impôt sur les bénéfices des sociétés » de la RDC : impôt sur les bénéfices et profits (IBP, impôt
+# professionnel de l'ord.-loi n° 69/009), puis impôt sur les sociétés (IS). Chapitre fiscalite/_ibp.qmd.
+# Règle de lecture (Q398 a) : référence JO = catalogue officiel ; texte lu sur la copie de la DGI (reproduction).
+# statut : verifie | annonce | a_reconstituer.
+
+id: impot-societes
+titre: Impôt sur les bénéfices et profits (IBP), puis impôt sur les sociétés (IS)
+etapes:
+  - periode: à partir de 1969
+    nature: >
+      Les bénéfices des sociétés sont imposés à l'impôt professionnel de l'ordonnance-loi n° 69/009 du
+      10 février 1969 relative aux impôts cédulaires sur les revenus (art. 83), dit impôt sur les bénéfices et
+      profits (IBP). Les taux antérieurs à 2013 ne sont pas établis ici.
+    date_effet: "1969-02-10"
+    rupture: true
+    statut: annonce
+    textes:
+      - titre: Ordonnance-loi n° 69/009 du 10 février 1969 relative aux impôts cédulaires sur les revenus
+        article: art. 83
+        url: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
+        lecture: Code des impôts DGI 2023 (reproduction), annotation des modifications de l'art. 83
+    # TODO : taux 1969-2012 (L. 75/003, DL 015/2002) sur le catalogue du JO.
+
+  - periode: à partir de l'exercice fiscal 2013
+    nature: >
+      L'ordonnance-loi n° 004/2012 du 21 septembre 2012 fixe le taux de l'impôt professionnel à 35 % des
+      bénéfices des sociétés, et à 14 % des sommes payées pour des prestations de services fournies par des
+      personnes non établies en RDC, à compter de l'exercice fiscal 2013 (art. 5). L'ordonnance-loi n° 003/2012
+      du même jour crée un régime propre aux entreprises de petite taille.
+    date_effet: "2013-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Ordonnance-loi n° 004/2012 du 21 septembre 2012 modifiant et complétant certaines dispositions de l'ordonnance-loi n° 69/009 du 10 février 1969
+        article: art. 83 ; art. 5 (effet à l'exercice fiscal 2013)
+        jo: Journal officiel, n° spécial du 24 septembre 2012
+        url: https://dgi.gouv.cd/wp-content/uploads/2025/10/ord-loi-004.pdf
+        lecture: copie DGI (scan), art. 83 lu sur l'image de la page 6
+      - titre: Ordonnance-loi n° 003/2012 du 21 septembre 2012 portant régime fiscal applicable aux entreprises de petite taille en matière d'impôt sur les bénéfices et profits
+        jo: Journal officiel, n° spécial du 24 septembre 2012
+        url: https://dgi.gouv.cd/wp-content/uploads/2025/10/ord-loi-003.pdf
+        lecture: copie DGI (scan), titre lu par OCR
+
+  - periode: au plus tard en 2023
+    nature: >
+      Le taux de l'impôt professionnel est de 30 % des bénéfices et profits des personnes morales et physiques
+      soumises au régime de droit commun, et reste de 14 % pour les prestataires non établis. Le Code des impôts
+      attribue la rédaction de l'article 83 notamment aux lois de finances n° 15/021 du 31 décembre 2015 et
+      n° 18/025 du 13 décembre 2018 ; la date du passage de 35 % à 30 % n'est pas établie.
+    date_effet: "2019-01-01"
+    free_period: true
+    statut: annonce
+    textes:
+      - titre: Ordonnance-loi n° 69/009 du 10 février 1969, art. 83, dans sa rédaction issue des lois de finances n° 15/021 et n° 18/025
+        article: art. 83
+        url: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
+        lecture: Code des impôts DGI mis à jour au 10/07/2023 (reproduction), p. 117
+      - titre: Loi de finances n° 18/025 du 13 décembre 2018 de l'exercice 2019
+        jo: Journal officiel, n° spécial du 21 décembre 2018
+        url: https://journalofficiel.cd/publication/019ee243-bd6e-709c-b6d0-97e7868ec03d/apercu
+    # TODO : date du passage à 30 % (LF 15/021 pour 2016 ou LF 18/025 pour 2019) sur copie officielle.
+
+  - periode: à partir du 1er janvier 2026
+    nature: >
+      La loi n° 23/053 du 30 novembre 2023 institue l'impôt sur les sociétés (IS) : 30 % du bénéfice net
+      imposable (art. 56), avec un impôt minimum de 1 % du chiffre d'affaires déclaré lorsque le résultat est
+      déficitaire ou donne un impôt inférieur (art. 57). Elle entre en vigueur vingt-quatre mois après le
+      31 décembre 2023 (art. 153).
+    date_effet: "2026-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi n° 23/053 du 30 novembre 2023 relative à l'impôt sur les sociétés et à l'impôt sur le revenu des personnes physiques
+        article: art. 56, 57, 153
+        jo: Journal officiel, première partie, n° spécial du 29 décembre 2023
+        url: https://dgi.gouv.cd/wp-content/uploads/2025/09/loi-is-et-Irpp.pdf
+        lecture: copie DGI du JO (scan, OCR page à page)
+
+parametres:
+  - id: taux_societes
+    libelle: Taux sur les bénéfices des sociétés
+    unite: "%"
+    champ: régime de droit commun
+    valeurs:
+      "2013-01-01": 0.35
+      "2026-01-01": 0.30

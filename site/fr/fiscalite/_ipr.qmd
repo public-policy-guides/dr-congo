@@ -1,0 +1,50 @@
+# L'impôt sur les rémunérations {#sec-ipr}
+
+<!-- Un dispositif : impôt professionnel sur les rémunérations (IPR), puis IRPP. Voir dispositifs/impot-revenu.yml.
+Références JO : catalogue officiel ; textes lus sur les copies de la DGI (Q398 a). -->
+
+Les salaires sont imposés depuis 1969 par l'impôt professionnel sur les rémunérations (IPR), une cédule de
+l'ordonnance-loi n° 69/009 du 10 février 1969 relative aux impôts cédulaires sur les revenus, retenue chaque mois
+par l'employeur [@cd-cdi-2023, ord.-loi n° 69/009, art. 84 et 89]. Depuis le 1er janvier 2026, l'impôt sur le
+revenu des personnes physiques (IRPP) le remplace [@cd-loi-23-053, art. 153]. Ce chapitre date les barèmes établis
+sur un texte officiel, de 2013 à 2026.
+
+| Texte | Applicable à partir de | Barème | Plafond |
+|---|---|---|---|
+| Ordonnance-loi n° 004/2012 du 21 septembre 2012 | [exercice fiscal 2013]{.insecable} | dix tranches, de 0 % à 40 % | 30 % du revenu imposable |
+| Lois de finances n° 18/025 et n° 19/005 (rédaction du Code des impôts de 2023) | 2019 ou 2020 | quatre tranches : 3 %, 15 %, 30 %, 40 % | 30 % |
+| Loi n° 23/053 du 30 novembre 2023 (IRPP) | [1er janvier 2026]{.insecable} | quatre tranches : 3 %, 15 %, 30 %, 40 % | 30 % |
+
+: Barèmes successifs de l'impôt sur les rémunérations. {#tbl-ipr-textes}
+
+## 2013 : un barème à dix tranches {#sec-ipr-2013}
+
+L'ordonnance-loi n° 004/2012 du 21 septembre 2012 réécrit le barème de l'article 84 pour les revenus à compter de
+l'exercice fiscal 2013 [@cd-ol-004-2012, art. 84 et 5]. Le revenu annuel est exonéré jusqu'à 524 160 FC, puis taxé
+à 15 % jusqu'à 1 428 000 FC, 20 % jusqu'à 2 700 000 FC, 22,5 % jusqu'à 4 620 000 FC, 25 % jusqu'à 7 260 000 FC,
+30 % jusqu'à 10 260 000 FC, 32,5 % jusqu'à 13 908 000 FC, 35 % jusqu'à 16 824 000 FC, 37,5 % jusqu'à 22 956 000 FC et
+40 % au-delà. « En aucun cas, l'impôt total ne peut excéder 30 % du revenu imposable », et l'impôt ne peut être
+inférieur à 1 500 FC par mois. L'impôt est réduit de 2 % par personne à charge, neuf au plus, mais pas sur la part
+du revenu au-delà de la septième tranche [@cd-ol-004-2012, art. 84 et 89]. Une ordonnance-loi du 23 février 2013
+modifie de nouveau les articles 84 et 89 ; son contenu n'est pas établi ici [@cd-ol-13-008].
+<!-- TODO (documentaliste) : texte de l'ord.-loi n° 13/008 (copie officielle ou achat sur accord, Q398 a). -->
+
+## Le barème à quatre tranches {#sec-ipr-quatre-tranches}
+
+Le Code des impôts mis à jour au 10 juillet 2023 donne un barème à quatre tranches : 3 % jusqu'à 1 944 000 FC,
+15 % jusqu'à 21 600 000 FC, 30 % jusqu'à 43 200 000 FC et 40 % au-delà, avec le même plafond de 30 % et un impôt
+minimal de 2 000 FC par mois [@cd-cdi-2023, ord.-loi n° 69/009, art. 84]. Il attribue cette rédaction aux lois de
+finances pour 2019 et pour 2020 [@cd-lf-18-025; @cd-lf-19-005] ; l'année exacte du changement n'est pas établie ici.
+La réduction pour charges de famille reste de 2 % par personne, neuf au plus [@cd-cdi-2023, art. 89]. Depuis la loi
+de finances pour 2023, les primes et avantages des agents et fonctionnaires de l'État sont imposés au taux
+proportionnel de 3 % [@cd-cdi-2023, art. 84 bis].
+<!-- TODO (documentaliste) : texte des lois de finances pour 2019 et 2020 (date d'effet du barème à quatre tranches). -->
+
+## 2026 : l'impôt sur le revenu des personnes physiques {#sec-ipr-irpp}
+
+La loi n° 23/053 du 30 novembre 2023 remplace les impôts cédulaires des personnes physiques par un impôt sur le
+revenu net global, somme des revenus catégoriels [@cd-loi-23-053; @cd-dgi-depliant-irpp]. Le barème reprend les
+quatre tranches de l'IPR et le plafond de 30 % du revenu imposable [@cd-loi-23-053, art. 118] ; l'impôt sur les
+salaires reste retenu chaque mois par l'employeur [@cd-loi-23-053, art. 119]. La loi entre en vigueur « après
+vingt-quatre mois à compter du 31 décembre de l'année de sa promulgation », soit au 1er janvier 2026
+[@cd-loi-23-053, art. 153].
