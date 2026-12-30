@@ -168,5 +168,128 @@
   },
   "URL": "https://journalofficiel.cd/publication/019ee244-cf79-7158-a7fe-4952adc5a9c8/apercu",
   "note": "Référence au catalogue officiel du Journal officiel ; textes non lus."
+ },
+ {
+  "id": "cd-ol-004-2012",
+  "type": "legislation",
+  "title": "Ordonnance-loi n° 004/2012 du 21 septembre 2012 modifiant et complétant certaines dispositions de l'ordonnance-loi n° 69/009 du 10 février 1969 relative aux impôts cédulaires sur les revenus",
+  "container-title": "Journal officiel de la République démocratique du Congo",
+  "number": "n° spécial du 24 septembre 2012",
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     9,
+     21
+    ]
+   ]
+  },
+  "URL": "https://dgi.gouv.cd/wp-content/uploads/2025/10/ord-loi-004.pdf",
+  "note": "Copie publiée par la DGI : art. 83 (taux de l'impôt professionnel sur les bénéfices), 84 (barème de l'impôt sur les rémunérations), 89, 5 (application à l'exercice fiscal 2013)."
+ },
+ {
+  "id": "cd-ol-003-2012",
+  "type": "legislation",
+  "title": "Ordonnance-loi n° 003/2012 du 21 septembre 2012 portant régime fiscal applicable aux entreprises de petite taille en matière d'impôt sur les bénéfices et profits",
+  "container-title": "Journal officiel de la République démocratique du Congo",
+  "number": "n° spécial du 24 septembre 2012",
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     9,
+     21
+    ]
+   ]
+  },
+  "URL": "https://dgi.gouv.cd/wp-content/uploads/2025/10/ord-loi-003.pdf",
+  "note": "Copie publiée par la DGI."
+ },
+ {
+  "id": "cd-ol-13-008",
+  "type": "legislation",
+  "title": "Ordonnance-loi n° 13/008 du 23 février 2013 modifiant et complétant certaines dispositions de l'ordonnance-loi n° 69/009 du 10 février 1969 relative aux impôts cédulaires sur les revenus",
+  "container-title": "Journal officiel de la République démocratique du Congo",
+  "number": "n° spécial du 27 février 2013",
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     2,
+     23
+    ]
+   ]
+  },
+  "URL": "https://journalofficiel.cd/publication/019ee244-23ac-70e5-bd93-99acb3707ab3/apercu",
+  "note": "Référence au catalogue officiel du Journal officiel."
+ },
+ {
+  "id": "cd-lf-18-025",
+  "type": "legislation",
+  "title": "Loi de finances n° 18/025 du 13 décembre 2018 de l'exercice 2019",
+  "container-title": "Journal officiel de la République démocratique du Congo",
+  "number": "n° spécial du 21 décembre 2018",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     12,
+     13
+    ]
+   ]
+  },
+  "URL": "https://journalofficiel.cd/publication/019ee243-bd6e-709c-b6d0-97e7868ec03d/apercu",
+  "note": "Référence au catalogue officiel du Journal officiel."
+ },
+ {
+  "id": "cd-lf-19-005",
+  "type": "legislation",
+  "title": "Loi de finances n° 19/005 du 31 décembre 2019 pour l'exercice 2020",
+  "container-title": "Journal officiel de la République démocratique du Congo",
+  "number": "n° spécial du 3 janvier 2020",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     12,
+     31
+    ]
+   ]
+  },
+  "URL": "https://journalofficiel.cd/publication/019ee243-722b-728c-af6a-e3d7505d4206/apercu",
+  "note": "Référence au catalogue officiel du Journal officiel."
+ },
+ {
+  "id": "cd-loi-23-053",
+  "type": "legislation",
+  "title": "Loi n° 23/053 du 30 novembre 2023 relative à l'impôt sur les sociétés et à l'impôt sur le revenu des personnes physiques",
+  "container-title": "Journal officiel de la République démocratique du Congo",
+  "number": "première partie, n° spécial du 29 décembre 2023",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     11,
+     30
+    ]
+   ]
+  },
+  "URL": "https://dgi.gouv.cd/wp-content/uploads/2025/09/loi-is-et-Irpp.pdf",
+  "note": "Copie du numéro du Journal officiel publiée par la DGI : art. 56-57 (impôt sur les sociétés), 118-119 (barème et retenue de l'IRPP), 152 (abrogations), 153 (entrée en vigueur)."
+ },
+ {
+  "id": "cd-dgi-depliant-irpp",
+  "type": "pamphlet",
+  "title": "Impôt sur le revenu des personnes physiques (IRPP) : notions essentielles à retenir",
+  "publisher": "Direction générale des impôts",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     10
+    ]
+   ]
+  },
+  "URL": "https://dgi.gouv.cd/wp-content/uploads/2025/10/DEPLIANT-IRPP-BON.pdf"
  }
 ]

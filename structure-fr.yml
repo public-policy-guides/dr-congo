@@ -63,6 +63,8 @@ parties:
       législative et leur rendement.'
     chapitres:
     - index.qmd
+    - _ipr.qmd
+    - _ibp.qmd
     - _tva.qmd
     annexes:
     - _glossaire.qmd

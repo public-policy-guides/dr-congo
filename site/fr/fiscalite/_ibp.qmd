@@ -1,0 +1,29 @@
+# L'impôt sur les bénéfices {#sec-ibp}
+
+<!-- Un dispositif : impôt sur les bénéfices et profits (IBP), puis impôt sur les sociétés (IS). Voir
+dispositifs/impot-societes.yml. -->
+
+Les bénéfices des sociétés sont imposés par l'impôt professionnel de l'ordonnance-loi n° 69/009 du 10 février 1969,
+dit impôt sur les bénéfices et profits (IBP), jusqu'au 31 décembre 2025 ; l'impôt sur les sociétés (IS) le remplace
+au 1er janvier 2026 [@cd-cdi-2023, ord.-loi n° 69/009, art. 83; @cd-loi-23-053, art. 153].
+
+| Texte | Applicable à partir de | Taux sur les bénéfices des sociétés |
+|---|---|---|
+| Ordonnance-loi n° 004/2012 du 21 septembre 2012 | [exercice fiscal 2013]{.insecable} | 35 % |
+| Lois de finances n° 15/021 et n° 18/025 (rédaction du Code des impôts de 2023) | 2016 ou 2019 | 30 % |
+| Loi n° 23/053 du 30 novembre 2023 (IS) | [1er janvier 2026]{.insecable} | 30 % ; minimum 1 % du chiffre d'affaires |
+
+: Taux successifs de l'impôt sur les bénéfices des sociétés. {#tbl-ibp-textes}
+
+L'ordonnance-loi n° 004/2012 fixe le taux à 35 % des bénéfices des sociétés, et à 14 % des sommes payées pour des
+prestations de services fournies par des personnes non établies en RDC, à compter de l'exercice fiscal 2013
+[@cd-ol-004-2012, art. 83 et 5]. Une ordonnance-loi du même jour crée un régime propre aux entreprises de petite
+taille [@cd-ol-003-2012]. Dans le Code des impôts mis à jour au 10 juillet 2023, le taux est de 30 % des bénéfices
+et profits des personnes morales et physiques du régime de droit commun, et reste de 14 % pour les prestataires
+non établis [@cd-cdi-2023, art. 83] ; le Code attribue cette rédaction notamment aux lois de finances pour 2016 et
+pour 2019 [@cd-lf-18-025], sans que l'année du passage de 35 % à 30 % soit établie ici.
+<!-- TODO (documentaliste) : date du passage à 30 % (LF n° 15/021 ou n° 18/025) ; taux antérieurs à 2013. -->
+
+La loi n° 23/053 du 30 novembre 2023 fixe le taux de l'impôt sur les sociétés à 30 % du bénéfice net imposable,
+avec un impôt minimum de 1 % du chiffre d'affaires déclaré lorsque le résultat est déficitaire ou donne un impôt
+inférieur [@cd-loi-23-053, art. 56 et 57].
