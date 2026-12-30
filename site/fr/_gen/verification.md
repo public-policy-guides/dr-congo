@@ -1,0 +1,12 @@
+<!-- Engendré par ppg-verification depuis verification.yml : ne pas éditer. -->
+
+| Volume | Chapitre | Statut |
+|---|---|---|
+| Le cadre | [Présentation](cadre/index.html) | premier jet |
+| La consommation et le niveau de vie | [Présentation](consommation/index.html) | premier jet |
+| Les cotisations sociales | [Les cotisations du régime général](cotisations_sociales/_cnss.html) | premier jet — 0/5 dispositions datées prouvées par un texte conservé |
+| La fiscalité | [L'impôt sur les rémunérations](fiscalite/_ipr.html) | premier jet — 0/4 dispositions datées prouvées par un texte conservé |
+| La fiscalité | [L'impôt sur les bénéfices](fiscalite/_ibp.html) | premier jet — 0/4 dispositions datées prouvées par un texte conservé |
+| La fiscalité | [La taxe sur la valeur ajoutée](fiscalite/_tva.html) | premier jet — 0/6 dispositions datées prouvées par un texte conservé |
+| Le marché du travail | [Présentation](marche_travail/index.html) | premier jet |
+| Les prestations sociales | [Présentation](prestations_sociales/index.html) | premier jet |
