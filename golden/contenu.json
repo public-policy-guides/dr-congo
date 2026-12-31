@@ -101,12 +101,12 @@
    ]
   },
   "fr/fiscalite/_accises.html": {
-   "empreinte": "740dcbca3a6e71667316dc6315f2065f6e0817fd",
-   "empreinte_cellules": "3daee9d91445eeea0546eaa8098ec5ea4a4e1416",
+   "empreinte": "be29ae45a3c7fd1c1125078097c4f2e1ed9ed119",
+   "empreinte_cellules": "8152c4a249d3e9fe1be80fe3d1223e42530a30a9",
    "empreinte_titres": "719e78e0327d249e03d722b95d4595ce869b305a",
    "figures": 0,
-   "mots_prose": 1559,
-   "n_cellules": 60,
+   "mots_prose": 1798,
+   "n_cellules": 83,
    "titres": [
     "Table des matières",
     "5 Les droits d'accises",
@@ -148,7 +148,7 @@
    "empreinte_cellules": "894fe4fafb5270dc28529aa4fa51b8231fe2e0ce",
    "empreinte_titres": "8b6d620f75e3c0abda94de03b07784148ce93a31",
    "figures": 0,
-   "mots_prose": 850,
+   "mots_prose": 863,
    "n_cellules": 20,
    "titres": [
     "Table des matières",
@@ -268,8 +268,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "31a17134586633a5f5b272486ee81cf72c3dab64",
-   "empreinte_cellules": "056836421a3004c63b7217b05284c3611b3c89bc",
+   "empreinte": "9c7a4c77affa1042f26d80d643c9897d7fcee91d",
+   "empreinte_cellules": "7bd981536200a61a17231662be9fde469e92dab3",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,
