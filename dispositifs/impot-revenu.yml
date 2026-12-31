@@ -91,12 +91,17 @@ etapes:
       sont inchangés.
     date_effet: "2023-01-01"
     portee: ajustement
-    statut: annonce
+    statut: verifie
     textes:
+      - titre: Loi de finances n° 22/071 du 28 décembre 2022 pour l'exercice 2023
+        article: art. 67 (ajout de l'art. 84 bis à l'ord.-loi n° 69/009), art. 114 (entrée en vigueur)
+        jo: Journal officiel, première partie, n° spécial du 6 janvier 2023
+        url: https://www.budget.gouv.cd/wp-content/uploads/budget2023/vote/lf_2023_recettes.pdf
+        lecture: copie du Ministère du Budget, loi votée (scan, OCR page à page), p. 44-45 et 62 du fichier ; la notice du JO n'a pas l'article
       - titre: Ordonnance-loi n° 69/009 du 10 février 1969, art. 84 bis, dans sa rédaction issue de la loi de finances n° 22/071
         article: art. 84 (barème, plafond, minimum), 84 bis, 89
         url: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
-        lecture: Code des impôts DGI mis à jour au 10/07/2023 (reproduction), p. 122-124 ; la notice du JO de la loi n° 22/071 n'a pas l'article
+        lecture: Code des impôts DGI mis à jour au 10/07/2023, p. 122-124 (« Article 84 bis (créé par la L.F. n° 22/071) »), concordant
 
   - periode: à partir du 1er janvier 2026
     nature: >

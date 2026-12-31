@@ -1,7 +1,7 @@
 # Dispositif « droits d'accises » de la RDC : étapes datées, textes et statut.
 # Références JO : catalogue officiel journalofficiel.cd ; textes lus sur les notices officielles du JO (verifie) ou sur des
-# projets de loi de finances du Ministère du Budget et une reproduction non officielle du Code de 2018 (annonce) (Q398 a).
-# Les annexes de taux des lois de finances votées ne figurent pas dans les notices du JO.
+# copies des lois de finances votées publiées par le Ministère du Budget (verifie, annexes de taux comprises) ; Code de
+# 2018 sur une reproduction d'éditeur publiée par l'administration émettrice (DGDA, verifie, Q421 b) (Q398 a).
 id: accises
 titre: Droits d'accises (marchandises et services)
 etapes:
@@ -73,14 +73,16 @@ etapes:
     '
   date_effet: '2018-04-17'
   rupture: true
-  statut: annonce
+  statut: verifie
   textes:
   - titre: Ordonnance-loi n° 18/002 du 13 mars 2018 portant Code des accises
     article: art. 3 (champ), 25-27 (base), 28 (taux), 55 (exonérations), 57-61 (droit d'accises spécial), 147-148
     jo: Journal officiel, première partie, n° spécial du 17 avril 2018
-    url: https://journalofficiel.cd/publication/019ee243-a99e-700a-8fc0-4d017362ee93/apercu
-    lecture: 'taux lus sur la reproduction Leganet (non officielle), code2018.txt l. 711-935 ; notice du catalogue partielle
-      (n''a pas l''art. 28). Exposé de l''administration : https://douane.gouv.cd/dgda/nouveau-code-des-accises/ (lu le 31/12/2026).
+    url: https://douane.gouv.cd/wp-content/uploads/2022/04/Code-des-accises.pdf
+    lecture: 'taux de l''art. 28 lus sur la reproduction de l''éditeur Larcier mise en ligne par la DGDA (p. 8-11 ; art.
+      147-148 ; notice du JO : https://journalofficiel.cd/publication/019ee243-a99e-700a-8fc0-4d017362ee93/apercu), concordante avec la reproduction Leganet ; reproduction d''éditeur publiée par l''administration émettrice, Q421 b ; notice
+      du catalogue partielle (n''a pas l''art. 28). Exposé de l''administration : https://douane.gouv.cd/dgda/nouveau-code-des-accises/
+      (lu le 31/12/2026).
 
       '
   - titre: Loi n° 18/013 du 9 juillet 2018 portant ratification de l'ordonnance-loi n° 18/002
@@ -90,114 +92,181 @@ etapes:
     jo: Journal officiel, n° 24 du 15 décembre 2018
     url: https://journalofficiel.cd/publication/019ee243-2ddf-7217-8f5d-86341b4eab20/apercu
 - periode: à partir du 1er janvier 2019
-  nature: 'LF 2019 : les taux de l''art. 28 sont « complétés comme repris à l''annexe n° XVII » (art. 8) ; exonération des
-    intrants pharmaceutiques reconnus par l''OMS (art. 9, point h de l''art. 55). Annexe non lue.
+  nature: 'LF 2019 : les taux de l''art. 28 sont « complétés comme repris à l''annexe n° XVII » (art. 8), qui détaille les
+    produits par position tarifaire sans changer les taux de 2018 (bières 24 % / 28 %, vins 45 %, spiritueux 80 %, tabacs
+    60 %, véhicules 5 %, jus avec agent de stérilisation 10 %) ; exonération des intrants pharmaceutiques reconnus par
+    l''OMS (art. 9, point h de l''art. 55). Entrée en vigueur le 1er janvier 2019 (art. 50).
 
     '
   date_effet: '2019-01-01'
-  statut: annonce
+  portee: ajustement
+  statut: verifie
   textes:
   - titre: Loi de finances n° 18/025 du 13 décembre 2018 de l'exercice 2019
-    article: art. 6 (champ), 8 (taux, annexe XVII), 9 (art. 55 point h)
+    article: art. 6 (champ), 8 (taux, annexe XVII), 9 (art. 55 point h), 50 (entrée en vigueur)
     jo: Journal officiel, première partie, n° spécial du 21 décembre 2018
-    url: https://journalofficiel.cd/publication/019ee243-bd6e-709c-b6d0-97e7868ec03d/apercu
-    lecture: notice du catalogue (annexes absentes)
+    url: https://www.budget.gouv.cd/wp-content/uploads/budget2019/loi_de_finances_2019.pdf
+    lecture: 'copie certifiée conforme du Ministère du Budget (scan, OCR page à page), p. 9-10 et 28 (art.), p. 56-72 (annexe
+      XVII, lue sur l''image) ; notice du JO : https://journalofficiel.cd/publication/019ee243-bd6e-709c-b6d0-97e7868ec03d/apercu
+
+      '
 - periode: à partir du 1er janvier 2020
   nature: 'LF 2020 : ajoute à l''art. 3 les eaux de table, bières sans alcool, autres boissons non alcooliques sucrées, services
-    à valeur ajoutée, liaison spécialisée ; suspend les droits sur les produits plastiques de première nécessité (sauf sachets
-    et cornets) ; modifie l''art. 28 « conformément à l''annexe XVI » (non lue).
+    à valeur ajoutée et liaison spécialisée (art. 12) ; suspend les droits sur les plastiques de première nécessité, sachets
+    et cornets exceptés (art. 13) ; fixe les taux de l''art. 28 « conformément à l''annexe XVI » (art. 14) : véhicules de
+    dix personnes ou plus, de marchandises et voitures de tourisme 10 % (5 % auparavant) ; jus avec agent de stérilisation
+    15 % (10 %) ; autres boissons de 0,5 % vol. au plus 10 % (15 %) ; bières sans alcool 15 % ; eaux de table 5 % ; bières,
+    tabacs, carburants et services inchangés. Entrée en vigueur le 1er janvier 2020 (art. 62).
 
     '
   date_effet: '2020-01-01'
-  statut: annonce
+  rupture: true
+  statut: verifie
   textes:
   - titre: Loi de finances n° 19/005 du 31 décembre 2019 pour l'exercice 2020
-    article: art. 9, 12, 13, 14, 62
+    article: art. 9, 12, 13, 14 (annexe XVI), 62
     jo: Journal officiel, première partie, n° spécial du 3 janvier 2020
-    url: https://journalofficiel.cd/publication/019ee243-722b-728c-af6a-e3d7505d4206/apercu
-- periode: de 2021 à 2022
-  nature: 'LF 2021 (art. 9) et LFR 2021 / LF 2022 : reconduction et projet d''annexe XVII de taux (véhicules 10 %, jus 15
-    % dans le projet de LFR 2021) ; le projet de LF 2022 modifie les art. 20 (fourniture de services), 28 (renvoi à l''annexe)
-    et 52 (signes fiscaux officiels) du Code. Textes votés et annexes non lus.
+    url: https://www.budget.gouv.cd/wp-content/uploads/budget2020/loi_de_finances_2020.pdf
+    lecture: 'copie certifiée conforme du Ministère du Budget (scan, OCR page à page), p. 9-11 et 33 (art.), p. 59-62 imprimées
+      (annexe XVI, lue sur l''image) ; notice du JO : https://journalofficiel.cd/publication/019ee243-722b-728c-af6a-e3d7505d4206/apercu
+
+      '
+- periode: à partir du 1er janvier 2021
+  nature: 'LF 2021 : reconduit les art. 9 à 15 de la LF 2020, donc ses taux (art. 9) ; réécrit l''art. 20 du Code (fourniture
+    de services : voix, messagerie, data, accès à internet ; assimilés : services à soi-même ou gratuits, messagerie publicitaire,
+    services à valeur ajoutée, crédit prépayé, liaison spécialisée) (art. 12). Entrée en vigueur le 1er janvier 2021 (art.
+    66). La loi de finances rectificative n° 21/028 du 31 décembre 2021 n''est lue qu''en projet (annexe XVII : véhicules
+    10 %, jus 15 %, taux déjà en vigueur depuis 2020).
 
     '
   date_effet: '2021-01-01'
-  statut: annonce
+  portee: ajustement
+  statut: verifie
   textes:
   - titre: Loi de finances n° 20/020 du 28 décembre 2020 pour l'exercice 2021
-    article: art. 9
+    article: art. 9, 12, 66
     jo: Journal officiel, première partie, n° spécial du 8 janvier 2021
-    url: https://journalofficiel.cd/publication/019ee243-6add-707b-a4c9-2bd52a4d7d09/apercu
-  - titre: Loi de finances rectificative n° 21/028 du 31 décembre 2021 pour l'exercice 2021
-    article: annexe XVII (projet)
-    jo: Journal officiel, première partie, n° spécial du 12 janvier 2022
-    url: https://journalofficiel.cd/publication/019ee243-653e-739c-be1a-12bac4aa933d/apercu
-    lecture: projet, document 1 du PLFR 2021, pp. 40-42 (budget.gouv.cd), l. 1903-2050 du fichier texte
+    url: https://budget.gouv.cd/wp-content/uploads/budget2021/plf2021/lf2021_%20vol1_recettes.pdf
+    lecture: 'copie du Ministère du Budget, volume I recettes de la loi votée (scan, OCR page à page), p. 9-10 et 29 du fichier
+      ; annexes non reliées (taux reconduits) ; notice du JO : https://journalofficiel.cd/publication/019ee243-6add-707b-a4c9-2bd52a4d7d09/apercu
+
+      '
+- periode: à partir du 1er janvier 2022
+  nature: 'LF 2022 : reconduit les art. 9 à 12 de la LF 2021 « telle que rectifiée » (art. 9) ; fixe les taux de l''art. 28
+    « conformément à l''annexe XVII » (art. 10), aux mêmes valeurs qu''en 2020 (bières 24 % / 28 % ; véhicules 10 % ; jus
+    avec agent de stérilisation 15 % ; boissons à base de jus et limonades 10 % ; eaux 5 % ; tabacs 60 %, pipe à eau 80 %
+    ; services 10 %). Entrée en vigueur le 1er janvier 2022.
+
+    '
+  date_effet: '2022-01-01'
+  portee: ajustement
+  statut: verifie
+  textes:
   - titre: Loi de finances n° 21/029 du 31 décembre 2021 pour l'exercice 2022
-    article: art. 9 (notice) ; art. 11 du projet (art. 20, 28, 52 du Code)
+    article: art. 9, 10 (annexe XVII), entrée en vigueur
     jo: Journal officiel, première partie, n° spécial du 13 janvier 2022
-    url: https://journalofficiel.cd/publication/019ee243-6154-7333-b764-08fd18abf7d5/apercu
+    url: https://www.budget.gouv.cd/wp-content/uploads/budget2022/vote/lf_2022_recettes.pdf
+    lecture: 'copie du Ministère du Budget, volume I recettes de la loi votée (scan, OCR page à page), p. 15 et 41 du fichier
+      (art.), p. 70-71 (annexe XVII, lue sur l''image) ; notice du JO : https://journalofficiel.cd/publication/019ee243-6154-7333-b764-08fd18abf7d5/apercu
+
+      '
 - periode: à partir du 1er janvier 2023
-  nature: 'LF 2023 : art. 3 du Code redéfini (63 marchandises, 6 services dont services à valeur ajoutée et liaison spécialisée).
-    Taux du projet (annexe XXI) : bières 24 % / 28 % ; jus 10 % ; boissons énergisantes et autres boissons sucrées 15 % ;
-    véhicules 10 %.
+  nature: 'LF 2023 : art. 3 du Code redéfini, dont les boissons à base de jus, boissons énergisantes et limonades (art. 24)
+    ; taux de l''art. 28 en annexe (art. 25, qui vise l''annexe XXI ; le tableau est intitulé « annexe XVII ») : bières 24
+    % / 28 % ; boissons à base de jus et limonades 10 % ; jus avec agent de stérilisation et autres boissons non alcooliques
+    sucrées 15 % ; eaux de table 5 % ; véhicules 10 % ; tabacs 60 %, pipe à eau 80 % ; carburants inchangés. Exonérations
+    ajoutées à l''art. 55 (art. 26). Entrée en vigueur le 1er janvier 2023 (art. 114).
 
     '
   date_effet: '2023-01-01'
-  statut: annonce
+  portee: ajustement
+  statut: verifie
   textes:
   - titre: Loi de finances n° 22/071 du 28 décembre 2022 pour l'exercice 2023
-    article: art. 24, art. 114
+    article: art. 24, 25, 26, 114 ; annexe des taux
     jo: Journal officiel, première partie, n° spécial du 6 janvier 2023
-    url: https://journalofficiel.cd/publication/019ee246-18d4-7234-81ee-32b45a3f38c7/apercu
-    lecture: art. 24 sur notice ; taux sur le projet (document 1 du PLF 2023, pp. 108-110)
+    url: https://www.budget.gouv.cd/wp-content/uploads/budget2023/vote/lf_2023_recettes.pdf
+    lecture: 'copie du Ministère du Budget, loi votée (scan, OCR page à page), p. 23, 26 et 62 du fichier (art.), p. 91-92
+      (annexe, lue sur l''image) ; notice du JO : https://journalofficiel.cd/publication/019ee246-18d4-7234-81ee-32b45a3f38c7/apercu
+
+      '
 - periode: à partir du 1er janvier 2024
-  nature: 'LF 2024 : art. 3 en sept catégories ; taux à l''annexe XIX « spécificités, espèces, nature et taux » ; art. 55
-    (exonérations) reformulé. Taux du projet : bières 24 % / 28 % ; jus de fruit naturel (Brix ≤ 20) 5 % ; articles de transport
-    en plastique (sacs, sachets, bouteilles…) 10 % ; véhicules 10 %.
+  nature: 'LF 2024 : art. 3 en sept catégories, taux à l''annexe XIX (art. 18) ; art. 55 reformulé (art. 19). Annexe XIX
+    : bières 24 % / 28 % ; jus avec agent de stérilisation et autres boissons non alcooliques sucrées ramenés de 15 % à 10
+    % ; jus de fruit naturel (Brix ≤ 20) 5 % ; boissons à base de jus et limonades 10 % ; tabacs 60 %, pipe à eau 80 % ;
+    véhicules 10 %. Entrée en vigueur le 1er janvier 2024.
 
     '
   date_effet: '2024-01-01'
-  statut: annonce
+  portee: ajustement
+  statut: verifie
   textes:
   - titre: Loi de finances n° 23/056 du 10 décembre 2023 pour l'exercice 2024
-    article: art. 18, 19, 20
+    article: art. 18, 19, 20 ; annexe XIX
     jo: Journal officiel, première partie, n° spécial du 5 janvier 2024
-    url: https://journalofficiel.cd/publication/019ee247-82fe-70a6-9f4d-53aa57ee563a/apercu
-    lecture: notice ; annexe XIX du projet (document 1 du PLF 2024, pp. 79-81)
+    url: https://www.budget.gouv.cd/wp-content/uploads/budget2024/vote/lf_2024_recettes.pdf
+    lecture: 'copie du Ministère du Budget, volume I recettes de la loi votée (scan, OCR page à page), p. 17-18 et 38 du fichier
+      (art.), p. 80 imprimée (annexe XIX, première page lue sur l''image ; la seconde, articles en plastique, non relue) ;
+      notice du JO : https://journalofficiel.cd/publication/019ee247-82fe-70a6-9f4d-53aa57ee563a/apercu
+
+      '
 - periode: à partir du 1er janvier 2025
-  nature: 'LF 2025 : art. 3 en huit catégories (ajout de l''acide sulfurique et de l''oléum, des articles en matières plastiques)
-    ; taux à l''annexe XVIII ; art. 96 (carburants de l''activité minière exclus de la subvention de l''État). Mesure annoncée
-    au PLF 2025 : bières de 24 % à 30 % (moins de 6°) et de 28 % à 35 % (plus de 6°). Loi n° 25/044 du 28 juin 2025 (LFR 2025)
-    non lue.
+  nature: 'LF 2025 : art. 3 en huit catégories (ajout de l''acide sulfurique et de l''oléum, des articles en matières plastiques),
+    taux à l''annexe XVIII (art. 21) ; art. 96 (carburants de l''activité minière exclus de la subvention de l''État) (art.
+    22) ; entrée en vigueur le 1er janvier 2025 (art. 93). Bières portées de 24 % à 30 % (moins de 6°) et de 28 % à 35 %
+    (6° et plus), eaux minérales et de table 0 %, jus de fruit naturel 5 % : valeurs de la colonne « loi de finances initiale
+    2025 » de l''annexe XVIII de la loi rectificative.
 
     '
   date_effet: '2025-01-01'
-  statut: annonce
+  rupture: true
+  statut: verifie
   textes:
   - titre: Loi de finances n° 24/011 du 20 décembre 2024 pour l'exercice 2025
-    article: art. 12, 21, 22
+    article: art. 21, 22, 93
     jo: Journal officiel, première partie, n° spécial du 9 janvier 2025
     url: https://journalofficiel.cd/publication/019ee248-a7f2-73e7-bd72-85d150c0cbd0/apercu
-    lecture: notice ; mesure sur les bières lue au PLF 2025, document 4 (fiches DGDA), p. 100
+    lecture: 'notice du catalogue (2025-01.jsonl) pour les articles ; loi non publiée par le Ministère du Budget, annexe
+      XVIII d''origine non lue ; taux lus dans la colonne « LF initiale 2025 » de l''annexe XVIII de la loi n° 25/044 (copie
+      du Ministère du Budget)
+
+      '
+- periode: à partir du 28 juin 2025
+  nature: 'LFR 2025 : les taux de l''annexe XVIII de la loi de finances pour 2025 sont « modifiés et complétés » par l''annexe
+    XVIII de la loi rectificative (art. 6) : eaux minérales et de table 5 % ; boissons énergisantes 15 % ; jus de fruit naturel
+    10 % ; bières (30 % / 35 %), alcools et vins inchangés. Droits de douane sur les ensembles CKD et MKD (art. 7). Entrée
+    en vigueur à la promulgation, le 28 juin 2025 (art. 26).
+
+    '
+  date_effet: '2025-06-28'
+  portee: ajustement
+  statut: verifie
+  textes:
   - titre: Loi de finances rectificative n° 25/044 du 28 juin 2025 pour l'exercice 2025
-    article: art. 6, 7
+    article: art. 6, 7, 26 ; annexe XVIII
     jo: absente du catalogue du JO
-    lecture: citée par le PLF 2026 (art. 10) et la LFR 2026 (art. 6)
+    url: https://www.budget.gouv.cd/wp-content/uploads/budget2025/budget2025_rect/lf_2025_recettes.pdf
+    lecture: copie du Ministère du Budget, loi votée (scan, OCR page à page), p. 9-11 et 19 du fichier (art.), p. 61 (annexe
+      XVIII à deux colonnes, lue sur l'image)
 - periode: à partir du 1er janvier 2026
-  nature: 'LF 2026 (loi n° 25/060 du 29 décembre 2025, non lue). Annexe XVIII du projet : bières 30 % / 35 % ; tabacs 100
-    % (pipe à eau 120 %) ; boissons énergisantes 15 % ; acide sulfurique 20 % ; essences et gasoils 25 % ; avgas, jet A1,
-    kérosène, pétrole lampant et gaz 15 % ; véhicules 10 % ; voix, messagerie, data, accès internet, liaison spécialisée,
-    services à valeur ajoutée 10 %. Art. 55 (projet) : exonération des marchandises produites pour sa propre consommation
-    jusqu''à l''équivalent de 200 USD.
+  nature: 'LF 2026 : reconduit les art. 11, 12 et 14 à 21 de la LF 2025 et les art. 6 et 7 de la LFR 2025 (art. 10) ; art.
+    96 du Code complété (art. 12) ; art. 55 : exonération des marchandises produites pour sa propre consommation jusqu''à
+    l''équivalent de 200 USD (art. 13) ; carburants miniers au droit commun (art. 14). Annexe XVIII : autres tabacs et succédanés
+    ramenés de 100 % à 80 %, pipe à eau de 120 % à 100 % ; cigarettes électroniques 100 % ; bières 30 % / 35 %, boissons
+    énergisantes 15 %, eaux 5 %, acide sulfurique 20 %, carburants 25 % et 15 %, lubrifiants 10 %, véhicules 10 %, services
+    10 % inchangés. Entrée en vigueur le 1er janvier 2026.
 
     '
   date_effet: '2026-01-01'
-  statut: annonce
+  portee: ajustement
+  statut: verifie
   textes:
   - titre: Loi de finances n° 25/060 du 29 décembre 2025 pour l'exercice 2026
+    article: art. 10, 12, 13, 14 ; annexe XVIII
     jo: absente du catalogue du JO
-    lecture: projet, document 1 du PLF 2026, annexe XVIII pp. 81-85 (budget.gouv.cd)
+    url: https://www.budget.gouv.cd/wp-content/uploads/budget2026/lf_2026_recettes.pdf
+    lecture: copie du Ministère du Budget, volume I recettes de la loi votée (scan, OCR page à page), p. 10, 13-14 et 53 du
+      fichier (art.), p. 96-98 (annexe XVIII à deux colonnes LFR 2025 / LF 2026, lue sur l'image)
 - periode: à partir du 7 août 2026
   nature: 'LFR 2026 : taux des droits d''accises sur les véhicules portés à 15 % (véhicules de dix personnes ou plus, position
     87.02), 20 % (voitures de tourisme, 87.03) et 15 % (véhicules de marchandises, 87.04) ; art. 139 bis du Code (intérêts
@@ -221,14 +290,14 @@ parametres:
   valeurs:
     '2008-05-16': 0.18
     '2018-04-17': 0.24
-    '2026-01-01': 0.3
+    '2025-01-01': 0.3
 - id: bieres_6_et_plus
   libelle: Bières de malt titrant 6° et plus
   unite: '%'
   valeurs:
     '2008-05-16': 0.23
     '2018-04-17': 0.28
-    '2026-01-01': 0.35
+    '2025-01-01': 0.35
 - id: essences_gasoil
   libelle: Essences et gasoils
   unite: '%'
@@ -247,4 +316,5 @@ parametres:
   unite: '%'
   valeurs:
     '2018-04-17': 0.05
+    '2020-01-01': 0.1
     '2026-08-07': 0.2
