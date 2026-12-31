@@ -47,8 +47,13 @@ citations:
   url: https://journalofficiel.cd/publication/019ee244-b479-7236-9a7d-6a3a8309d68a/apercu
   fichiers:
   - dispositifs/cotisations-sociales.yml
-  statut: a_verifier
-  note: Semée par ppg-verification --seed-citations le 2026-12-30
+  statut: verifie
+  note: Texte publié par l'éditeur du JO dans sa notice (journalofficiel.cd), conservé dans la collecte des notices
+    du mois.
+  fichier_local: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/official-gazettes/catalogue/raw/type-1/2012-12.jsonl
+  sha256: 0a523c0c6c91845f22c49b49dbff68541876d92f9eb18d292b0391f997051bb1
+  page_constatee: art. 18 (taux de cotisation) au champ description de la notice officielle
+  verifie_le: '2026-12-31'
 - jo: Journal officiel, n° spécial du 28 juillet 2016
   texte_cite: Loi n° 16/009 du 15 juillet 2016 fixant les règles relatives au régime général de la sécurité sociale
   url: https://cnss.cd/wp-content/uploads/2024/04/Recueil-de-textes-legal-reglementaires-et-mesures-dexecution-de-la-loi-16-009-du-15-juillet-2016.pdf
@@ -90,8 +95,13 @@ citations:
   url: https://journalofficiel.cd/publication/019ee244-23ac-70e5-bd93-99acb3707ab3/apercu
   fichiers:
   - dispositifs/impot-revenu.yml
-  statut: a_verifier
-  note: Semée par ppg-verification --seed-citations le 2026-12-30
+  statut: verifie
+  note: Texte publié par l'éditeur du JO dans sa notice (journalofficiel.cd), conservé dans la collecte des notices
+    du mois.
+  fichier_local: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/official-gazettes/catalogue/raw/type-1/2013-02.jsonl
+  sha256: b5e469e52f930d0420a598e32aba0993c2f2b25af5c544919ed8511840baffad
+  page_constatee: 'notice partielle : art. 1er (articles modifiés, dont 84 et 89) et art. 5 ; nouvelle rédaction de l''art. 84 absente, le guide n''en dit que la modification'
+  verifie_le: '2026-12-31'
 - jo: Journal officiel, première partie, n° spécial du 29 décembre 2023
   texte_cite: Loi n° 23/053 du 30 novembre 2023 relative à l'impôt sur les sociétés et à l'impôt sur le revenu des
     personnes physiques
@@ -210,8 +220,13 @@ citations:
   url: https://journalofficiel.cd/publication/019ee243-2ae8-72bf-86b9-5ae606517c05/apercu
   fichiers:
   - dispositifs/allocations-familiales.yml
-  statut: a_verifier
-  note: Semée par ppg-verification --seed-citations le 2026-12-30
+  statut: verifie
+  note: Texte publié par l'éditeur du JO dans sa notice (journalofficiel.cd), conservé dans la collecte des notices
+    du mois.
+  fichier_local: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/official-gazettes/catalogue/raw/type-1/2018-05.jsonl
+  sha256: 98022b7208e6e8af83759cc41ff2f74c8a2938bda4061f88dfe38ff1df957b33
+  page_constatee: art. 2, 3 et 5 (SMIG, paliers, allocation au 1/27 du SMIG) au champ description de la notice officielle
+  verifie_le: '2026-12-31'
 - jo: Journal officiel, n° spécial du 5 décembre 2018
   texte_cite: Arrêté ministériel n° 137/CAB/MINETAT/MTEPS/01/2018 du 8 novembre 2018 déterminant le montant, les
     modalités de paiement des allocations familiales et les conditions de leur interruption
@@ -229,5 +244,10 @@ citations:
   url: https://journalofficiel.cd/publication/019ee243-bc4f-73d1-ba72-940f85e0c028/apercu
   fichiers:
   - dispositifs/allocations-familiales.yml
-  statut: a_verifier
-  note: Semée par ppg-verification --seed-citations le 2026-12-30
+  statut: verifie
+  note: Texte publié par l'éditeur du JO dans sa notice (journalofficiel.cd), conservé dans la collecte des notices
+    du mois.
+  fichier_local: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/official-gazettes/catalogue/raw/type-1/2018-12.jsonl
+  sha256: e029a5be7ef6327fe657b63a61e1fe487af2bdcd078691770986c8aabab3b713
+  page_constatee: art. 2 et 5 (48 600 FC en trois tranches de 16 200 FC) au champ description de la notice officielle
+  verifie_le: '2026-12-31'
