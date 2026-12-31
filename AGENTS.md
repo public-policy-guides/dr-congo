@@ -26,7 +26,8 @@ propre à la RDC.
   colonne) est la référence.
 - **Sources tierces** (FMI Article IV, Banque mondiale WP 10687, sites RH et cabinets) : pistes seulement, jamais
   citées (`citable: false`) ; chaque piste se vérifie sur le texte officiel.
-- **Pas de modèle OpenFisca** : agents `modeliste` et `analyste-openfisca` écartés (`socle.toml`).
+- **Modèle OpenFisca** : `../../openfisca-dr-congo` (public, openfisca/openfisca-dr-congo, Q406 a), déclaré dans
+  `[modele]` de `socle.toml`.
 - **Données d'enquêtes** (1-2-3, ECVM, EDS) : notes de lots dans le dépôt privé roadmap,
   `docs/notes/donnees/dr-congo/`, jamais ici.
 - **Agents** : génériques de core, câblés par `socle.toml` (`uv run ppg-agents --configure .`) ; ne jamais éditer les
