@@ -2,12 +2,12 @@
 
 <!-- Un dispositif : les droits d'accises. Chaque valeur est reliée à un texte et à un statut : voir
 dispositifs/accises.yml. Références JO : catalogue officiel journalofficiel.cd ; textes lus sur les notices officielles du
-JO et sur les projets de loi de finances du Ministère du Budget (Q398 a). -->
+JO et sur les copies des lois de finances votées publiées par le Ministère du Budget (Q398 a). -->
 
 Les droits d'accises frappent un petit nombre de produits et de services : boissons, tabacs, produits pétroliers,
 véhicules, télécommunications. Ce chapitre suit leurs textes depuis 2003, de la loi qui modifie l'ordonnance-loi de
 1968 au Code des accises de 2018 et aux lois de finances qui en fixent désormais les taux. Il signale les taux qui ne
-sont lus que dans un projet de loi.
+sont pas lus dans une copie officielle.
 
 ## Vue d'ensemble {#sec-accises-ensemble}
 
@@ -24,8 +24,12 @@ de finances, et non plus dans le Code [@cd-lf-18-025, art. 8].
 | Loi n° 04/011 du 5 juillet 2004 | [5 juillet 2004]{.insecable} | champ des droits | texte lu (notice du JO) |
 | Loi n° 08/002 du 16 mai 2008 | [16 mai 2008]{.insecable} | bières, vins, alcools, tabacs, véhicules, téléphonie | texte lu (notice du JO) |
 | Ordonnance-loi n° 007/2012 du 21 septembre 2012 | [17 octobre 2012]{.insecable} | premier Code des accises | taux non établis |
-| Ordonnance-loi n° 18/002 du 13 mars 2018 | [17 avril 2018]{.insecable} | Code des accises en vigueur | taux sans copie officielle |
-| Lois de finances 2019 à 2026 | [1er janvier]{.insecable} de chaque année | taux en annexe | annexes votées hors des notices du JO |
+| Ordonnance-loi n° 18/002 du 13 mars 2018 | [17 avril 2018]{.insecable} | Code des accises en vigueur | texte lu (reproduction publiée par la DGDA) |
+| Loi de finances n° 19/005 (2020) | [1er janvier 2020]{.insecable} | véhicules 10 %, jus 15 %, champ élargi | texte lu (copie du Budget) |
+| Lois de finances 2019 et 2021 à 2024 | [1er janvier]{.insecable} de chaque année | taux en annexe, ajustements | texte lu (copie du Budget) |
+| Loi de finances n° 24/011 (2025) | [1er janvier 2025]{.insecable} | bières : 30 % et 35 % | texte lu (notice du JO, annexe reprise en 2025) |
+| Loi de finances rectificative n° 25/044 | [28 juin 2025]{.insecable} | eaux 5 %, boissons énergisantes 15 % | texte lu (copie du Budget) |
+| Loi de finances n° 25/060 (2026) | [1er janvier 2026]{.insecable} | tabacs 80 %, pipe à eau 100 % | texte lu (copie du Budget) |
 | Loi de finances rectificative n° 26/032 du 7 août 2026 | [7 août 2026]{.insecable} | véhicules : 15 % et 20 % | texte lu (notice du JO) |
 
 : Textes successifs des droits d'accises. {#tbl-accises-textes}
@@ -63,42 +67,51 @@ pourcentage ou en montant fixe [@cd-ol-18-002, art. 60]. La douane présente la 
 produits « les plus nuisibles à la santé » (tabacs, pipes à eau, boissons alcooliques hors bières) et une baisse sur les
 eaux minérales et les bières de malt [@cd-dgda-code-accises].
 
-Les taux d'origine de l'article 28 ne figurent pas dans la notice officielle du Code, qui s'arrête à l'article 60. Une
-reproduction non officielle donne : bières 24 % et 28 %, vins 45 %, spiritueux 80 %, tabacs 60 %, essences et gasoils
-25 %, véhicules 5 %, voix, messagerie, données et accès à internet 10 %. Ces valeurs restent annoncées tant qu'une copie
-officielle n'est pas lue.
-<!-- TODO (documentaliste) : copie officielle de l'ord.-loi n° 18/002 (art. 28) : DGDA ou fascicule du JO (Q398 a). -->
+Les taux d'origine de l'article 28 ne figurent pas dans la notice officielle du Code, qui s'arrête à l'article 60. La
+douane met en ligne la reproduction qu'en a faite un éditeur privé ; elle donne : bières 24 % et 28 %, vins 45 %, spiritueux 80 %,
+tabacs 60 % (pipe à eau 80 %), essences et gasoils 25 %, véhicules 5 %, voix, messagerie, données et accès à internet
+10 % [@cd-dgda-code-accises-2018, art. 28 et 148]. La loi de finances pour 2019 reprend ces taux dans son annexe
+[@cd-lf-18-025, art. 8 et annexe XVII].
+<!-- Q421 b : reproduction d'éditeur publiée par l'administration émettrice (DGDA) = copie officielle pour sa propre
+réglementation ; pas les recueils généraux de la CNSS. -->
 
 ## Les taux dans les lois de finances {#sec-accises-lois-finances}
 
-La loi de finances pour 2019 complète les taux « comme repris à l'annexe n° XVII » [@cd-lf-18-025, art. 8]. Celle pour
-2020 étend le champ aux eaux de table, aux bières sans alcool, aux boissons sucrées, aux services à valeur ajoutée et
-aux liaisons spécialisées, suspend les droits sur les plastiques de première nécessité, sachets et cornets exceptés, et
-modifie l'article 28 « conformément à l'annexe XVI » [@cd-lf-19-005, art. 12 à 14]. Ces annexes ne figurent pas dans
-les notices du *Journal officiel*. Les lois suivantes réécrivent le champ, en 2023 puis en 2024 et 2025, et renvoient
-chaque fois les taux à une annexe [@cd-lf-22-071, art. 24; @cd-lf-23-056, art. 18; @cd-lf-24-011, art. 21].
+Depuis 2019, chaque loi de finances fixe les taux de l'article 28 dans une annexe. Ces annexes ne figurent pas dans les
+notices du *Journal officiel* ; elles se lisent dans les copies des lois votées que publie le Ministère du Budget. La
+loi de finances pour 2019 complète les taux « comme repris à l'annexe n° XVII », qui détaille les produits par
+position tarifaire sans changer les taux de 2018 [@cd-lf-18-025, art. 8 et 50].
 
-Les taux ne se lisent donc que dans les projets. Les véhicules paient 10 % dans le projet de loi de finances
-rectificative pour 2021 [@cd-plfr-2021-doc1], et les fiches de prévision du projet pour 2021 appliquent déjà ce taux
-[@cd-plf-2021-doc4] : le passage de 5 % à 10 % date de 2019 ou de 2020, sans qu'on puisse trancher. Le projet pour 2025
-annonce le relèvement des bières de 24 % à 30 % et de 28 % à 35 % [@cd-plf-2025-doc4]. L'annexe du projet pour 2026
-porte les bières à 30 % et 35 %, les tabacs à 100 % (pipe à eau 120 %), et ajoute les boissons énergisantes (15 %) et
-l'acide sulfurique (20 %) ; les produits pétroliers et les télécommunications ne changent pas [@cd-plf-2026-doc1,
-annexe XVIII]. La loi de finances rectificative pour 2025 et la loi de finances pour 2026 qui fixent ces taux ne sont
-pas au catalogue du *Journal officiel*.
-<!-- TODO (documentaliste) : annexes votées des LF 2019-2022 et 2025 ; lois n° 25/044 et 25/060. -->
+La loi de finances pour 2020 est la vraie rupture. Elle étend le champ aux eaux de table, aux bières sans alcool, aux
+boissons sucrées, aux services à valeur ajoutée et aux liaisons spécialisées, suspend les droits sur les plastiques de
+première nécessité, sachets et cornets exceptés, et fixe les taux « conformément à l'annexe XVI ». Les véhicules
+passent de 5 % à 10 %, les jus avec agent de stérilisation de 10 % à 15 % ; les autres boissons peu alcoolisées
+descendent de 15 % à 10 % [@cd-lf-19-005, art. 12 à 14 et annexe XVI]. Les lois pour 2021 et 2022 reconduisent ces
+taux ; celle pour 2021 réécrit la définition des services taxés, crédit prépayé et services à valeur ajoutée compris
+[@cd-lf-20-020, art. 9 et 12; @cd-lf-21-029, art. 9 et 10].
 
-Seul texte de loi lu pour 2026 : la loi de finances rectificative du 7 août 2026 porte les droits sur les véhicules à
+Les lois suivantes réécrivent le champ, en 2023 puis en 2024, et ajustent quelques taux
+[@cd-lf-22-071, art. 24 et 25; @cd-lf-23-056, art. 18]. En 2024, les jus avec agent de stérilisation et les autres
+boissons sucrées reviennent de 15 % à 10 %, et le jus de fruit naturel paie 5 % [@cd-lf-23-056, annexe XIX]. La loi
+de finances pour 2025 porte les bières de 24 % à 30 % et de 28 % à 35 % au 1er janvier 2025 : son annexe n'est pas
+publiée, mais la loi rectificative du 28 juin 2025 la reproduit dans une colonne « loi de finances initiale »
+[@cd-lf-24-011, art. 21 et 93; @cd-lfr-25-044, annexe XVIII]. La loi rectificative taxe à son tour les eaux
+minérales et de table (5 %), les boissons énergisantes (15 %) et relève le jus naturel à 10 %, dès sa promulgation
+[@cd-lfr-25-044, art. 6 et 26]. La loi de finances pour 2026 ramène les autres tabacs de 100 % à 80 % et la pipe à eau
+de 120 % à 100 %, et exonère la production pour sa propre consommation jusqu'à l'équivalent de 200 USD ; les bières, les
+produits pétroliers, les véhicules et les télécommunications ne changent pas [@cd-lf-25-060, art. 13 et annexe XVIII].
+
+En cours d'année, la loi de finances rectificative du 7 août 2026 porte les droits sur les véhicules à
 15 % pour les véhicules de dix personnes ou plus et les véhicules de marchandises, et à 20 % pour les voitures de
 tourisme ; elle entre en vigueur à sa promulgation [@cd-lfr-26-032, art. 8].
 
-| Produit | Loi du 16 mai 2008 | Code de 2018 (annoncé) | Projet pour 2026 (annoncé, sauf véhicules) |
-|---|---|---|---|
-| Bières, moins de 6° / 6° et plus | 18 % / 23 % | 24 % / 28 % | 30 % / 35 % |
-| Spiritueux | 40 % | 80 % | 80 % |
-| Tabacs fabriqués | droit spécial de 20 % | 60 % | 100 % |
-| Essences et gasoils | 25 % (2003) | 25 % | 25 % |
-| Voitures de tourisme | 2 % à 10 % selon l'âge | 5 % | 20 % (loi du 7 août 2026) |
-| Téléphonie, données, internet | 10 % | 10 % | 10 % |
+| Produit | Loi du 16 mai 2008 | Code de 2018, LF 2019 | LF 2020 à 2024 | Depuis 2025 |
+|---|---|---|---|---|
+| Bières, moins de 6° / 6° et plus | 18 % / 23 % | 24 % / 28 % | 24 % / 28 % | 30 % / 35 % |
+| Spiritueux | 40 % | 80 % | 80 % | 80 % |
+| Tabacs fabriqués | droit spécial de 20 % | 60 % | 60 % | 100 % fin 2025, 80 % en 2026 (autres tabacs) |
+| Essences et gasoils | 25 % (2003) | 25 % | 25 % | 25 % |
+| Voitures de tourisme | 2 % à 10 % selon l'âge | 5 % | 10 % | 20 % (loi du 7 août 2026) |
+| Téléphonie, données, internet | 10 % | 10 % | 10 % | 10 % |
 
 : Quelques taux des droits d'accises (ad valorem). {#tbl-accises-taux}
