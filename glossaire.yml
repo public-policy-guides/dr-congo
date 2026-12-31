@@ -26,3 +26,29 @@ entries:
         Impôt sur les ventes régi par l'ordonnance-loi n° 69/058 du 5 décembre 1969, abrogé et remplacé par
         la taxe sur la valeur ajoutée au 1er janvier 2012.
       synonymes: [ICA]
+
+  - id: pmff
+    acronyme: PMFF
+    statut: valide
+    source_definition: {ref: cd-loi-010-03, locator: "art. 1er"}
+    references: [{ref: cd-ol-18-002, locator: "art. 25"}]
+    voir_aussi: [das]
+    fr:
+      terme: Prix moyen frontière fiscal
+      definition: >-
+        Prix de référence des produits pétroliers à la frontière, fixé par arrêté, sur lequel sont assis les droits
+        d'accises sur les carburants.
+      synonymes: [PMFF, PMF fiscal]
+
+  - id: das
+    acronyme: DAS
+    statut: valide
+    source_definition: {ref: cd-ol-18-002, locator: "art. 57 à 60"}
+    references: [{ref: cd-loi-08-002, locator: "art. 6"}]
+    voir_aussi: [pmff]
+    fr:
+      terme: Droit d'accises spécial
+      definition: >-
+        Droit qui s'ajoute aux droits d'accises sur des produits désignés, à un taux fixé par arrêté du ministre des
+        Finances, en pourcentage de la valeur ou en montant fixe.
+      synonymes: [DAS]

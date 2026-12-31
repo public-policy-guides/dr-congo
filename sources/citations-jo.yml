@@ -251,3 +251,51 @@ citations:
   sha256: e029a5be7ef6327fe657b63a61e1fe487af2bdcd078691770986c8aabab3b713
   page_constatee: art. 2 et 5 (48 600 FC en trois tranches de 16 200 FC) au champ description de la notice officielle
   verifie_le: '2026-12-31'
+- jo: Journal officiel, n° 19 du 1er octobre 2003
+  texte_cite: Loi n° 010/03 du 18 mars 2003 portant modification de l'ordonnance-loi n° 68/010
+  url: https://journalofficiel.cd/publication/019ee246-9963-734e-be26-5b259d06d44b/apercu
+  fichiers:
+  - dispositifs/accises.yml
+  statut: verifie
+  note: Texte publié par l'éditeur du JO dans sa notice (journalofficiel.cd), conservé dans la collecte des notices
+    du mois.
+  fichier_local: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/official-gazettes/catalogue/raw/type-1/2003-10.jsonl
+  sha256: 47af5ae469700547c69afd0f99516dcc9a493aa674e65d13d13068cbc48a60b5
+  page_constatee: art. 1er (huiles minérales, 25 % et 15 %) et entrée en vigueur au champ description de la notice officielle
+  verifie_le: '2026-12-31'
+- jo: Journal officiel, n° 14 du 14 juillet 2004
+  texte_cite: Loi n° 04/011 du 5 juillet 2004 modifiant et complétant l'ordonnance-loi n° 68/010
+  url: https://journalofficiel.cd/publication/019ee246-3971-703d-aad2-88bff74f81e0/apercu
+  fichiers:
+  - dispositifs/accises.yml
+  statut: verifie
+  note: Texte publié par l'éditeur du JO dans sa notice (journalofficiel.cd), conservé dans la collecte des notices
+    du mois.
+  fichier_local: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/official-gazettes/catalogue/raw/type-1/2004-07.jsonl
+  sha256: 7e3e879320989138196698a3e2eacc65ecaeae6378c38fb8a3b46c224d7d2849
+  page_constatee: art. 1er (champ) et entrée en vigueur au champ description de la notice officielle
+  verifie_le: '2026-12-31'
+- jo: Journal officiel, n° 10 (publication au catalogue — 14 mai 2008, antérieure à la signature — à vérifier)
+  texte_cite: Loi n° 08/002 du 16 mai 2008 modifiant et complétant l'ordonnance-loi n° 68/010
+  url: https://journalofficiel.cd/publication/019ee245-9457-7315-9233-51b65283048e/apercu
+  fichiers:
+  - dispositifs/accises.yml
+  statut: verifie
+  note: Texte publié par l'éditeur du JO dans sa notice (journalofficiel.cd), conservé dans la collecte des notices
+    du mois.
+  fichier_local: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/official-gazettes/catalogue/raw/type-1/2008-05.jsonl
+  sha256: bbc2b64c9f24ba6c2b53ff4c0f260dc1064aa3721889da663a60acaa6df48831
+  page_constatee: art. 1er et 2 (taux), entrée en vigueur au champ description de la notice officielle
+  verifie_le: '2026-12-31'
+- jo: Journal officiel, première partie, n° spécial du 17 août 2026
+  texte_cite: Loi de finances rectificative n° 26/032 du 7 août 2026 pour l'exercice 2026
+  url: https://journalofficiel.cd/publication/01a25a4b-65e8-73f0-9b61-b7c9538267e1/apercu
+  fichiers:
+  - dispositifs/accises.yml
+  statut: verifie
+  note: Texte publié par l'éditeur du JO dans sa notice (journalofficiel.cd), conservé dans la collecte des notices
+    du mois.
+  fichier_local: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/official-gazettes/catalogue/raw/type-1/2026-08.jsonl
+  sha256: 56118a75b6d85107e6dd05ab1cda23f14b651fb223af654d485c82ac0fe011e4
+  page_constatee: art. 8 (véhicules 15 % et 20 %) et entrée en vigueur au champ description de la notice officielle
+  verifie_le: '2026-12-31'

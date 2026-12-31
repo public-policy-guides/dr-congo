@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 21,
+ "n_pages": 22,
  "pages": {
   "fr/cadre/_glossaire.html": {
    "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
@@ -66,7 +66,7 @@
    "empreinte_cellules": "608b37b0b0db3c16497ddbed2b1a06d5ef86e162",
    "empreinte_titres": "b1047b5dd0b9a7bcb1ec5ce5b008e8705cb7292f",
    "figures": 0,
-   "mots_prose": 818,
+   "mots_prose": 809,
    "n_cellules": 20,
    "titres": [
     "Table des matières",
@@ -100,17 +100,35 @@
     "1 Présentation"
    ]
   },
-  "fr/fiscalite/_glossaire.html": {
-   "empreinte": "cbbfa8fdf2e6e4855fc073e0171959e28e22e933",
-   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "b857a9305cd6955705d4dc830632859078ee87f2",
+  "fr/fiscalite/_accises.html": {
+   "empreinte": "973b2c8d95a066c2913634e55d4b0ad50c2aa154",
+   "empreinte_cellules": "6e5fa0b8e5ff6eedd5d056804d5e910f71d4f7e1",
+   "empreinte_titres": "719e78e0327d249e03d722b95d4595ce869b305a",
    "figures": 0,
-   "mots_prose": 138,
+   "mots_prose": 1559,
+   "n_cellules": 60,
+   "titres": [
+    "Table des matières",
+    "5 Les droits d'accises",
+    "5.1 Vue d'ensemble",
+    "5.2 Avant le Code : 2003-2011",
+    "5.3 Les Codes de 2012 et de 2018",
+    "5.4 Les taux dans les lois de finances"
+   ]
+  },
+  "fr/fiscalite/_glossaire.html": {
+   "empreinte": "e78b9150cc2303f58dfce47a1911a930a3954c74",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "bf6ca4e7c696a6c6cb62c1c290d85d5e59489218",
+   "figures": 0,
+   "mots_prose": 277,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
     "Glossaire",
+    "Droit d'accises spécial (DAS)",
     "Impôt sur le chiffre d'affaires (ICA)",
+    "Prix moyen frontière fiscal (PMFF)",
     "Taxe sur la valeur ajoutée (TVA)"
    ]
   },
@@ -216,7 +234,7 @@
    "empreinte_cellules": "4a45058d2248e6edbc9295fed30bd5c7f51aacf4",
    "empreinte_titres": "66368525c363ea28c968952794a0234aa01e6855",
    "figures": 0,
-   "mots_prose": 717,
+   "mots_prose": 708,
    "n_cellules": 20,
    "titres": [
     "Table des matières",
@@ -250,12 +268,12 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "a5adc0de61a15b06f8109f38e800f9e0cd1cda17",
-   "empreinte_cellules": "b760e156b6b34c48bbe0826fe38e216ee3a76bb7",
+   "empreinte": "c960c5335eb1349c0087fac6b5759a8a3ff18f45",
+   "empreinte_cellules": "1bbba958e07fc66254a34009fcb38c64b3ea97be",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,
-   "n_cellules": 27,
+   "n_cellules": 30,
    "titres": [
     "Comment ce guide est vérifié"
    ]

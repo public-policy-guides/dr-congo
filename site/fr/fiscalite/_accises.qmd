@@ -1,0 +1,104 @@
+# Les droits d'accises {#sec-accises}
+
+<!-- Un dispositif : les droits d'accises. Chaque valeur est reliée à un texte et à un statut : voir
+dispositifs/accises.yml. Références JO : catalogue officiel journalofficiel.cd ; textes lus sur les notices officielles du
+JO et sur les projets de loi de finances du Ministère du Budget (Q398 a). -->
+
+Les droits d'accises frappent un petit nombre de produits et de services : boissons, tabacs, produits pétroliers,
+véhicules, télécommunications. Ce chapitre suit leurs textes depuis 2003, de la loi qui modifie l'ordonnance-loi de
+1968 au Code des accises de 2018 et aux lois de finances qui en fixent désormais les taux. Il signale les taux qui ne
+sont lus que dans un projet de loi.
+
+## Vue d'ensemble {#sec-accises-ensemble}
+
+Jusqu'en 2012, les droits d'accises relèvent de l'ordonnance-loi n° 68/010 du 6 janvier 1968 « relative aux droits
+d'accises et de consommation et au régime des boissons alcooliques ». Son texte n'est pas lu ici : il est connu par
+les lois qui le modifient en 2003, 2004 et 2008 [@cd-loi-010-03; @cd-loi-04-011; @cd-loi-08-002]. Une ordonnance-loi
+de 2012 donne aux droits leur premier code, que l'ordonnance-loi n° 18/002 du 13 mars 2018 remplace
+[@cd-ol-007-2012; @cd-ol-18-002]. Depuis la loi de finances pour 2019, les taux figurent dans une annexe de chaque loi
+de finances, et non plus dans le Code [@cd-lf-18-025, art. 8].
+
+| Texte | En vigueur à partir du | Ce qu'il change | Statut |
+|---|---|---|---|
+| Loi n° 010/03 du 18 mars 2003 | [18 mars 2003]{.insecable} | huiles minérales : 25 % et 15 % | texte lu (notice du JO) |
+| Loi n° 04/011 du 5 juillet 2004 | [5 juillet 2004]{.insecable} | champ des droits | texte lu (notice du JO) |
+| Loi n° 08/002 du 16 mai 2008 | [16 mai 2008]{.insecable} | bières, vins, alcools, tabacs, véhicules, téléphonie | texte lu (notice du JO) |
+| Ordonnance-loi n° 007/2012 du 21 septembre 2012 | [17 octobre 2012]{.insecable} | premier Code des accises | taux non lus |
+| Ordonnance-loi n° 18/002 du 13 mars 2018 | [17 avril 2018]{.insecable} | Code des accises en vigueur | taux non lus sur copie officielle |
+| Lois de finances 2019 à 2026 | [1er janvier]{.insecable} de chaque année | taux en annexe | annexes votées non lues |
+| Loi de finances rectificative n° 26/032 du 7 août 2026 | [7 août 2026]{.insecable} | véhicules : 15 % et 20 % | texte lu (notice du JO) |
+
+: Textes successifs des droits d'accises. {#tbl-accises-textes}
+
+## Avant le Code : 2003-2011 {#sec-accises-avant-code}
+
+La loi du 18 mars 2003 fixe les droits sur les huiles minérales : 25 % sur les essences autres que l'avgas et sur le
+gasoil, 15 % sur l'avgas, le pétrole lampant, le kérosène, le jet A1 et le gaz de pétrole. Elle les assoit sur le
+[prix moyen frontière fiscal](#g-pmff) hors droits de douane et supprime les droits sur le ciment, le sucre et les
+allumettes [@cd-loi-010-03, art. 1er]. La loi du 5 juillet 2004 corrige ce texte et limite le champ aux alcools, aux
+eaux de table et limonades, aux tabacs, aux huiles minérales et aux parfums alcooliques [@cd-loi-04-011, art. 1er].
+Les deux lois entrent en vigueur à leur promulgation.
+
+La loi du 16 mai 2008 refait le barème. Les bières paient 18 % en dessous de 6° et 23 % au-delà ; les vins, 20 % à
+30 % ; les alcools et eaux-de-vie, 40 % ; les eaux minérales, 10 % ; les limonades, 5 %. Les tabacs fabriqués
+supportent en plus un [droit d'accises spécial](#g-das) de 20 %. Les véhicules paient 2 % neufs, 5 % jusqu'à cinq ans
+et 10 % au-delà, et la « communication cellulaire » 10 % [@cd-loi-08-002, art. 1er et 2]. Le catalogue du *Journal
+officiel* date le numéro qui la publie du 14 mai 2008, deux jours avant sa signature : la date de publication reste à
+vérifier.
+
+## Les Codes de 2012 et de 2018 {#sec-accises-codes}
+
+L'ordonnance-loi n° 007/2012 du 21 septembre 2012 réunit les droits dans un Code des accises. Son champ couvre les
+alcools et boissons, les tabacs, les produits pétroliers et lubrifiants, les parfums et produits de beauté, les
+savons, les plastiques et le caoutchouc, les véhicules et « les télécommunications » [@cd-ol-007-2012, art. 3]. Une loi
+la ratifie en janvier 2013 [@cd-loi-13-001]. Ses taux ne sont pas lus ici.
+
+L'ordonnance-loi n° 18/002 du 13 mars 2018 abroge ce Code et entre en vigueur à sa publication au *Journal officiel*,
+le 17 avril 2018 ; une loi du 9 juillet 2018 la ratifie et un décret du 4 décembre 2018 en fixe les mesures
+d'application [@cd-ol-18-002; @cd-loi-18-013; @cd-decret-18-045]. Le fait générateur n'est plus la production : c'est
+la cession des marchandises, la fourniture des services ou la mise à la consommation des marchandises importées
+[@cd-ol-18-002, art. 18]. À l'importation, la base est la valeur en douane majorée des droits de douane ; en production
+locale, le prix de vente hors taxes. Le ministre des Finances peut ajouter par arrêté un droit d'accises spécial, en
+pourcentage ou en montant fixe [@cd-ol-18-002, art. 60]. La douane présente la réforme comme une hausse des taux sur les
+produits « les plus nuisibles à la santé » (tabacs, pipes à eau, boissons alcooliques hors bières) et une baisse sur les
+eaux minérales et les bières de malt [@cd-dgda-code-accises].
+
+Les taux d'origine de l'article 28 ne figurent pas dans la notice officielle du Code, qui s'arrête à l'article 60. Une
+reproduction non officielle donne : bières 24 % et 28 %, vins 45 %, spiritueux 80 %, tabacs 60 %, essences et gasoils
+25 %, véhicules 5 %, voix, messagerie, données et accès à internet 10 %. Ces valeurs restent annoncées tant qu'une copie
+officielle n'est pas lue.
+<!-- TODO (documentaliste) : copie officielle de l'ord.-loi n° 18/002 (art. 28) : DGDA ou fascicule du JO (Q398 a). -->
+
+## Les taux dans les lois de finances {#sec-accises-lois-finances}
+
+La loi de finances pour 2019 complète les taux « comme repris à l'annexe n° XVII » [@cd-lf-18-025, art. 8]. Celle pour
+2020 étend le champ aux eaux de table, aux bières sans alcool, aux boissons sucrées, aux services à valeur ajoutée et
+aux liaisons spécialisées, suspend les droits sur les plastiques de première nécessité, sachets et cornets exceptés, et
+modifie l'article 28 « conformément à l'annexe XVI » [@cd-lf-19-005, art. 12 à 14]. Ces annexes ne figurent pas dans
+les notices du *Journal officiel*. Les lois suivantes réécrivent le champ, en 2023 puis en 2024 et 2025, et renvoient
+chaque fois les taux à une annexe [@cd-lf-22-071, art. 24; @cd-lf-23-056, art. 18; @cd-lf-24-011, art. 21].
+
+Les taux ne se lisent donc que dans les projets. Les véhicules paient 10 % dans le projet de loi de finances
+rectificative pour 2021 [@cd-plfr-2021-doc1], et les fiches de prévision du projet pour 2021 appliquent déjà ce taux
+[@cd-plf-2021-doc4] : le passage de 5 % à 10 % date de 2019 ou de 2020, sans qu'on puisse trancher. Le projet pour 2025
+annonce le relèvement des bières de 24 % à 30 % et de 28 % à 35 % [@cd-plf-2025-doc4]. L'annexe du projet pour 2026
+porte les bières à 30 % et 35 %, les tabacs à 100 % (pipe à eau 120 %), et ajoute les boissons énergisantes (15 %) et
+l'acide sulfurique (20 %) ; les produits pétroliers et les télécommunications ne changent pas [@cd-plf-2026-doc1,
+annexe XVIII]. La loi de finances rectificative pour 2025 et la loi de finances pour 2026 qui fixent ces taux ne sont
+pas au catalogue du *Journal officiel*.
+<!-- TODO (documentaliste) : annexes votées des LF 2019-2022 et 2025 ; lois n° 25/044 et 25/060. -->
+
+Seul texte de loi lu pour 2026 : la loi de finances rectificative du 7 août 2026 porte les droits sur les véhicules à
+15 % pour les véhicules de dix personnes ou plus et les véhicules de marchandises, et à 20 % pour les voitures de
+tourisme ; elle entre en vigueur à sa promulgation [@cd-lfr-26-032, art. 8].
+
+| Produit | 2008 | 2018 (annoncé) | 2026 (annoncé, sauf véhicules) |
+|---|---|---|---|
+| Bières, moins de 6° / 6° et plus | 18 % / 23 % | 24 % / 28 % | 30 % / 35 % |
+| Spiritueux | 40 % | 80 % | 80 % |
+| Tabacs fabriqués | droit spécial de 20 % | 60 % | 100 % |
+| Essences et gasoils | 25 % (2003) | 25 % | 25 % |
+| Voitures de tourisme | 2 % à 10 % selon l'âge | 5 % | 20 % (loi du 7 août 2026) |
+| Téléphonie, données, internet | 10 % | 10 % | 10 % |
+
+: Quelques taux des droits d'accises (ad valorem). {#tbl-accises-taux}
