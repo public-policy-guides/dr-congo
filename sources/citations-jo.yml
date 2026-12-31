@@ -299,3 +299,101 @@ citations:
   sha256: 56118a75b6d85107e6dd05ab1cda23f14b651fb223af654d485c82ac0fe011e4
   page_constatee: art. 8 (véhicules 15 % et 20 %) et entrée en vigueur au champ description de la notice officielle
   verifie_le: '2026-12-31'
+- jo: Journal officiel, n° spécial du 21 décembre 2018
+  texte_cite: Loi de finances n° 18/025 du 13 décembre 2018 de l'exercice 2019
+  url: https://www.budget.gouv.cd/wp-content/uploads/budget2019/loi_de_finances_2019.pdf
+  fichiers:
+  - dispositifs/impot-revenu.yml
+  - dispositifs/impot-societes.yml
+  statut: verifie
+  note: Copie du Ministère du Budget (scan, OCR page à page) ; copie de l'administration émettrice (Q398 a)
+  fichier_local: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/national-sources/budget/budget2019_loi_de_finances_2019.pdf
+  sha256: 4c500aabc24c6a16f0235be4d0cda07ad7a453325a1cfb9e0ef3615e73c7d8b2
+  page_constatee: '13-14 (art. 17 et 18) ; 29 (art. 50)'
+  verifie_le: '2026-12-31'
+- jo: Journal officiel, n° spécial du 3 janvier 2020
+  texte_cite: Loi de finances n° 19/005 du 31 décembre 2019 pour l'exercice 2020
+  url: https://www.budget.gouv.cd/wp-content/uploads/budget2020/loi_de_finances_2020.pdf
+  fichiers:
+  - dispositifs/impot-revenu.yml
+  statut: verifie
+  note: Copie certifiée conforme du Ministère du Budget (scan, OCR page à page) ; copie de l'administration émettrice (Q398 a)
+  fichier_local: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/national-sources/budget/budget2020_loi_de_finances_2020.pdf
+  sha256: 6d36d4659d6db468a355931412ed31fe28b4c360826fa6048393b119296c1976
+  page_constatee: '13 (art. 17 et 18) ; 34 (art. 62)'
+  verifie_le: '2026-12-31'
+- texte_cite: Ordonnance-loi n° 69/009 du 10 février 1969, art. 83, dans sa rédaction issue des lois de
+    finances n° 15/021 et n° 18/025
+  url: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
+  fichiers:
+  - dispositifs/impot-societes.yml
+  statut: verifie
+  note: Code des impôts DGI mis à jour au 10/07/2023, copie de l'administration émettrice (Q398 a)
+  fichier_local: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/national-sources/dgi/CODE-DES-IMPOTS-2023.pdf
+  sha256: 23713ec47640b9e7e198f1a6d8b3e8096dd9b94146b07460a6cb424bba89272b
+  page_constatee: 117 (art. 83)
+  verifie_le: '2026-12-31'
+- jo: Journal officiel, n° spécial du 27 février 2013
+  texte_cite: Ordonnance-loi n° 13/007 du 23 février 2013 modifiant et complétant certaines dispositions
+    de l'ordonnance-loi n° 10/001 du 20 août 2010
+  url: https://journalofficiel.cd/publication/019ee244-239a-710d-a0ca-30272412c4da/apercu
+  fichiers:
+  - dispositifs/tva.yml
+  statut: verifie
+  note: Texte publié par l'éditeur du JO dans sa notice (journalofficiel.cd), conservé dans la collecte des notices
+    du mois.
+  fichier_local: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/official-gazettes/catalogue/raw/type-1/2013-02.jsonl
+  sha256: b5e469e52f930d0420a598e32aba0993c2f2b25af5c544919ed8511840baffad
+  page_constatee: art. 1er à 3 et 5 au champ description de la notice officielle
+  verifie_le: '2026-12-31'
+- jo: Journal officiel, n° 14 du 14 juillet 2013
+  texte_cite: Loi n° 13/020 du 26 juin 2013 portant ratification de l'ordonnance-loi n° 13/007
+  url: https://journalofficiel.cd/publication/019ee244-4753-7202-84ea-dc93dd257b72/apercu
+  fichiers:
+  - dispositifs/tva.yml
+  statut: verifie
+  note: Texte publié par l'éditeur du JO dans sa notice (journalofficiel.cd), conservé dans la collecte des notices
+    du mois.
+  fichier_local: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/official-gazettes/catalogue/raw/type-1/2013-07.jsonl
+  sha256: 35af62d3b6c34e8db4479d6201c3c53a3b988c57c4df68a347228b1662000e85
+  page_constatee: art. 1er et 2 au champ description de la notice officielle
+  verifie_le: '2026-12-31'
+- jo: Journal officiel, n° 22 du 15 novembre 2022
+  texte_cite: Décret n° 22/30 du 15 octobre 2022 portant suspension de la perception de la TVA sur les
+    produits de première nécessité
+  url: https://journalofficiel.cd/publication/019ee244-cf79-7158-a7fe-4952adc5a9c8/apercu
+  fichiers:
+  - dispositifs/tva.yml
+  statut: verifie
+  note: Texte publié par l'éditeur du JO dans sa notice (journalofficiel.cd), conservé dans la collecte des notices
+    du mois.
+  fichier_local: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/official-gazettes/catalogue/raw/type-1/2022-11.jsonl
+  sha256: 1ebcb1a0e6879991e5aee86a225f045293d493ee68bd8692e6e750e6f7f2974c
+  page_constatee: art. 1er, 2 et 4 au champ description de la notice officielle
+  verifie_le: '2026-12-31'
+- jo: Journal officiel, n° 22 du 15 novembre 2022
+  texte_cite: Décret n° 22/31 du 15 octobre 2022 portant suspension de la perception de la TVA à l'importation
+    et à la vente de certains biens (cimenterie, immobilier)
+  url: https://journalofficiel.cd/publication/019ee244-cfa9-702c-a436-80ae17ecd86b/apercu
+  fichiers:
+  - dispositifs/tva.yml
+  statut: verifie
+  note: Texte publié par l'éditeur du JO dans sa notice (journalofficiel.cd), conservé dans la collecte des notices
+    du mois.
+  fichier_local: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/official-gazettes/catalogue/raw/type-1/2022-11.jsonl
+  sha256: 1ebcb1a0e6879991e5aee86a225f045293d493ee68bd8692e6e750e6f7f2974c
+  page_constatee: art. 1er à 6 au champ description de la notice officielle
+  verifie_le: '2026-12-31'
+- jo: Journal officiel, n° 22 du 15 novembre 2024
+  texte_cite: Décret n° 24/07 du 19 septembre 2024 portant suspension de la perception de la TVA et rabattement
+    des taux sur les produits alimentaires de première nécessité
+  url: https://journalofficiel.cd/publication/019ee248-79a2-7117-a63c-a4e42e851f21/apercu
+  fichiers:
+  - dispositifs/tva.yml
+  statut: verifie
+  note: Texte publié par l'éditeur du JO dans sa notice (journalofficiel.cd), conservé dans la collecte des notices
+    du mois.
+  fichier_local: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/official-gazettes/catalogue/raw/type-1/2024-11.jsonl
+  sha256: 3e27811df1f3da899605254cdb4222581f1d2d314625f6f328a9f55076cf4b90
+  page_constatee: art. 1er, 4 et 5 au champ description de la notice officielle
+  verifie_le: '2026-12-31'

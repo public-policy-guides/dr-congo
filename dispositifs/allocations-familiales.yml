@@ -15,13 +15,17 @@ etapes:
     nature: >
       Le décret-loi du 29 juin 1961 organique de la sécurité sociale met les allocations familiales à la charge de
       l'employeur, qui les verse en espèces au travailleur pour chaque enfant à charge ; des montants journaliers
-      minima sont ensuite fixés par ordonnance avec les salaires minima. Les montants antérieurs à 2002 ne sont pas
-      établis.
+      minima sont ensuite fixés par ordonnance avec les salaires minima. Une branche des allocations familiales est
+      aussi financée par une cotisation patronale à l'Institut (16,7 % ramené à 4 % en 1992 : voir le dispositif des
+      cotisations sociales). Les montants antérieurs à 2002 ne sont pas établis.
     statut: annonce
     textes:
       - titre: Décret-loi du 29 juin 1961 organique de la sécurité sociale
         article: art. 31 à 37
-        lecture: piste seulement (Codes Larcier t. IV, éditeur privé) ; texte du Moniteur congolais non lu
+        lecture: >
+          Codes Larcier t. IV (éditeur privé, éd. 2003, hébergé par cnss.cd), p. 227-228 : texte consolidé (art. 35 et 37
+          dans la rédaction de l'ordonnance-loi n° 68-491 du 20 décembre 1968) ; piste, non retenue comme copie
+          officielle ; texte du Moniteur congolais de 1961 non lu
     # TODO : ordonnances de salaires minima et d'allocations familiales minima 1967-2001 (avant 1984 hors catalogue du JO).
 
   - periode: à partir du 3 juillet 2002

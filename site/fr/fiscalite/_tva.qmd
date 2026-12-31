@@ -23,7 +23,7 @@ avec la loi qui la ratifie, le décret d'exécution et les premiers arrêtés d'
 |---|---|---|---|
 | Ordonnance-loi n° 10/001 du 20 août 2010 | [1er janvier 2012]{.insecable} | institue la TVA, abroge l'impôt sur le chiffre d'affaires | 16 % (rédaction d'origine non établie) |
 | Ordonnance-loi n° 001/2012 du 21 septembre 2012 | [24 septembre 2012]{.insecable} | champ et exonérations | inchangé |
-| Ordonnance-loi n° 13/007 du 23 février 2013 | [27 février 2013]{.insecable} | contenu non établi | non établi |
+| Ordonnance-loi n° 13/007 du 23 février 2013 | [27 février 2013]{.insecable} | définitions, paiement des grosses transactions, produits pétroliers | inchangé |
 | Loi de finances n° 21/029 du 31 décembre 2021 | [1er janvier 2022]{.insecable} | réécrit l'article 35 : taux réduit | 16 % ; 8 % ; 0 % |
 | Loi de finances n° 22/071 du 28 décembre 2022 | [1er janvier 2023]{.insecable} | élargit la liste du taux réduit | 16 % ; 8 % ; 0 % |
 
@@ -39,9 +39,11 @@ le Code des impôts ne donne que la rédaction en vigueur en 2023.
 16 % [@cd-plf-2021-doc4], et la réforme de 2022 présente le taux réduit comme une exception au taux normal de
 16 % [@cd-plf-2022-doc1, art. 16]. L'ordonnance-loi n° 001/2012 du 21 septembre 2012 modifie le champ et les
 exonérations sans toucher au taux ; elle entre en vigueur dès sa publication [@cd-ol-001-2012]. Une deuxième
-ordonnance-loi, n° 13/007 du 23 février 2013, modifie à nouveau l'ordonnance de 2010 ; son contenu n'est pas
-établi ici [@cd-ol-13-007].
-<!-- TODO (documentaliste) : copie officielle de l'ord.-loi n° 13/007. -->
+ordonnance-loi, n° 13/007 du 23 février 2013, modifie quinze articles de l'ordonnance de 2010, dont la définition
+des livraisons de biens, sans toucher à l'article 35. Elle impose de régler par chèque, virement ou carte toute
+transaction d'au moins 1 000 000 FC entre assujettis, sous peine de perdre le droit à déduction, et renvoie à un
+règlement la perception sur la distribution des produits pétroliers. Elle entre en vigueur dès sa publication, le
+27 février 2013 [@cd-ol-13-007, art. 1er à 3 et 5].
 
 ### Depuis 2022 : trois taux {#sec-tva-2022}
 
@@ -62,8 +64,11 @@ exportations [@cd-cdi-2023, ord.-loi n° 10/001, art. 35]. C'est la rédaction d
 
 ## Les suspensions de perception {#sec-tva-suspensions}
 
-À côté des taux, le gouvernement suspend par décret la perception de la taxe sur des biens désignés : produits
-de première nécessité et biens de la cimenterie et de l'immobilier depuis les décrets du 15 octobre 2022,
-publiés au *Journal officiel* du 15 novembre 2022 [@cd-jo-decrets-tva-2022]. Ces décrets ne modifient pas
-l'article 35 ; leurs listes de biens ne sont pas reprises ici.
-<!-- TODO (documentaliste) : copies officielles des décrets n° 22/30, 22/31, 24/07 et de leurs modifications. -->
+À côté des taux, le gouvernement suspend par décret la perception de la taxe sur des biens désignés. Deux décrets
+du 15 octobre 2022, publiés au *Journal officiel* du 15 novembre 2022, la suspendent sur des produits de première
+nécessité et sur le ciment gris et les bâtiments neufs vendus par les promoteurs, pour douze mois à dater du
+15 avril 2022, renouvelables ; ils entrent en vigueur à leur signature [@cd-jo-decrets-tva-2022]. Un décret du
+19 septembre 2024 abroge le premier et suspend la taxe sur les produits alimentaires de première nécessité jusqu'au
+31 décembre 2025 [@cd-decret-24-07, art. 1er, 4 et 5]. Ces décrets ne modifient pas l'article 35 ; leurs listes de
+biens ne sont pas reprises ici.
+<!-- TODO (documentaliste) : annexes (listes de biens) des décrets n° 22/30 et 24/07 ; décrets modificatifs de 2023 à 2025. -->

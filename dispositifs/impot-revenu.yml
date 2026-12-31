@@ -12,8 +12,9 @@ etapes:
       L'ordonnance-loi n° 69/009 du 10 février 1969 relative aux impôts cédulaires sur les revenus organise
       l'imposition par cédules : impôt mobilier, impôt professionnel (bénéfices et profits, rémunérations), impôt
       sur les revenus locatifs. L'impôt professionnel sur les rémunérations (IPR) est retenu à la source par
-      l'employeur, selon un barème progressif réduit de 2 % par personne à charge. Le texte est modifié une
-      quarantaine de fois jusqu'en 2022 ; les barèmes antérieurs à 2013 ne sont pas établis ici.
+      l'employeur, selon un barème progressif diminué d'une réduction par personne à charge (5 % dans la rédaction
+      de 1984). Le texte est modifié une quarantaine de fois jusqu'en 2022 ; les barèmes antérieurs à 2013 ne
+      sont pas établis ici.
     date_effet: "1969-02-10"
     rupture: true
     statut: annonce
@@ -22,6 +23,11 @@ etapes:
         article: art. 84 (barème), 89 (réduction pour charges de famille), 90 (personnes à charge)
         url: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
         lecture: Code des impôts DGI 2023 (reproduction), deuxième partie, bases juridiques (liste des textes modificatifs)
+      - titre: Ordonnance-loi n° 84-022 du 30 mars 1984 modifiant l'ordonnance-loi n° 69-009 du 10 février 1969 relative à la contribution cédulaire sur les revenus
+        article: art. 84, 89 (réduction de 5 % par personne à charge, neuf au plus), 90
+        jo: Journal officiel, n° 8 du 15 avril 1984
+        url: https://journalofficiel.cd/publication/019ee248-5e9d-735c-91e6-e88e6e30d4b9/apercu
+        lecture: notice du catalogue (recoupement de la structure ; texte de 1969 hors catalogue, qui commence en 1984)
     # TODO : barèmes 1969-2012 (DL 015/2002, OL 84-022, etc.) sur le catalogue du JO ; date d'effet de 1969 non lue.
 
   - periode: à partir de l'exercice fiscal 2013
@@ -46,29 +52,51 @@ etapes:
         url: https://journalofficiel.cd/publication/019ee244-23ac-70e5-bd93-99acb3707ab3/apercu
     # TODO : contenu de l'ord.-loi n° 13/008 (art. 84 et 89) ; copie officielle ou achat sur accord (Q398 a).
 
-  - periode: au plus tard en 2023
+  - periode: à partir du 1er janvier 2019
     nature: >
-      Le barème de l'article 84 n'a plus que quatre tranches : 3 % jusqu'à 1 944 000 FC, 15 % jusqu'à 21 600 000 FC,
-      30 % jusqu'à 43 200 000 FC, 40 % au-delà ; l'impôt total reste plafonné à 30 % du revenu imposable, l'impôt
-      minimal passe à 2 000 FC par mois. Le Code des impôts attribue la rédaction aux lois de finances n° 18/025
-      du 13 décembre 2018 et n° 19/005 du 31 décembre 2019 ; laquelle des deux a fixé ce barème n'est pas établi.
-      La loi de finances pour 2023 ajoute un taux proportionnel de 3 % sur les primes et avantages des agents et
-      fonctionnaires de l'État (art. 84 bis).
+      La loi de finances pour 2019 ramène le barème de l'article 84 à quatre tranches : 0 % jusqu'à 1 944 000 FC,
+      15 % jusqu'à 21 600 000 FC, 30 % jusqu'à 43 200 000 FC, 40 % au-delà (art. 18). Elle entre en vigueur le
+      1er janvier 2019 (art. 50).
+    date_effet: "2019-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi de finances n° 18/025 du 13 décembre 2018 de l'exercice 2019
+        article: art. 18 (art. 84 § 1er), art. 50 (entrée en vigueur)
+        jo: Journal officiel, n° spécial du 21 décembre 2018
+        url: https://www.budget.gouv.cd/wp-content/uploads/budget2019/loi_de_finances_2019.pdf
+        lecture: copie du Ministère du Budget (scan, OCR page à page), p. 14 et 29 ; notice du JO (art. 15 à 20) concordante
+
+  - periode: à partir du 1er janvier 2020
+    nature: >
+      La loi de finances pour 2020 porte la première tranche à 3 % (3 % jusqu'à 1 944 000 FC, 15 %, 30 %, 40 % au-delà
+      de 43 200 000 FC) et l'impôt minimal à 2 000 FC par mois, après réduction pour charges de famille (art. 17). Elle
+      réécrit l'article 89 : réduction de 2 % par personne à charge, neuf au plus, refusée pour le personnel domestique
+      et les salariés des micro-entreprises ; la clause de la septième tranche disparaît (art. 18). Entrée en vigueur
+      le 1er janvier 2020 (art. 62).
     date_effet: "2020-01-01"
-    free_period: true
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Loi de finances n° 19/005 du 31 décembre 2019 pour l'exercice 2020
+        article: art. 17 (art. 84 § 1er et 4), art. 18 (art. 89), art. 62 (entrée en vigueur)
+        jo: Journal officiel, n° spécial du 3 janvier 2020
+        url: https://www.budget.gouv.cd/wp-content/uploads/budget2020/loi_de_finances_2020.pdf
+        lecture: copie certifiée conforme du Ministère du Budget (scan, OCR page à page), p. 13 et 34 ; la notice du JO omet les articles 16 à 24
+
+  - periode: à partir du 1er janvier 2023
+    nature: >
+      La loi de finances pour 2023 ajoute un taux proportionnel de 3 % sur les primes et avantages des agents et
+      fonctionnaires de l'État (art. 84 bis) ; le barème à quatre tranches et le plafond de 30 % du revenu imposable
+      sont inchangés.
+    date_effet: "2023-01-01"
+    portee: ajustement
     statut: annonce
     textes:
-      - titre: Ordonnance-loi n° 69/009 du 10 février 1969, art. 84, dans sa rédaction issue des lois de finances n° 18/025 et n° 19/005
+      - titre: Ordonnance-loi n° 69/009 du 10 février 1969, art. 84 bis, dans sa rédaction issue de la loi de finances n° 22/071
         article: art. 84 (barème, plafond, minimum), 84 bis, 89
         url: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
-        lecture: Code des impôts DGI mis à jour au 10/07/2023 (reproduction), p. 121-124
-      - titre: Loi de finances n° 18/025 du 13 décembre 2018 de l'exercice 2019
-        jo: Journal officiel, n° spécial du 21 décembre 2018
-        url: https://journalofficiel.cd/publication/019ee243-bd6e-709c-b6d0-97e7868ec03d/apercu
-      - titre: Loi de finances n° 19/005 du 31 décembre 2019 pour l'exercice 2020
-        jo: Journal officiel, n° spécial du 3 janvier 2020
-        url: https://journalofficiel.cd/publication/019ee243-722b-728c-af6a-e3d7505d4206/apercu
-    # TODO : date d'effet du barème à quatre tranches (LF 2019 ou 2020) sur copie officielle des lois de finances.
+        lecture: Code des impôts DGI mis à jour au 10/07/2023 (reproduction), p. 122-124 ; la notice du JO de la loi n° 22/071 n'a pas l'article
 
   - periode: à partir du 1er janvier 2026
     nature: >
@@ -105,3 +133,18 @@ parametres:
     champ: de l'impôt calculé au barème
     valeurs:
       "2013-01-01": 0.02
+      "2020-01-01": 0.02
+  - id: taux_premiere_tranche
+    libelle: Taux de la première tranche du barème
+    unite: "%"
+    champ: revenu annuel jusqu'à 1 944 000 FC (2019-2025)
+    valeurs:
+      "2019-01-01": 0.0
+      "2020-01-01": 0.03
+  - id: impot_minimal
+    libelle: Impôt minimal mensuel
+    unite: FC
+    champ: après réduction pour charges de famille
+    valeurs:
+      "2013-01-01": 1500
+      "2020-01-01": 2000
