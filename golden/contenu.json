@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 19,
+ "n_pages": 20,
  "pages": {
   "fr/cadre/_glossaire.html": {
    "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
@@ -200,6 +200,20 @@
     "1 Présentation"
    ]
   },
+  "fr/prestations_sociales/_allocations_familiales.html": {
+   "empreinte": "9d320af3f7d2254b001ae31d2c979ed5960493b1",
+   "empreinte_cellules": "4a45058d2248e6edbc9295fed30bd5c7f51aacf4",
+   "empreinte_titres": "66368525c363ea28c968952794a0234aa01e6855",
+   "figures": 0,
+   "mots_prose": 715,
+   "n_cellules": 20,
+   "titres": [
+    "Table des matières",
+    "2 Les allocations familiales",
+    "2.1 L'allocation de l'employeur",
+    "2.2 L'allocation de la CNSS"
+   ]
+  },
   "fr/prestations_sociales/_glossaire.html": {
    "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
@@ -216,7 +230,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "832da7d17e5f411d9db69c3abb7c3872c9764a71",
    "figures": 0,
-   "mots_prose": 54,
+   "mots_prose": 29,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -225,8 +239,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "3ce94e4a39fbdbf74addcf67cc7a7655dd1da1aa",
-   "empreinte_cellules": "0dd08b1f026a973e00a15d6572304366f7a1ecc5",
+   "empreinte": "7b1c88b6de3a64aeed44e0a495a001744d03f2f7",
+   "empreinte_cellules": "70d58182510587a7f9b769ee4bc22b90dac14da6",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,

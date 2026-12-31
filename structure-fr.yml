@@ -81,6 +81,7 @@ parties:
     resume: 'Les prestations en espèces : allocations familiales, aides sociales et transferts monétaires.'
     chapitres:
     - index.qmd
+    - _allocations_familiales.qmd
     annexes:
     - _glossaire.qmd
 - titre: VI. Consommer et épargner
