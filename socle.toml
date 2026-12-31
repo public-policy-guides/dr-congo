@@ -2,7 +2,7 @@
 # Convention : core/docs/conventions/core-et-surcharges.md.
 [agents]
 socles = ["../core"]
-ecartes = ["modeliste", "analyste-openfisca"]   # pas de modèle OpenFisca du pays
+ecartes = []
 
 # Démarrage de session (lu par `ppg-session start`).
 [session]
@@ -35,3 +35,9 @@ uncited_volumes_allowed = ["site/fr/consommation", "site/fr/marche_travail"]
 # servi par ppg-mcp (gazette_search, gazette_issue). Généré par scripts/jo_gazette.py du dépôt de sources.
 [gazette]
 catalogue = "${POLICY_GUIDES_SOURCES}/dr-congo/corpus/official-gazettes/gazette.sqlite"
+
+# Modèle OpenFisca du pays (dépôt public openfisca/openfisca-dr-congo, décision Q406 a).
+[modele]
+systeme = "openfisca_dr_congo:CountryTaxBenefitSystem"
+distribution = "openfisca-dr-congo"
+depot = "../../openfisca-dr-congo"
