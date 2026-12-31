@@ -30,3 +30,8 @@ working_notes_blocking = true
 # Liste transitoire : volumes encore sans citation (guide neuf). Retirer chaque volume dès sa première page citée.
 [recette]
 uncited_volumes_allowed = ["site/fr/cadre", "site/fr/consommation", "site/fr/marche_travail"]
+
+# Catalogue interrogeable du Journal officiel (notices officielles de journalofficiel.cd, schéma v1 de ppg_core.gazette),
+# servi par ppg-mcp (gazette_search, gazette_issue). Généré par scripts/jo_gazette.py du dépôt de sources.
+[gazette]
+catalogue = "${POLICY_GUIDES_SOURCES}/dr-congo/corpus/official-gazettes/gazette.sqlite"
