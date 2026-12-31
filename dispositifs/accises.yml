@@ -53,6 +53,9 @@ etapes:
   date_effet: '2012-09-21'
   rupture: true
   statut: annonce
+  gap:  # Q442 b : étape non prouvée en milieu de série
+    reason: "introuvable : aucune copie officielle de l'ordonnance-loi n° 007/2012 (notice du JO sans taux ni entrée en vigueur ; achat exclu, Q398 a)"
+    search: "catalogue journalofficiel.cd (notice d'octobre 2012), DGDA, Ministère du Budget, DGI ; 31/12/2026"
   textes:
   - titre: Ordonnance-loi n° 007/2012 du 21 septembre 2012 portant code des accises
     article: art. 3 (produits), art. 4 (définitions)

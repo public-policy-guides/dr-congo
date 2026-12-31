@@ -42,6 +42,9 @@ etapes:
     date_effet: "2012-01-01"
     rupture: true
     statut: annonce
+    gap:  # Q442 b : étape non prouvée en milieu de série
+      reason: "texte payant : rédaction d'origine de l'art. 35 au JO n° spécial du 20 janvier 2012 (vendu, pas d'achat, Q398 a)"
+      search: "Code des impôts DGI 2023 (art. 35 modifié seulement), catalogue journalofficiel.cd, Ministère du Budget, DGI ; 31/12/2026"
     textes:
       - titre: Ordonnance-loi n° 10/001 du 20 août 2010 portant institution de la taxe sur la valeur ajoutée
         article: art. 1er (institution), art. 35 (taux), art. 78 (entrée en vigueur)
