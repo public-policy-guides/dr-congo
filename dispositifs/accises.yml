@@ -1,0 +1,250 @@
+# Dispositif « droits d'accises » de la RDC : étapes datées, textes et statut.
+# Références JO : catalogue officiel journalofficiel.cd ; textes lus sur les notices officielles du JO (verifie) ou sur des
+# projets de loi de finances du Ministère du Budget et une reproduction non officielle du Code de 2018 (annonce) (Q398 a).
+# Les annexes de taux des lois de finances votées ne figurent pas dans les notices du JO.
+id: accises
+titre: Droits d'accises (marchandises et services)
+etapes:
+- periode: à partir du 18 mars 2003
+  nature: 'La loi n° 010/03 du 18 mars 2003 modifie l''ordonnance-loi n° 68/010 du 6 janvier 1968 relative aux droits d''accises
+    et de consommation (texte de 1968 non lu) : droits sur les huiles minérales de 25 % (essences autres que l''avgas, gasoil)
+    et de 15 % (avgas, pétrole lampant et kérosène, jet A1, gaz de pétrole), assis sur le prix moyen frontière fiscal hors
+    droits de douane ; suppression des droits sur le ciment, le sucre et les allumettes. Entrée en vigueur à la promulgation.'
+  date_effet: '2003-03-18'
+  rupture: true
+  statut: verifie
+  textes:
+  - titre: Loi n° 010/03 du 18 mars 2003 portant modification de l'ordonnance-loi n° 68/010
+    article: art. 1er (art. 7 §1 — huiles minérales)
+    jo: Journal officiel, n° 19 du 1er octobre 2003
+    url: https://journalofficiel.cd/publication/019ee246-9963-734e-be26-5b259d06d44b/apercu
+    lecture: notice du catalogue (catalogue/raw/type-1/2003-10.jsonl)
+- periode: à partir du 5 juillet 2004
+  nature: 'La loi n° 04/011 du 5 juillet 2004 corrige la loi de 2003 et redéfinit le champ : alcools, eaux de table et limonades,
+    tabacs, huiles minérales, parfums liquides alcooliques. Entrée en vigueur à la promulgation.'
+  date_effet: '2004-07-05'
+  portee: ajustement
+  statut: verifie
+  textes:
+  - titre: Loi n° 04/011 du 5 juillet 2004 modifiant et complétant l'ordonnance-loi n° 68/010
+    jo: Journal officiel, n° 14 du 14 juillet 2004
+    url: https://journalofficiel.cd/publication/019ee246-3971-703d-aad2-88bff74f81e0/apercu
+    lecture: notice (2004-07.jsonl)
+- periode: à partir du 16 mai 2008
+  nature: 'La loi n° 08/002 du 16 mai 2008 fixe notamment : bières 18 % (moins de 6°) et 23 % (6° et plus) ; vins 20 % à 30
+    % ; alcools et eaux-de-vie 40 % ; eaux minérales 10 % ; limonades 5 % ; droit d''accises spécial de 20 % sur les tabacs
+    fabriqués ; véhicules 2 % (neufs), 5 % (cinq ans au plus), 10 % (plus de cinq ans) ; communication cellulaire 10 %. Entrée
+    en vigueur à la promulgation (le catalogue date le numéro du JO du 14 mai 2008, avant la signature : anomalie du catalogue).'
+  date_effet: '2008-05-16'
+  rupture: true
+  statut: verifie
+  textes:
+  - titre: Loi n° 08/002 du 16 mai 2008 modifiant et complétant l'ordonnance-loi n° 68/010
+    article: art. 1er (art. 4, 5, 6, 11 de l'ordonnance-loi) et art. 2
+    jo: Journal officiel, n° 10 (publication au catalogue — 14 mai 2008, antérieure à la signature — à vérifier)
+    url: https://journalofficiel.cd/publication/019ee245-9457-7315-9233-51b65283048e/apercu
+    lecture: notice (2008-05.jsonl)
+- periode: du 21 septembre 2012 au 2018
+  nature: 'Premier Code des accises : ordonnance-loi n° 007/2012 du 21 septembre 2012 (champ : alcools et boissons, eaux de
+    table, limonades et jus, tabacs, produits pétroliers, lubrifiants, parfums, produits de beauté, savons, plastiques, caoutchouc,
+    véhicules, télécommunications). Ratifiée par la loi n° 13/001 du 11 janvier 2013. Taux de 2012 non lus.
+
+    '
+  date_effet: '2012-09-21'
+  rupture: true
+  statut: annonce
+  textes:
+  - titre: Ordonnance-loi n° 007/2012 du 21 septembre 2012 portant code des accises
+    article: art. 3 (produits), art. 4 (définitions)
+    jo: Journal officiel, première partie, n° spécial du 17 octobre 2012
+    url: https://journalofficiel.cd/publication/019ee244-ca80-70fb-a61a-a74fe4727326/apercu
+    lecture: notice (2012-10.jsonl), extrait jusqu'à l'art. 6 ; taux non lus
+  - titre: Loi n° 13/001 du 11 janvier 2013 portant ratification de l'ordonnance-loi n° 007/2012
+    jo: Journal officiel, première partie, n° spécial du 18 janvier 2013
+    url: https://journalofficiel.cd/publication/019ee244-2d8c-7351-8b7d-7cc0c2788ea3/apercu
+- periode: à partir de la publication de l'ordonnance-loi n° 18/002 (avril 2018)
+  nature: 'Nouveau Code des accises : ordonnance-loi n° 18/002 du 13 mars 2018, qui abroge l''ordonnance-loi n° 007/2012 (art.
+    147) et entre en vigueur à la date de sa publication au Journal officiel (art. 148). Fait générateur : la cession des
+    marchandises ou la fourniture des services (et non plus la production). Taux fixés à l''art. 28 : bières 24 % / 28 % ;
+    vins et boissons fermentées 45 % ; spiritueux 80 % ; tabacs 60 % (pipe à eau 80 %) ; essences et gasoils 25 % ; avgas,
+    jet A1, kérosène, pétrole lampant, gaz 15 % ; lubrifiants 10 % ; véhicules 5 % ; voix, messagerie, data et accès internet
+    10 %. Droit d''accises spécial par arrêté du ministre des Finances (art. 57-61).
+
+    '
+  date_effet: '2018-04-17'
+  rupture: true
+  statut: annonce
+  textes:
+  - titre: Ordonnance-loi n° 18/002 du 13 mars 2018 portant Code des accises
+    article: art. 3 (champ), 25-27 (base), 28 (taux), 55 (exonérations), 57-61 (droit d'accises spécial), 147-148
+    jo: Journal officiel, première partie, n° spécial du 17 avril 2018
+    url: https://journalofficiel.cd/publication/019ee243-a99e-700a-8fc0-4d017362ee93/apercu
+    lecture: 'taux lus sur la reproduction Leganet (non officielle), code2018.txt l. 711-935 ; notice du catalogue partielle
+      (n''a pas l''art. 28). Exposé de l''administration : https://douane.gouv.cd/dgda/nouveau-code-des-accises/ (lu le 31/12/2026).
+
+      '
+  - titre: Loi n° 18/013 du 9 juillet 2018 portant ratification de l'ordonnance-loi n° 18/002
+    jo: Journal officiel, première partie, n° spécial du 23 juillet 2018
+    url: https://journalofficiel.cd/publication/019ee243-b03a-7237-b2ae-d2a0e38a5156/apercu
+  - titre: Décret n° 18/045 du 4 décembre 2018 portant mesures d'application de l'ordonnance-loi n° 18/002
+    jo: Journal officiel, n° 24 du 15 décembre 2018
+    url: https://journalofficiel.cd/publication/019ee243-2ddf-7217-8f5d-86341b4eab20/apercu
+- periode: à partir du 1er janvier 2019
+  nature: 'LF 2019 : les taux de l''art. 28 sont « complétés comme repris à l''annexe n° XVII » (art. 8) ; exonération des
+    intrants pharmaceutiques reconnus par l''OMS (art. 9, point h de l''art. 55). Annexe non lue.
+
+    '
+  date_effet: '2019-01-01'
+  statut: annonce
+  textes:
+  - titre: Loi de finances n° 18/025 du 13 décembre 2018 de l'exercice 2019
+    article: art. 6 (champ), 8 (taux, annexe XVII), 9 (art. 55 point h)
+    jo: Journal officiel, première partie, n° spécial du 21 décembre 2018
+    url: https://journalofficiel.cd/publication/019ee243-bd6e-709c-b6d0-97e7868ec03d/apercu
+    lecture: notice du catalogue (annexes absentes)
+- periode: à partir du 1er janvier 2020
+  nature: 'LF 2020 : ajoute à l''art. 3 les eaux de table, bières sans alcool, autres boissons non alcooliques sucrées, services
+    à valeur ajoutée, liaison spécialisée ; suspend les droits sur les produits plastiques de première nécessité (sauf sachets
+    et cornets) ; modifie l''art. 28 « conformément à l''annexe XVI » (non lue).
+
+    '
+  date_effet: '2020-01-01'
+  statut: annonce
+  textes:
+  - titre: Loi de finances n° 19/005 du 31 décembre 2019 pour l'exercice 2020
+    article: art. 9, 12, 13, 14, 62
+    jo: Journal officiel, première partie, n° spécial du 3 janvier 2020
+    url: https://journalofficiel.cd/publication/019ee243-722b-728c-af6a-e3d7505d4206/apercu
+- periode: de 2021 à 2022
+  nature: 'LF 2021 (art. 9) et LFR 2021 / LF 2022 : reconduction et projet d''annexe XVII de taux (véhicules 10 %, jus 15
+    % dans le projet de LFR 2021) ; le projet de LF 2022 modifie les art. 20 (fourniture de services), 28 (renvoi à l''annexe)
+    et 52 (signes fiscaux officiels) du Code. Textes votés et annexes non lus.
+
+    '
+  date_effet: '2021-01-01'
+  statut: annonce
+  textes:
+  - titre: Loi de finances n° 20/020 du 28 décembre 2020 pour l'exercice 2021
+    article: art. 9
+    jo: Journal officiel, première partie, n° spécial du 8 janvier 2021
+    url: https://journalofficiel.cd/publication/019ee243-6add-707b-a4c9-2bd52a4d7d09/apercu
+  - titre: Loi de finances rectificative n° 21/028 du 31 décembre 2021 pour l'exercice 2021
+    article: annexe XVII (projet)
+    jo: Journal officiel, première partie, n° spécial du 12 janvier 2022
+    url: https://journalofficiel.cd/publication/019ee243-653e-739c-be1a-12bac4aa933d/apercu
+    lecture: projet, document 1 du PLFR 2021, pp. 40-42 (budget.gouv.cd), l. 1903-2050 du fichier texte
+  - titre: Loi de finances n° 21/029 du 31 décembre 2021 pour l'exercice 2022
+    article: art. 9 (notice) ; art. 11 du projet (art. 20, 28, 52 du Code)
+    jo: Journal officiel, première partie, n° spécial du 13 janvier 2022
+    url: https://journalofficiel.cd/publication/019ee243-6154-7333-b764-08fd18abf7d5/apercu
+- periode: à partir du 1er janvier 2023
+  nature: 'LF 2023 : art. 3 du Code redéfini (63 marchandises, 6 services dont services à valeur ajoutée et liaison spécialisée).
+    Taux du projet (annexe XXI) : bières 24 % / 28 % ; jus 10 % ; boissons énergisantes et autres boissons sucrées 15 % ;
+    véhicules 10 %.
+
+    '
+  date_effet: '2023-01-01'
+  statut: annonce
+  textes:
+  - titre: Loi de finances n° 22/071 du 28 décembre 2022 pour l'exercice 2023
+    article: art. 24, art. 114
+    jo: Journal officiel, première partie, n° spécial du 6 janvier 2023
+    url: https://journalofficiel.cd/publication/019ee246-18d4-7234-81ee-32b45a3f38c7/apercu
+    lecture: art. 24 sur notice ; taux sur le projet (document 1 du PLF 2023, pp. 108-110)
+- periode: à partir du 1er janvier 2024
+  nature: 'LF 2024 : art. 3 en sept catégories ; taux à l''annexe XIX « spécificités, espèces, nature et taux » ; art. 55
+    (exonérations) reformulé. Taux du projet : bières 24 % / 28 % ; jus de fruit naturel (Brix ≤ 20) 5 % ; articles de transport
+    en plastique (sacs, sachets, bouteilles…) 10 % ; véhicules 10 %.
+
+    '
+  date_effet: '2024-01-01'
+  statut: annonce
+  textes:
+  - titre: Loi de finances n° 23/056 du 10 décembre 2023 pour l'exercice 2024
+    article: art. 18, 19, 20
+    jo: Journal officiel, première partie, n° spécial du 5 janvier 2024
+    url: https://journalofficiel.cd/publication/019ee247-82fe-70a6-9f4d-53aa57ee563a/apercu
+    lecture: notice ; annexe XIX du projet (document 1 du PLF 2024, pp. 79-81)
+- periode: à partir du 1er janvier 2025
+  nature: 'LF 2025 : art. 3 en huit catégories (ajout de l''acide sulfurique et de l''oléum, des articles en matières plastiques)
+    ; taux à l''annexe XVIII ; art. 96 (carburants de l''activité minière exclus de la subvention de l''État). Mesure annoncée
+    au PLF 2025 : bières de 24 % à 30 % (moins de 6°) et de 28 % à 35 % (plus de 6°). Loi n° 25/044 du 28 juin 2025 (LFR 2025)
+    non lue.
+
+    '
+  date_effet: '2025-01-01'
+  statut: annonce
+  textes:
+  - titre: Loi de finances n° 24/011 du 20 décembre 2024 pour l'exercice 2025
+    article: art. 12, 21, 22
+    jo: Journal officiel, première partie, n° spécial du 9 janvier 2025
+    url: https://journalofficiel.cd/publication/019ee248-a7f2-73e7-bd72-85d150c0cbd0/apercu
+    lecture: notice ; mesure sur les bières lue au PLF 2025, document 4 (fiches DGDA), p. 100
+  - titre: Loi de finances rectificative n° 25/044 du 28 juin 2025 pour l'exercice 2025
+    article: art. 6, 7
+    jo: absente du catalogue du JO
+    lecture: citée par le PLF 2026 (art. 10) et la LFR 2026 (art. 6)
+- periode: à partir du 1er janvier 2026
+  nature: 'LF 2026 (loi n° 25/060 du 29 décembre 2025, non lue). Annexe XVIII du projet : bières 30 % / 35 % ; tabacs 100
+    % (pipe à eau 120 %) ; boissons énergisantes 15 % ; acide sulfurique 20 % ; essences et gasoils 25 % ; avgas, jet A1,
+    kérosène, pétrole lampant et gaz 15 % ; véhicules 10 % ; voix, messagerie, data, accès internet, liaison spécialisée,
+    services à valeur ajoutée 10 %. Art. 55 (projet) : exonération des marchandises produites pour sa propre consommation
+    jusqu''à l''équivalent de 200 USD.
+
+    '
+  date_effet: '2026-01-01'
+  statut: annonce
+  textes:
+  - titre: Loi de finances n° 25/060 du 29 décembre 2025 pour l'exercice 2026
+    jo: absente du catalogue du JO
+    lecture: projet, document 1 du PLF 2026, annexe XVIII pp. 81-85 (budget.gouv.cd)
+- periode: à partir du 7 août 2026
+  nature: 'LFR 2026 : taux des droits d''accises sur les véhicules portés à 15 % (véhicules de dix personnes ou plus, position
+    87.02), 20 % (voitures de tourisme, 87.03) et 15 % (véhicules de marchandises, 87.04) ; art. 139 bis du Code (intérêts
+    et pénalités de retard fixés par arrêté). La loi entre en vigueur à la date de sa promulgation.
+
+    '
+  date_effet: '2026-08-07'
+  statut: verifie
+  textes:
+  - titre: Loi de finances rectificative n° 26/032 du 7 août 2026 pour l'exercice 2026
+    article: art. 6, 8, 9, 10
+    jo: Journal officiel, première partie, n° spécial du 17 août 2026
+    url: https://journalofficiel.cd/publication/01a25a4b-65e8-73f0-9b61-b7c9538267e1/apercu
+    lecture: notice du catalogue (jo/2026-08-17…txt l. 71-95) ; date de promulgation exacte à vérifier
+parametres:
+- id: bieres_moins_6
+  libelle: Bières de malt titrant moins de 6°
+  unite: '%'
+  champ: 'ad valorem ; importation : valeur en douane majorée des droits de douane ; production locale : prix de vente hors
+    taxes'
+  valeurs:
+    '2008-05-16': 0.18
+    '2018-04-17': 0.24
+    '2026-01-01': 0.3
+- id: bieres_6_et_plus
+  libelle: Bières de malt titrant 6° et plus
+  unite: '%'
+  valeurs:
+    '2008-05-16': 0.23
+    '2018-04-17': 0.28
+    '2026-01-01': 0.35
+- id: essences_gasoil
+  libelle: Essences et gasoils
+  unite: '%'
+  champ: prix moyen frontière fiscal
+  valeurs:
+    '2003-03-18': 0.25
+    '2018-04-17': 0.25
+- id: telecommunications
+  libelle: Télécommunications (voix, messagerie, data, accès à internet)
+  unite: '%'
+  valeurs:
+    '2008-05-16': 0.1
+    '2018-04-17': 0.1
+- id: voitures_tourisme
+  libelle: Voitures de tourisme (position 87.03)
+  unite: '%'
+  valeurs:
+    '2018-04-17': 0.05
+    '2026-08-07': 0.2

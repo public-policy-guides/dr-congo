@@ -67,6 +67,7 @@ parties:
     - _ipr.qmd
     - _ibp.qmd
     - _tva.qmd
+    - _accises.qmd
     annexes:
     - _glossaire.qmd
   - slug: cotisations_sociales
