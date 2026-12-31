@@ -1,6 +1,6 @@
 {
  "_allocations_familiales.qmd": {
-  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (5/5). [Comment ce guide est vérifié](../verification.html)",
-  "level": 2
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (5/5) · 1 chiffre concordant avec une source officielle (CNSS). [Comment ce guide est vérifié](../verification.html)",
+  "level": 3
  }
 }
