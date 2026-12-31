@@ -41,3 +41,14 @@ catalogue = "${POLICY_GUIDES_SOURCES}/dr-congo/corpus/official-gazettes/gazette.
 systeme = "openfisca_dr_congo:CountryTaxBenefitSystem"
 distribution = "openfisca-dr-congo"
 depot = "../../openfisca-dr-congo"
+
+# Noyau « redistribution sociofiscale » (GUI-69 ; Q434 b, Q436 a, Q437 a, Q439 a). Hors noyau, « En préparation » :
+# IBP (revenus des sociétés, Q436 a) et pages de cadrage. Pas de chapitre de retraites ni de subventions à ce jour.
+[redistribution_core]
+chapters = [
+  "fiscalite/_ipr.qmd",
+  "fiscalite/_tva.qmd",
+  "fiscalite/_accises.qmd",
+  "cotisations_sociales/_cnss.qmd",
+  "prestations_sociales/_allocations_familiales.qmd",
+]
