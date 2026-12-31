@@ -49,8 +49,8 @@ def test_aucune_source_tierce_publiee():
 
 
 def test_urls_des_references_officielles():
-    """Toute URL citée pointe vers un site officiel (JO, DGI, Budget, CNSS, CNSSAP)."""
-    officiels = ("journalofficiel.cd", "dgi.gouv.cd", "budget.gouv.cd", "cnss.cd", "cnssap.cd")
+    """Toute URL citée pointe vers un site officiel (JO, DGI, DGDA, Budget, CNSS, CNSSAP)."""
+    officiels = ("journalofficiel.cd", "dgi.gouv.cd", "douane.gouv.cd", "budget.gouv.cd", "cnss.cd", "cnssap.cd")
     for p in sorted(SITE.glob("*/references.json")):
         for r in json.loads(p.read_text(encoding="utf-8")):
             if r.get("URL"):
