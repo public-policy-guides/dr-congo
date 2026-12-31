@@ -2,7 +2,7 @@
 
 | Volume | Chapitre | Statut |
 |---|---|---|
-| Le cadre | [Présentation](cadre/index.html) | premier jet |
+| Le cadre | [Les recettes des impôts prévues](cadre/_recettes.html) | premier jet |
 | La consommation et le niveau de vie | [Présentation](consommation/index.html) | premier jet |
 | Les cotisations sociales | [Les cotisations du régime général](cotisations_sociales/_cnss.html) | premier jet — 4/5 dispositions datées prouvées par un texte conservé |
 | La fiscalité | [L'impôt sur les rémunérations](fiscalite/_ipr.html) | premier jet — 2/4 dispositions datées prouvées par un texte conservé |

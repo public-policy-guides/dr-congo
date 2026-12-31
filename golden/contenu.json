@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 20,
+ "n_pages": 21,
  "pages": {
   "fr/cadre/_glossaire.html": {
    "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
@@ -13,12 +13,23 @@
     "Glossaire"
    ]
   },
+  "fr/cadre/_recettes.html": {
+   "empreinte": "b57c366be6f4b914c95701a9adf7567c3d2df62b",
+   "empreinte_cellules": "72479972b447acd38785ced3d11d422b39f16f94",
+   "empreinte_titres": "58ca0a3284774ee27a029c7b0e3d70f45ae61d4e",
+   "figures": 0,
+   "mots_prose": 339,
+   "n_cellules": 42,
+   "titres": [
+    "2 Les recettes des impôts prévues"
+   ]
+  },
   "fr/cadre/index.html": {
    "empreinte": "f39552cc3e20f191b666b56db31e866d49fe5401",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "a6aafe3ea4893228e0dbafe72fcc8536d4e1ea27",
    "figures": 0,
-   "mots_prose": 66,
+   "mots_prose": 41,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -205,7 +216,7 @@
    "empreinte_cellules": "4a45058d2248e6edbc9295fed30bd5c7f51aacf4",
    "empreinte_titres": "66368525c363ea28c968952794a0234aa01e6855",
    "figures": 0,
-   "mots_prose": 715,
+   "mots_prose": 717,
    "n_cellules": 20,
    "titres": [
     "Table des matières",
@@ -239,8 +250,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "7b1c88b6de3a64aeed44e0a495a001744d03f2f7",
-   "empreinte_cellules": "70d58182510587a7f9b769ee4bc22b90dac14da6",
+   "empreinte": "97725ec7f375604d67439ba5efc60fd2293bb1eb",
+   "empreinte_cellules": "c0f422006592d60945cfa27408709d39ebc91ebc",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,

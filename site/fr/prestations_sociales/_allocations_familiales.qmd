@@ -6,7 +6,7 @@ Deux allocations familiales coexistent en RDC. La première est due par l'employ
 enfant à charge, en vertu du droit du travail : son montant minimal est fixé chaque jour en proportion du salaire
 minimum interprofessionnel garanti (SMIG), par le texte qui fixe le SMIG. La seconde est servie par la Caisse
 nationale de sécurité sociale (CNSS) depuis le 1er janvier 2019, pour un montant forfaitaire par enfant et par mois,
-financée par une cotisation patronale de 6,5 %. Aucun texte consulté ne dit comment les deux s'articulent.
+financée par une cotisation patronale de 6,5 %. Aucun des textes cités ici ne dit comment les deux s'articulent.
 <!-- TODO (juriste) : cumul ou substitution de l'allocation de l'employeur et de celle de la CNSS depuis 2019. -->
 
 | En vigueur à partir du | Mécanisme | Règle | Montant |
