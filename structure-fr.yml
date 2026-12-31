@@ -38,6 +38,7 @@ parties:
       publiques : les grandeurs contre lesquelles se lisent les autres volumes.'
     chapitres:
     - index.qmd
+    - _recettes.qmd
     annexes:
     - _glossaire.qmd
 - titre: III. Les revenus du travail et de l'activité

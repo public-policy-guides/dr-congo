@@ -36,17 +36,19 @@
   caveats:
     - 'À collecter. Les documents budgétaires chiffrent en francs congolais et en dollars : le taux retenu doit être daté.'
 
-- id: cd.recettes_tva
-  titre: Recettes de la taxe sur la valeur ajoutée (intérieure et à l'importation)
+- id: cd.recettes_impots_plf
+  titre: Recettes des impôts (DGI) et droits d'accises prévus par les projets de loi de finances
   unite: milliards de francs congolais
   perimetre: pouvoir central
   frequence: A
   sources:
-    - nom: Ministère du Budget, projets de loi de finances, document n° 4 (analyse explicative des recettes) et document n° 1 (exposé des motifs)
+    - nom: Ministère du Budget, projets de loi de finances 2022 à 2026, document n° 1 (exposé des motifs), section des recettes
       url: https://budget.gouv.cd/budget-2025/
-      consulte_le: 2026-12-30
+      consulte_le: 2026-12-31
   caveats:
-    - 'À collecter : prévisions (projets de loi) et réalisations (rapports d''exécution) à distinguer ; TVA intérieure (DGI) et à l''importation (DGDA) séparées.'
+    - 'Snapshot : data/seriescache/cd-recettes-impots-plf.csv (2022-2026 ; postes recettes_impots, impots_remunerations, impots_benefices_capitaux_mobiliers, tva_interieure, droits_accises), relevé à la main dans les PDF du corpus (corpus/national-sources/budget).'
+    - 'Prévisions des projets de loi, pas des réalisations ni des lois votées. TVA intérieure (DGI) seulement : la TVA à l''importation est perçue par la DGDA. Les droits d''accises sont des recettes de douanes et accises (DGDA).'
+    - 'Contrôle : impôts sur les rémunérations + bénéfices et revenus des capitaux mobiliers + TVA + autres recettes = recettes des impôts en 2022-2024 (autres : 66,7 ; 88,0 ; 255,8). En 2025 et 2026 la ventilation est « hors pétroliers » : l''écart avec le total (640,3 et 812,9) dépasse les autres recettes (401,4 et 564,2).'
 
 - id: cd.recettes_fiscales
   titre: Recettes fiscales du pouvoir central
