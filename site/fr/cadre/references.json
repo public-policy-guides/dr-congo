@@ -1,1 +1,77 @@
-[]
+[
+ {
+  "id": "cd-plf-2022-doc1",
+  "type": "report",
+  "title": "Projet de loi de finances pour l'exercice 2022, document n° 1 : exposé des motifs et texte du projet de loi",
+  "publisher": "Ministère du Budget",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "URL": "https://www.budget.gouv.cd/wp-content/uploads/budget2022/projet/document_1_expose_des_motifs_et_annexes_loi_plf_2022_vs_final.pdf",
+  "note": "Exposé des motifs, section des recettes du budget général (recettes des impôts, droits d'accises)."
+ },
+ {
+  "id": "cd-plf-2023-doc1",
+  "type": "report",
+  "title": "Projet de loi de finances pour l'exercice 2023, document n° 1 : exposé des motifs et texte du projet de loi",
+  "publisher": "Ministère du Budget",
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "URL": "https://www.budget.gouv.cd/wp-content/uploads/budget2023/projet/document_num_1_projet_de_loi_de_finances_2023.pdf",
+  "note": "Exposé des motifs, section des recettes du budget général (recettes des impôts, droits d'accises)."
+ },
+ {
+  "id": "cd-plf-2024-doc1",
+  "type": "report",
+  "title": "Projet de loi de finances pour l'exercice 2024, document n° 1 : exposé des motifs et texte du projet de loi",
+  "publisher": "Ministère du Budget",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "URL": "https://www.budget.gouv.cd/wp-content/uploads/budget2024/projet/document_num_1_projet_de_loi_de_finances_2024.pdf",
+  "note": "Exposé des motifs, section des recettes du budget général (recettes des impôts, droits d'accises)."
+ },
+ {
+  "id": "cd-plf-2025-doc1",
+  "type": "report",
+  "title": "Projet de loi de finances pour l'exercice 2025, document n° 1 : exposé des motifs et texte du projet de loi",
+  "publisher": "Ministère du Budget",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.budget.gouv.cd/wp-content/uploads/budget2025/plf2025/document_num_1_projet_de_loi_de_finances_2025.pdf",
+  "note": "Exposé des motifs, section des recettes du budget général (recettes des impôts, droits d'accises)."
+ },
+ {
+  "id": "cd-plf-2026-doc1",
+  "type": "report",
+  "title": "Projet de loi de finances pour l'exercice 2026, document n° 1 : exposé des motifs et texte du projet de loi",
+  "publisher": "Ministère du Budget",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://www.budget.gouv.cd/wp-content/uploads/budget2026/plf2026/document_num_1_projet_de_loi_de_finances_2026.pdf",
+  "note": "Exposé des motifs, section des recettes du budget général (recettes des impôts, droits d'accises)."
+ }
+]

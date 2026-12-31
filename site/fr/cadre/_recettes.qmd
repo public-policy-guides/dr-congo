@@ -1,0 +1,27 @@
+# Les recettes des impôts prévues {#sec-recettes}
+
+<!-- Série : data/seriescache/cd-recettes-impots-plf.csv (catalog.yml, cd.recettes_impots_plf). Prévisions des projets
+de loi de finances ; réalisations à ajouter (rapports d'exécution). -->
+
+Chaque projet de loi de finances présente, dans son exposé des motifs, les recettes attendues de la Direction
+générale des impôts (DGI) par grande catégorie, et les droits d'accises parmi les recettes de douanes et accises.
+Ces montants sont des prévisions du gouvernement pour l'année du projet, pas des recettes encaissées.
+
+| Exercice | Recettes des impôts | Impôts sur les rémunérations | Bénéfices et revenus des capitaux mobiliers | TVA intérieure | Droits d'accises | Source |
+|---|---:|---:|---:|---:|---:|---|
+| 2022 | 6 881,5 | 1 921,3 | 2 812,4 | 2 081,1 | 985,4 | [@cd-plf-2022-doc1] |
+| 2023 | 12 833,9 | 1 939,1 | 8 237,9 | 2 568,9 | 1 387,1 | [@cd-plf-2023-doc1] |
+| 2024 | 13 572,4 | 2 693,9 | 7 477,4 | 3 145,4 | 1 707,5 | [@cd-plf-2024-doc1] |
+| 2025 | 15 898,0 | 3 111,6 | 8 165,8 | 3 980,3 | 1 971,9 | [@cd-plf-2025-doc1] |
+| 2026 | 20 295,4 | 4 052,9 | 9 607,5 | 5 822,1 | 2 313,3 | [@cd-plf-2026-doc1] |
+
+: Recettes prévues par les projets de loi de finances, en milliards de francs congolais. {#tbl-recettes-plf}
+
+Les impôts sur les bénéfices des entreprises et les revenus des capitaux mobiliers forment la plus grande part des
+recettes des impôts : 64,2 % dans le projet pour 2023, 47,3 % dans celui pour 2026, part que les exposés des motifs
+attribuent au secteur minier [@cd-plf-2023-doc1; @cd-plf-2026-doc1]. Les impôts sur les rémunérations en
+représentent environ un cinquième depuis 2024 (19,8 % en 2024, 19,9 % en 2025 et en 2026) [@cd-plf-2024-doc1;
+@cd-plf-2025-doc1; @cd-plf-2026-doc1]. La TVA du tableau est la TVA intérieure perçue par la DGI ; la TVA à
+l'importation est perçue par la Direction générale des douanes et accises. À partir de 2025, la ventilation des
+recettes des impôts est présentée hors produits pétroliers [@cd-plf-2025-doc1].
+<!-- TODO (analyste) : réalisations (rapports d'exécution, TOFE) ; TVA à l'importation ; années antérieures à 2022. -->
