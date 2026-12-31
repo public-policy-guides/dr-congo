@@ -18,7 +18,7 @@
    "empreinte_cellules": "72479972b447acd38785ced3d11d422b39f16f94",
    "empreinte_titres": "58ca0a3284774ee27a029c7b0e3d70f45ae61d4e",
    "figures": 0,
-   "mots_prose": 339,
+   "mots_prose": 364,
    "n_cellules": 42,
    "titres": [
     "2 Les recettes des impôts prévues"
@@ -53,7 +53,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "c16f10913c2fb23a094fd873d414d449cb73d4ec",
    "figures": 0,
-   "mots_prose": 62,
+   "mots_prose": 87,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -66,7 +66,7 @@
    "empreinte_cellules": "608b37b0b0db3c16497ddbed2b1a06d5ef86e162",
    "empreinte_titres": "b1047b5dd0b9a7bcb1ec5ce5b008e8705cb7292f",
    "figures": 0,
-   "mots_prose": 809,
+   "mots_prose": 818,
    "n_cellules": 20,
    "titres": [
     "Table des matières",
@@ -105,7 +105,7 @@
    "empreinte_cellules": "8152c4a249d3e9fe1be80fe3d1223e42530a30a9",
    "empreinte_titres": "719e78e0327d249e03d722b95d4595ce869b305a",
    "figures": 0,
-   "mots_prose": 1798,
+   "mots_prose": 1804,
    "n_cellules": 83,
    "titres": [
     "Table des matières",
@@ -137,19 +137,19 @@
    "empreinte_cellules": "87d0cbc0dfd14cbed7763280c6ac1f0fe26bd0bb",
    "empreinte_titres": "b898738c649608613416a36c3140dbf4e5bd4243",
    "figures": 0,
-   "mots_prose": 429,
+   "mots_prose": 454,
    "n_cellules": 12,
    "titres": [
     "3 L'impôt sur les bénéfices"
    ]
   },
   "fr/fiscalite/_ipr.html": {
-   "empreinte": "abc2454ac1d17bae443000707aa69167e87c31b3",
-   "empreinte_cellules": "894fe4fafb5270dc28529aa4fa51b8231fe2e0ce",
+   "empreinte": "e1af4e60aacb695b37eeb64f7a2c04787f1247ed",
+   "empreinte_cellules": "30013eb34b0345574f72bb20b8f8244e582222bd",
    "empreinte_titres": "8b6d620f75e3c0abda94de03b07784148ce93a31",
    "figures": 0,
    "mots_prose": 863,
-   "n_cellules": 20,
+   "n_cellules": 26,
    "titres": [
     "Table des matières",
     "2 L'impôt sur les rémunérations",
@@ -163,7 +163,7 @@
    "empreinte_cellules": "735e53610f4909fd331652ea837d075a13986fbb",
    "empreinte_titres": "838430602c140b6419edae17d9a84863fbfc00f8",
    "figures": 0,
-   "mots_prose": 1029,
+   "mots_prose": 1035,
    "n_cellules": 24,
    "titres": [
     "Table des matières",
@@ -221,7 +221,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "812c78c99d2607d8a16990b09e9397a935ef458d",
    "figures": 0,
-   "mots_prose": 61,
+   "mots_prose": 86,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -230,12 +230,12 @@
    ]
   },
   "fr/prestations_sociales/_allocations_familiales.html": {
-   "empreinte": "9d320af3f7d2254b001ae31d2c979ed5960493b1",
-   "empreinte_cellules": "4a45058d2248e6edbc9295fed30bd5c7f51aacf4",
+   "empreinte": "86c819b60f2ba450a15365740ad9eeb712d8c6e1",
+   "empreinte_cellules": "7ff31ac7dcacca96784565b1fd88a459bfa18c2a",
    "empreinte_titres": "66368525c363ea28c968952794a0234aa01e6855",
    "figures": 0,
-   "mots_prose": 708,
-   "n_cellules": 20,
+   "mots_prose": 717,
+   "n_cellules": 26,
    "titres": [
     "Table des matières",
     "2 Les allocations familiales",
@@ -268,8 +268,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "9c7a4c77affa1042f26d80d643c9897d7fcee91d",
-   "empreinte_cellules": "7bd981536200a61a17231662be9fde469e92dab3",
+   "empreinte": "57106a5636b4908939897e9b71ea15aee766fb84",
+   "empreinte_cellules": "c6e110736bd39ea08e027389cb4614fc074eba7c",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,

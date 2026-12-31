@@ -1,6 +1,6 @@
 {
  "_allocations_familiales.qmd": {
-  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (5/5). [Comment ce guide est vérifié](../verification.html)",
-  "level": 2
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (5/5) · 1 chiffre concordant avec une source officielle (CNSS). [Comment ce guide est vérifié](../verification.html)\n\n<details class=\"chronologie-repliable\">\n<summary>Avant 2002, non vérifié — Allocations familiales</summary>\n\n| Période | Régime | Texte(s) |\n|---|---|---|\n| 1961 - 2002 | Le décret-loi du 29 juin 1961 organique de la sécurité sociale met les allocations familiales à la charge de l'employeur, qui les verse en espèces au travailleur pour chaque enfant à charge ; des montants journaliers minima sont ensuite fixés par ordonnance avec les salaires minima. Une branche des allocations familiales est aussi financée par une cotisation patronale à l'Institut (16,7 % ramené à 4 % en 1992 : voir le dispositif des cotisations sociales). Les montants antérieurs à 2002 ne sont pas établis. | Décret-loi du 29 juin 1961 organique de la sécurité sociale, art. 31 à 37 |\n\n</details>",
+  "level": 3
  }
 }

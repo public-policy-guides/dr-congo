@@ -1,4 +1,59 @@
 # Verification status of each chapter (SOC-11, ppg-verification ; docs/conventions/verification.md of the socle).
 # Keys: <volume>/<file>.qmd relative to site/<lang>/. Names of third parties only with a dated `consent`.
 version: 1
-chapters: {}
+chapters:
+  fiscalite/_ipr.qmd:
+    source_checks:
+      - id: irpp-bareme-2026
+        claim: "quatre tranches : 3 %, 15 %, 30 %, 40 %"
+        value: "3 %, 15 %, 30 % et 40 % (tranches de 0 à 1 944 000 FC, puis 21 600 000 FC)"
+        source: "DGI, dépliant « L'IRPP en bref », barème"
+        issuer: DGI
+        copy: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/national-sources/dgi/DEPLIANT-IRPP-BON.pdf
+        sha256: 472285f3975d93bbe41c284ac68a341f6bc37f099032533b239c82ac5eda16b5
+        date: 2026-12-31
+        anchor: sec-ipr-irpp
+  fiscalite/_tva.qmd:
+    source_checks:
+      - id: tva-taux-16
+        claim: "un taux normal de 16 %"
+        value: "Taux : 16 %"
+        source: "Ministère du Budget, rapport sur les dépenses fiscales (PLF 2025, document 11), p. 14"
+        issuer: Ministère du Budget
+        copy: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/national-sources/budget/budget2025_plf2025_document_11_depenses_fiscales_2025.pdf
+        sha256: 0790c5aee324e651aa089e270dfa519a6b7a57a29afeb1100918ec2c9072f0fe
+        date: 2026-12-31
+        anchor: sec-tva-2022
+  fiscalite/_accises.qmd:
+    source_checks:
+      - id: accises-bieres-30-35
+        claim: "bières : 30 % et 35 %"
+        value: "bières de malt titrant -6° : 30 % ; +6° : 35 %"
+        source: "Ministère du Budget, PLF 2026, document 4 (analyse explicative des recettes), p. 139, colonne Taux"
+        issuer: Ministère du Budget
+        copy: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/national-sources/budget/budget2026_plf2026_Document_4_analyse_explicative_recettes_plf_2026.pdf
+        sha256: 94a1db7e326ef9d62421bae7be6f6f47f3a6c50c1d9c09cea4e5672005698ac6
+        date: 2026-12-31
+        anchor: sec-accises-lois-finances
+  cotisations_sociales/_cnss.qmd:
+    source_checks:
+      - id: cnss-taux-2019
+        claim: "pensions 10 % (5 % + 5 %), risques professionnels 1,5 %, prestations aux familles 6,5 %"
+        value: "pensions : 10 % dont 5 % employeur et 5 % travailleur ; risque professionnel : 1,5 % ; prestations aux familles : 6,5 %"
+        source: "CNSS, site officiel, « Présentation de la CNSS » (cnss.cd/?page_id=1388), copie du 31/12/2026"
+        issuer: CNSS
+        copy: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/national-sources/cnss/cnss-page-1388-2026-12-31.html
+        sha256: 5786492f21cf999691d375ca42994d88426d8109960a49f725280ab0907fc05c
+        date: 2026-12-31
+        anchor: sec-cnss-2016
+  prestations_sociales/_allocations_familiales.qmd:
+    source_checks:
+      - id: af-cnss-8100
+        claim: "un forfait de 8 100 FC par mois"
+        value: "8 100 FC par enfant et par mois"
+        source: "CNSS, site officiel, « Prestation aux familles » (cnss.cd/?page_id=1411), copie du 31/12/2026"
+        issuer: CNSS
+        copy: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/national-sources/cnss/cnss-page-1411-2026-12-31.html
+        sha256: e4835d9b07059d41cf7701e68c9825a004d24694c97294511e431283e02dadda
+        date: 2026-12-31
+        anchor: sec-af-cnss

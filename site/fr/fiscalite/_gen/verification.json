@@ -1,18 +1,24 @@
 {
  "_accises.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
-  "level": 1
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (14/14) · 1 chiffre concordant avec une source officielle (Ministère du Budget) · 1 lacune signalée. [Comment ce guide est vérifié](../verification.html)",
+  "level": 3
  },
  "_ibp.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
  "_ipr.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
-  "level": 1
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (5/5) · 1 chiffre concordant avec une source officielle (DGI). [Comment ce guide est vérifié](../verification.html)\n\n<details class=\"chronologie-repliable\">\n<summary>Avant 2013, non vérifié — Impôt professionnel sur les rémunérations (IPR), puis impôt sur le revenu des personnes physiques (IRPP)</summary>\n\n| Période | Régime | Texte(s) |\n|---|---|---|\n| à partir de 1969 | L'ordonnance-loi n° 69/009 du 10 février 1969 relative aux impôts cédulaires sur les revenus organise l'imposition par cédules : impôt mobilier, impôt professionnel (bénéfices et profits, rémunérations), impôt sur les revenus locatifs. L'impôt professionnel sur les rémunérations (IPR) est retenu à la source par l'employeur, selon un barème progressif diminué d'une réduction par personne à charge (5 % dans la rédaction de 1984). Le texte est modifié une quarantaine de fois jusqu'en 2022 ; les barèmes antérieurs à 2013 ne sont pas établis ici. | [Ordonnance-loi n° 69/009 du 10 février 1969 relative aux impôts cédulaires sur les revenus, art. 84 (barème), 89 (réduction pour charges de famille), 90 (personnes à charge)](https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf) ; [Ordonnance-loi n° 84-022 du 30 mars 1984 modifiant l'ordonnance-loi n° 69-009 du 10 février 1969 relative à la contribution cédulaire sur les revenus, art. 84, 89 (réduction de 5 % par personne à charge, neuf au plus), 90](https://journalofficiel.cd/publication/019ee248-5e9d-735c-91e6-e88e6e30d4b9/apercu) (Journal officiel, n° 8 du 15 avril 1984) |\n\n</details>",
+  "level": 3
+ },
+ "_preparation": {
+  "label": "En préparation",
+  "pages": [
+   "_ibp.html"
+  ]
  },
  "_tva.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
-  "level": 1
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (5/5) · 1 chiffre concordant avec une source officielle (Ministère du Budget) · 1 lacune signalée. [Comment ce guide est vérifié](../verification.html)",
+  "level": 3
  }
 }
