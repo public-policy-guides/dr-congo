@@ -41,24 +41,25 @@ etapes:
         url: https://dgi.gouv.cd/wp-content/uploads/2025/10/ord-loi-003.pdf
         lecture: copie DGI (scan), titre lu par OCR
 
-  - periode: au plus tard en 2023
+  - periode: à partir du 1er janvier 2019
     nature: >
-      Le taux de l'impôt professionnel est de 30 % des bénéfices et profits des personnes morales et physiques
-      soumises au régime de droit commun, et reste de 14 % pour les prestataires non établis. Le Code des impôts
-      attribue la rédaction de l'article 83 notamment aux lois de finances n° 15/021 du 31 décembre 2015 et
-      n° 18/025 du 13 décembre 2018 ; la date du passage de 35 % à 30 % n'est pas établie.
+      La loi de finances pour 2019 fixe le taux de l'impôt professionnel à 30 % des bénéfices et profits des
+      personnes morales et physiques soumises au régime de droit commun (art. 17), à compter du 1er janvier 2019
+      (art. 50). Le Code des impôts attribue aussi une rédaction de l'article 83 à la loi de finances n° 15/021
+      pour 2016, non lue : le taux de 35 % a pu changer dès 2016.
     date_effet: "2019-01-01"
-    free_period: true
-    statut: annonce
+    statut: verifie
     textes:
+      - titre: Loi de finances n° 18/025 du 13 décembre 2018 de l'exercice 2019
+        article: art. 17 (art. 83, al. 1er), art. 50 (entrée en vigueur)
+        jo: Journal officiel, n° spécial du 21 décembre 2018
+        url: https://www.budget.gouv.cd/wp-content/uploads/budget2019/loi_de_finances_2019.pdf
+        lecture: copie du Ministère du Budget (scan, OCR page à page), p. 13-14 et 29 ; notice du JO concordante
       - titre: Ordonnance-loi n° 69/009 du 10 février 1969, art. 83, dans sa rédaction issue des lois de finances n° 15/021 et n° 18/025
         article: art. 83
         url: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
         lecture: Code des impôts DGI mis à jour au 10/07/2023 (reproduction), p. 117
-      - titre: Loi de finances n° 18/025 du 13 décembre 2018 de l'exercice 2019
-        jo: Journal officiel, n° spécial du 21 décembre 2018
-        url: https://journalofficiel.cd/publication/019ee243-bd6e-709c-b6d0-97e7868ec03d/apercu
-    # TODO : date du passage à 30 % (LF 15/021 pour 2016 ou LF 18/025 pour 2019) sur copie officielle.
+    # TODO : art. 83 dans la loi de finances n° 15/021 (2016), sur copie officielle.
 
   - periode: à partir du 1er janvier 2026
     nature: >

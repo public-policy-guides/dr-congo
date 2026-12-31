@@ -12,7 +12,8 @@ sur un texte officiel, de 2013 à 2026.
 | Texte | Applicable à partir de | Barème | Plafond |
 |---|---|---|---|
 | Ordonnance-loi n° 004/2012 du 21 septembre 2012 | [exercice fiscal 2013]{.insecable} | dix tranches, de 0 % à 40 % | 30 % du revenu imposable |
-| Lois de finances n° 18/025 et n° 19/005 (rédaction du Code des impôts de 2023) | 2019 ou 2020 | quatre tranches : 3 %, 15 %, 30 %, 40 % | 30 % |
+| Loi de finances n° 18/025 du 13 décembre 2018 | [1er janvier 2019]{.insecable} | quatre tranches : 0 %, 15 %, 30 %, 40 % | 30 % |
+| Loi de finances n° 19/005 du 31 décembre 2019 | [1er janvier 2020]{.insecable} | quatre tranches : 3 %, 15 %, 30 %, 40 % | 30 % |
 | Loi n° 23/053 du 30 novembre 2023 (IRPP) | [1er janvier 2026]{.insecable} | quatre tranches : 3 %, 15 %, 30 %, 40 % | 30 % |
 
 : Barèmes successifs de l'impôt sur les rémunérations. {#tbl-ipr-textes}
@@ -31,14 +32,15 @@ modifie de nouveau les articles 84 et 89 ; son contenu n'est pas établi ici [@c
 
 ## Le barème à quatre tranches {#sec-ipr-quatre-tranches}
 
-Le Code des impôts mis à jour au 10 juillet 2023 donne un barème à quatre tranches : 3 % jusqu'à 1 944 000 FC,
-15 % jusqu'à 21 600 000 FC, 30 % jusqu'à 43 200 000 FC et 40 % au-delà, avec le même plafond de 30 % et un impôt
-minimal de 2 000 FC par mois [@cd-cdi-2023, ord.-loi n° 69/009, art. 84]. Il attribue cette rédaction aux lois de
-finances pour 2019 et pour 2020 [@cd-lf-18-025; @cd-lf-19-005] ; l'année exacte du changement n'est pas établie ici.
-La réduction pour charges de famille reste de 2 % par personne, neuf au plus [@cd-cdi-2023, art. 89]. Depuis la loi
-de finances pour 2023, les primes et avantages des agents et fonctionnaires de l'État sont imposés au taux
-proportionnel de 3 % [@cd-cdi-2023, art. 84 bis].
-<!-- TODO (documentaliste) : texte des lois de finances pour 2019 et 2020 (date d'effet du barème à quatre tranches). -->
+La loi de finances pour 2019 ramène le barème à quatre tranches, à compter du 1er janvier 2019 : 0 % jusqu'à
+1 944 000 FC, 15 % jusqu'à 21 600 000 FC, 30 % jusqu'à 43 200 000 FC et 40 % au-delà [@cd-lf-18-025, art. 18 et 50].
+Un an plus tard, la loi de finances pour 2020 taxe la première tranche à 3 % et porte l'impôt minimal à 2 000 FC
+par mois, après la réduction pour charges de famille [@cd-lf-19-005, art. 17]. Elle réécrit aussi cette réduction :
+2 % par personne à charge, neuf au plus, sans la limite de la septième tranche, mais refusée pour le personnel
+domestique et les salariés des micro-entreprises [@cd-lf-19-005, art. 18 et 62]. Le plafond de 30 % du revenu
+imposable demeure [@cd-cdi-2023, ord.-loi n° 69/009, art. 84]. Depuis la loi de finances pour 2023, les primes et
+avantages des agents et fonctionnaires de l'État sont imposés au taux proportionnel de 3 % [@cd-cdi-2023, art. 84
+bis].
 
 ## 2026 : l'impôt sur le revenu des personnes physiques {#sec-ipr-irpp}
 

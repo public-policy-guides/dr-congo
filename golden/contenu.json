@@ -101,8 +101,8 @@
    ]
   },
   "fr/fiscalite/_accises.html": {
-   "empreinte": "973b2c8d95a066c2913634e55d4b0ad50c2aa154",
-   "empreinte_cellules": "6e5fa0b8e5ff6eedd5d056804d5e910f71d4f7e1",
+   "empreinte": "740dcbca3a6e71667316dc6315f2065f6e0817fd",
+   "empreinte_cellules": "3daee9d91445eeea0546eaa8098ec5ea4a4e1416",
    "empreinte_titres": "719e78e0327d249e03d722b95d4595ce869b305a",
    "figures": 0,
    "mots_prose": 1559,
@@ -133,23 +133,23 @@
    ]
   },
   "fr/fiscalite/_ibp.html": {
-   "empreinte": "7ea8e7ae9f410d541e4d1245f1ecf6655aa0f0c3",
-   "empreinte_cellules": "1e8d39a24aab14ece0c32859c9a1e8f8dc6c0583",
+   "empreinte": "106892c3369417ba4a8cbe154b2f15c419656eaf",
+   "empreinte_cellules": "87d0cbc0dfd14cbed7763280c6ac1f0fe26bd0bb",
    "empreinte_titres": "b898738c649608613416a36c3140dbf4e5bd4243",
    "figures": 0,
-   "mots_prose": 414,
+   "mots_prose": 429,
    "n_cellules": 12,
    "titres": [
     "3 L'impôt sur les bénéfices"
    ]
   },
   "fr/fiscalite/_ipr.html": {
-   "empreinte": "5ed3c0491d3398e90976a5d484da205efa2dce22",
-   "empreinte_cellules": "148ac2c50ba2107484fc31c55f518ee2523c569a",
+   "empreinte": "abc2454ac1d17bae443000707aa69167e87c31b3",
+   "empreinte_cellules": "894fe4fafb5270dc28529aa4fa51b8231fe2e0ce",
    "empreinte_titres": "8b6d620f75e3c0abda94de03b07784148ce93a31",
    "figures": 0,
-   "mots_prose": 814,
-   "n_cellules": 16,
+   "mots_prose": 850,
+   "n_cellules": 20,
    "titres": [
     "Table des matières",
     "2 L'impôt sur les rémunérations",
@@ -159,11 +159,11 @@
    ]
   },
   "fr/fiscalite/_tva.html": {
-   "empreinte": "10f69145c4dd25d5cc88842d8457b37b054502a4",
-   "empreinte_cellules": "56632a3f9beaca99602272c026b5fde2ecc71d49",
+   "empreinte": "628c254b152fe76c45e4b9b730c9838b98d9917e",
+   "empreinte_cellules": "735e53610f4909fd331652ea837d075a13986fbb",
    "empreinte_titres": "838430602c140b6419edae17d9a84863fbfc00f8",
    "figures": 0,
-   "mots_prose": 883,
+   "mots_prose": 1029,
    "n_cellules": 24,
    "titres": [
     "Table des matières",
@@ -268,8 +268,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "c960c5335eb1349c0087fac6b5759a8a3ff18f45",
-   "empreinte_cellules": "1bbba958e07fc66254a34009fcb38c64b3ea97be",
+   "empreinte": "31a17134586633a5f5b272486ee81cf72c3dab64",
+   "empreinte_cellules": "056836421a3004c63b7217b05284c3611b3c89bc",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,

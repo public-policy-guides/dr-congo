@@ -238,8 +238,8 @@
     ]
    ]
   },
-  "URL": "https://journalofficiel.cd/publication/019ee243-bd6e-709c-b6d0-97e7868ec03d/apercu",
-  "note": "Référence au catalogue officiel du Journal officiel."
+  "URL": "https://www.budget.gouv.cd/wp-content/uploads/budget2019/loi_de_finances_2019.pdf",
+  "note": "Copie du Ministère du Budget (scan) ; notice du JO : https://journalofficiel.cd/publication/019ee243-bd6e-709c-b6d0-97e7868ec03d/apercu"
  },
  {
   "id": "cd-lf-19-005",
@@ -256,8 +256,8 @@
     ]
    ]
   },
-  "URL": "https://journalofficiel.cd/publication/019ee243-722b-728c-af6a-e3d7505d4206/apercu",
-  "note": "Référence au catalogue officiel du Journal officiel."
+  "URL": "https://www.budget.gouv.cd/wp-content/uploads/budget2020/loi_de_finances_2020.pdf",
+  "note": "Copie certifiée conforme du Ministère du Budget (scan) ; notice du JO : https://journalofficiel.cd/publication/019ee243-722b-728c-af6a-e3d7505d4206/apercu"
  },
  {
   "id": "cd-loi-23-053",
@@ -534,5 +534,23 @@
   },
   "container-title": "Journal officiel de la République démocratique du Congo, première partie, n° spécial du 17 août 2026",
   "URL": "https://journalofficiel.cd/publication/01a25a4b-65e8-73f0-9b61-b7c9538267e1/apercu"
+ },
+ {
+  "id": "cd-decret-24-07",
+  "type": "legislation",
+  "title": "Décret n° 24/07 du 19 septembre 2024 portant suspension de la perception de la TVA et rabattement des taux sur les produits alimentaires de première nécessité",
+  "container-title": "Journal officiel de la République démocratique du Congo",
+  "number": "n° 22 du 15 novembre 2024",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     19
+    ]
+   ]
+  },
+  "URL": "https://journalofficiel.cd/publication/019ee248-79a2-7117-a63c-a4e42e851f21/apercu",
+  "note": "Référence au catalogue officiel du Journal officiel."
  }
 ]
