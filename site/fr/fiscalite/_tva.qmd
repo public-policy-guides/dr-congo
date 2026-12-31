@@ -35,7 +35,7 @@ avec la loi qui la ratifie, le décret d'exécution et les premiers arrêtés d'
 
 Le taux de la TVA est fixé par l'article 35 de l'ordonnance-loi. Sa rédaction d'origine n'est pas établie ici :
 le Code des impôts ne donne que la rédaction en vigueur en 2023.
-<!-- TODO (documentaliste) : rédaction d'origine de l'art. 35 sur copie officielle, ou achat du texte au JO (Q398 a, accord de l'auteur). --> Les prévisions de recettes du projet de loi de finances pour 2021 calculent la taxe au taux de
+<!-- TODO (documentaliste) : rédaction d'origine de l'art. 35 sur copie officielle (pas d'achat du JO, Q398 a). --> Les prévisions de recettes du projet de loi de finances pour 2021 calculent la taxe au taux de
 16 % [@cd-plf-2021-doc4], et la réforme de 2022 présente le taux réduit comme une exception au taux normal de
 16 % [@cd-plf-2022-doc1, art. 16]. L'ordonnance-loi n° 001/2012 du 21 septembre 2012 modifie le champ et les
 exonérations sans toucher au taux ; elle entre en vigueur dès sa publication [@cd-ol-001-2012]. Une deuxième
