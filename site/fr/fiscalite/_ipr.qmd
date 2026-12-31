@@ -28,7 +28,7 @@ l'exercice fiscal 2013 [@cd-ol-004-2012, art. 84 et 5]. Le revenu annuel est exo
 inférieur à 1 500 FC par mois. L'impôt est réduit de 2 % par personne à charge, neuf au plus, mais pas sur la part
 du revenu au-delà de la septième tranche [@cd-ol-004-2012, art. 84 et 89]. Une ordonnance-loi du 23 février 2013
 modifie de nouveau les articles 84 et 89 ; son contenu n'est pas établi ici [@cd-ol-13-008].
-<!-- TODO (documentaliste) : texte de l'ord.-loi n° 13/008 (copie officielle ou achat sur accord, Q398 a). -->
+<!-- TODO (documentaliste) : texte de l'ord.-loi n° 13/008 (copie officielle ; pas d'achat, Q398 a). -->
 
 ## Le barème à quatre tranches {#sec-ipr-quatre-tranches}
 
