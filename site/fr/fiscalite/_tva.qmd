@@ -5,7 +5,7 @@ dispositifs/tva.yml. Références JO : catalogue officiel journalofficiel.cd ; t
 Ministère du Budget (Q398 a). -->
 
 La République démocratique du Congo taxe la valeur ajoutée depuis le 1er janvier 2012. Ce chapitre date chaque
-changement de la taxe, de l'ordonnance-loi de 2010 qui l'institue à la loi de finances pour 2023, et signale les
+changement de la taxe, de l'ordonnance-loi de 2010 qui l'institue à la loi de finances rectificative de 2026, et signale les
 valeurs qui ne sont pas établies sur un texte officiel.
 
 ## Vue d'ensemble {#sec-tva-ensemble}
@@ -26,6 +26,8 @@ avec la loi qui la ratifie, le décret d'exécution et les premiers arrêtés d'
 | Ordonnance-loi n° 13/007 du 23 février 2013 | [27 février 2013]{.insecable} | définitions, paiement des grosses transactions, produits pétroliers | inchangé |
 | Loi de finances n° 21/029 du 31 décembre 2021 | [1er janvier 2022]{.insecable} | réécrit l'article 35 : taux réduit | 16 % ; 8 % ; 0 % |
 | Loi de finances n° 22/071 du 28 décembre 2022 | [1er janvier 2023]{.insecable} | élargit la liste du taux réduit | 16 % ; 8 % ; 0 % |
+| Loi de finances n° 25/060 du 29 décembre 2025 | [1er janvier 2026]{.insecable} | produits de première nécessité à 1 %, billets d'avion à 5 % | 16 % ; 5 % ; 1 % ; 0 % |
+| Loi de finances rectificative n° 26/032 du 7 août 2026 | [7 août 2026]{.insecable} | produits de première nécessité ramenés à 8 % ; accises dans la base | 16 % ; 8 % ; 5 % ; 1 % ; 0 % |
 
 : Textes successifs de la taxe sur la valeur ajoutée et taux. {#tbl-tva-textes}
 
@@ -61,6 +63,32 @@ préparations lactées pour nourrissons, eau de table, sel iodé, savons de mén
 billets d'avion sur le trafic aérien national » ; le taux normal reste de 16 % et le taux zéro vise les
 exportations [@cd-cdi-2023, ord.-loi n° 10/001, art. 35]. C'est la rédaction du Code des impôts mis à jour au
 10 juillet 2023.
+
+### 2026 : le taux réduit baisse, puis remonte {#sec-tva-2026}
+
+La loi de finances pour 2026 réécrit l'article 35 au 1er janvier 2026 [@cd-lf-25-060, art. 46 et 88]. Le taux
+normal de 16 % et le taux zéro des exportations restent ; le taux réduit de 8 % laisse place à deux taux réduits,
+« de 1% et 5% ». Les vingt-quatre positions de produits de première nécessité passent à 1 %, comme les matières
+premières minières transformées sur place, les produits agricoles bruts et les intrants de l'agro-industrie, les
+intrants du ciment et la construction des projets publics d'intérêt national ; la vente des billets d'avion sur le
+trafic aérien national passe à 5 %.
+
+Sept mois plus tard, la loi de finances rectificative modifie cet article 46 et récrit de nouveau l'article 35
+[@cd-lfr-26-032, art. 13]. Elle entre en vigueur à sa promulgation, le 7 août 2026 [@cd-lfr-26-032, art. 51].
+Le taux réduit a désormais trois niveaux, « de 1%, 5% et 8% » :
+
+- 8 % sur la liste des produits de première nécessité, qui perd la ligne des sucres de la position 1701.91.00 ;
+- 5 % sur les billets d'avion du trafic national et sur une liste d'intrants du ciment (charbon, gypse, sacs,
+  adjuvants de mouture, briques réfractaires, pièces de rechange) ;
+- 1 % sur les matières premières minières (le tantale s'ajoute), les intrants du raffinage de l'huile de palme,
+  la vente des huiles raffinées produites sur place et la construction des projets publics d'intérêt national.
+
+Le bénéfice du taux de 1 % est « subordonné à un mécanisme de contingentement » fixé par arrêté du ministre des
+Finances ; les produits agricoles bruts et les intrants de l'agro-industrie ne figurent plus dans la liste. La même
+loi ajoute un point 5 à l'article 28 : la base d'imposition comprend « les impôts, droits et taxes, y compris les
+droits d'accises, applicables aux produits ou aux services, à l'exclusion de la taxe sur la valeur ajoutée
+elle-même » [@cd-lfr-26-032, art. 12]. La taxe se calcule donc sur le prix droits d'accises compris.
+<!-- TODO (documentaliste) : arrêtés d'application de la LFR 2026 (contingentement du 1 %, intrants de l'huile de palme). -->
 
 ## Les suspensions de perception {#sec-tva-suspensions}
 

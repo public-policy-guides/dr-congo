@@ -161,6 +161,51 @@ etapes:
         url: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
         lecture: Code des impôts DGI 2023 (reproduction), art. 35 de la partie TVA, p. 225-227 ; identique au document 1 du PLF 2023
 
+  - periode: à partir du 1er janvier 2026
+    nature: >
+      La loi de finances pour 2026 réécrit l'article 35 : le taux normal de 16 % et le taux zéro des exportations
+      restent ; le taux réduit de 8 % disparaît au profit de deux taux réduits, 1 % et 5 %. La liste de 24
+      positions (viandes, poissons, riz, sucres, lait, eau de table, sel iodé, savons de ménage, allumettes) passe
+      à 1 %, comme les matières premières minières transformées sur place, les produits agricoles bruts et les
+      intrants de l'agro-industrie, les intrants du ciment et la construction des projets publics d'intérêt
+      national ; les billets d'avion du trafic national passent à 5 %. La loi retouche aussi les articles 10, 42,
+      60, 62 et 74 de l'ordonnance-loi (procédure).
+    date_effet: "2026-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi de finances n° 25/060 du 29 décembre 2025 pour l'exercice 2026
+        article: art. 45 à 50 (art. 10, 35, 42, 60, 62 et 74 de l'ordonnance-loi n° 10/001) ; art. 88 (entrée en vigueur le 1er janvier 2026)
+        jo: absente du catalogue du JO
+        url: https://www.budget.gouv.cd/wp-content/uploads/budget2026/lf_2026_recettes.pdf
+        lecture: >
+          copie du Ministère du Budget, volume I recettes de la loi votée (scan, OCR page à page), p. 32 à 37 du
+          fichier (art. 46 : « taux réduit : de 1% et 5% » ; tableaux p. 33-34 lus sur l'image) et p. 53 (art. 88)
+
+  - periode: à partir du 7 août 2026
+    nature: >
+      La loi de finances rectificative récrit l'article 35 en modifiant l'article 46 de la loi de finances pour
+      2026 : trois taux réduits, 1 %, 5 % et 8 %. La liste des produits de première nécessité repasse à 8 %
+      (la ligne des sucres 1701.91.00 n'y figure plus) ; les intrants du ciment passent à 5 % sur une liste
+      précise, à côté des billets d'avion du trafic national ; le taux de 1 % couvre les matières premières
+      minières (tantale ajouté), l'huile de palme (intrants du raffinage, huiles raffinées locales) et la
+      construction des projets publics d'intérêt national, sous un contingentement fixé par arrêté ; les produits
+      agricoles bruts et les intrants de l'agro-industrie sortent de la liste. La loi ajoute un point 5 à
+      l'article 28 : la base d'imposition comprend les impôts, droits et taxes, droits d'accises compris, hors
+      TVA. Entrée en vigueur à la promulgation.
+    date_effet: "2026-08-07"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi de finances rectificative n° 26/032 du 7 août 2026 pour l'exercice 2026
+        article: art. 12 (art. 28, point 5), art. 13 (art. 35 de l'ordonnance-loi n° 10/001, par modification de l'art. 46 de la loi de finances 2026), art. 51 (entrée en vigueur à la promulgation)
+        jo: Journal officiel, première partie, n° spécial du 17 août 2026
+        url: https://journalofficiel.cd/publication/01a25a4b-65e8-73f0-9b61-b7c9538267e1/apercu
+        lecture: >
+          copie du Ministère du Budget (volume I recettes, pages du JO n° spécial du 17 août 2026, scan, OCR page
+          à page), p. 8 à 10 du fichier (art. 12 et 13 ; tableau p. 9 lu sur l'image) et p. 17 (art. 51, « Fait à
+          Kinshasa, le 07 août 2026 »)
+
 
 parametres:
   - id: taux_normal
@@ -172,10 +217,22 @@ parametres:
       "2012-01-01": 0.16
       "2022-01-01": 0.16
       "2023-01-01": 0.16
+      "2026-01-01": 0.16
+      "2026-08-07": 0.16
   - id: taux_reduit
-    libelle: Taux réduit
+    libelle: Taux réduit des produits de première nécessité
     unite: "%"
-    champ: produits de première nécessité listés à l'article 35 ; billets d'avion du trafic national (2023)
+    champ: liste de l'article 35 (viandes, poissons, riz, sucres, lait, eau de table, sel iodé, savons de ménage, allumettes)
     valeurs:
       "2022-01-01": 0.08
       "2023-01-01": 0.08
+      "2026-01-01": 0.01
+      "2026-08-07": 0.08
+  - id: taux_billets_avion
+    libelle: Taux des billets d'avion du trafic national
+    unite: "%"
+    champ: vente des billets d'avion sur le trafic aérien national
+    valeurs:
+      "2023-01-01": 0.08
+      "2026-01-01": 0.05
+      "2026-08-07": 0.05
