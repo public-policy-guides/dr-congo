@@ -101,8 +101,8 @@
    ]
   },
   "fr/fiscalite/_accises.html": {
-   "empreinte": "be29ae45a3c7fd1c1125078097c4f2e1ed9ed119",
-   "empreinte_cellules": "8152c4a249d3e9fe1be80fe3d1223e42530a30a9",
+   "empreinte": "51480dc910c2f6112df6e0f54df1c4b7dc507e4f",
+   "empreinte_cellules": "365ab16bcaff7ec9cef2f98ad5b87d6c813af497",
    "empreinte_titres": "719e78e0327d249e03d722b95d4595ce869b305a",
    "figures": 0,
    "mots_prose": 1804,
@@ -159,12 +159,12 @@
    ]
   },
   "fr/fiscalite/_tva.html": {
-   "empreinte": "628c254b152fe76c45e4b9b730c9838b98d9917e",
-   "empreinte_cellules": "735e53610f4909fd331652ea837d075a13986fbb",
-   "empreinte_titres": "838430602c140b6419edae17d9a84863fbfc00f8",
+   "empreinte": "12e0a709778b02ca05bf5377fe7b32b588ccef53",
+   "empreinte_cellules": "ec96461f3441beced34e118ab86aff9b690032f7",
+   "empreinte_titres": "e658dd9512f8f5c1fb80c6923c3555f171b02691",
    "figures": 0,
-   "mots_prose": 1035,
-   "n_cellules": 24,
+   "mots_prose": 1431,
+   "n_cellules": 32,
    "titres": [
     "Table des matières",
     "4 La taxe sur la valeur ajoutée",
@@ -172,6 +172,7 @@
     "4.2 Les taux",
     "4.2.1 2012-2021 : un taux de 16 %",
     "4.2.2 Depuis 2022 : trois taux",
+    "4.2.3 2026 : le taux réduit baisse, puis remonte",
     "4.3 Les suspensions de perception"
    ]
   },
@@ -268,8 +269,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "57106a5636b4908939897e9b71ea15aee766fb84",
-   "empreinte_cellules": "c6e110736bd39ea08e027389cb4614fc074eba7c",
+   "empreinte": "236eb6cff2e4777f6178512abbc092dcfe6de994",
+   "empreinte_cellules": "c517959f92695d021d50f0598803d4d7b9a97aa8",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,
