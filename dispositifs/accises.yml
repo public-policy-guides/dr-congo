@@ -257,7 +257,9 @@ etapes:
     l''équivalent de 200 USD (art. 13) ; carburants miniers au droit commun (art. 14). Annexe XVIII : autres tabacs et succédanés
     ramenés de 100 % à 80 %, pipe à eau de 120 % à 100 % ; cigarettes électroniques 100 % ; bières 30 % / 35 %, boissons
     énergisantes 15 %, eaux 5 %, acide sulfurique 20 %, carburants 25 % et 15 %, lubrifiants 10 %, véhicules 10 %, services
-    10 % inchangés. Entrée en vigueur le 1er janvier 2026.
+    10 % inchangés. Art. 96 du Code, point 4 : carburants des brasseries, des télécommunications et du secteur forestier
+    exclus de la subvention (art. 12) ; prescription du Code des douanes applicable aux accises, art. 120 à 122 du Code
+    abrogés (art. 15). Entrée en vigueur le 1er janvier 2026.
 
     '
   date_effet: '2026-01-01'
@@ -265,25 +267,28 @@ etapes:
   statut: verifie
   textes:
   - titre: Loi de finances n° 25/060 du 29 décembre 2025 pour l'exercice 2026
-    article: art. 10, 12, 13, 14 ; annexe XVIII
+    article: art. 10, 12, 13, 14, 15, 88 ; annexe XVIII
     jo: absente du catalogue du JO
     url: https://www.budget.gouv.cd/wp-content/uploads/budget2026/lf_2026_recettes.pdf
-    lecture: copie du Ministère du Budget, volume I recettes de la loi votée (scan, OCR page à page), p. 10, 13-14 et 53 du
+    lecture: copie du Ministère du Budget, volume I recettes de la loi votée (scan, OCR page à page), p. 13 à 15 et 53 du
       fichier (art.), p. 96-98 (annexe XVIII à deux colonnes LFR 2025 / LF 2026, lue sur l'image)
 - periode: à partir du 7 août 2026
   nature: 'LFR 2026 : taux des droits d''accises sur les véhicules portés à 15 % (véhicules de dix personnes ou plus, position
     87.02), 20 % (voitures de tourisme, 87.03) et 15 % (véhicules de marchandises, 87.04) ; art. 139 bis du Code (intérêts
-    et pénalités de retard fixés par arrêté). La loi entre en vigueur à la date de sa promulgation.
+    et pénalités de retard fixés par arrêté). Les art. 11 à 15 de la LF 2026 restent d''application (art. 7) ; les annexes
+    XV à XVII de la LF 2026 (douane) sont supprimées, l''annexe XVIII (accises) subsiste (art. 10). La loi entre en vigueur
+    à la date de sa promulgation (art. 51).
 
     '
   date_effet: '2026-08-07'
   statut: verifie
   textes:
   - titre: Loi de finances rectificative n° 26/032 du 7 août 2026 pour l'exercice 2026
-    article: art. 6, 8, 9, 10
+    article: art. 6 à 10, 51
     jo: Journal officiel, première partie, n° spécial du 17 août 2026
     url: https://journalofficiel.cd/publication/01a25a4b-65e8-73f0-9b61-b7c9538267e1/apercu
-    lecture: notice du catalogue (jo/2026-08-17…txt l. 71-95) ; date de promulgation exacte à vérifier
+    lecture: notice du catalogue (jo/2026-08-17…txt l. 71-95) et copie du Ministère du Budget (volume I recettes, pages du
+      JO, OCR page à page), p. 6-7 (art. 6 à 10) et 17 (art. 51, « Fait à Kinshasa, le 07 août 2026 »)
 parametres:
 - id: bieres_moins_6
   libelle: Bières de malt titrant moins de 6°

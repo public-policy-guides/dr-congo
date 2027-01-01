@@ -22,7 +22,7 @@ chapters:
         issuer: Ministère du Budget
         copy: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/national-sources/budget/budget2025_plf2025_document_11_depenses_fiscales_2025.pdf
         sha256: 0790c5aee324e651aa089e270dfa519a6b7a57a29afeb1100918ec2c9072f0fe
-        date: 2026-12-31
+        date: 2027-01-01
         anchor: sec-tva-2022
   fiscalite/_accises.qmd:
     source_checks:
@@ -33,7 +33,7 @@ chapters:
         issuer: Ministère du Budget
         copy: ${POLICY_GUIDES_SOURCES}/dr-congo/corpus/national-sources/budget/budget2026_plf2026_Document_4_analyse_explicative_recettes_plf_2026.pdf
         sha256: 94a1db7e326ef9d62421bae7be6f6f47f3a6c50c1d9c09cea4e5672005698ac6
-        date: 2026-12-31
+        date: 2027-01-01
         anchor: sec-accises-lois-finances
   cotisations_sociales/_cnss.qmd:
     source_checks:
